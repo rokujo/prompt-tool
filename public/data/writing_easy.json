@@ -1,0 +1,2315 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "e0001",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は佐藤彩です。",
+      "model_answers": [
+        "I am Sato Aya."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0002",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼は今忙しいです。",
+      "model_answers": [
+        "He is busy now."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0003",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちは先週京都にいました。",
+      "model_answers": [
+        "We were in Kyoto last week."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0004",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あれはあなたのいすではありません。",
+      "model_answers": [
+        "That is not your chair."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0005",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "健太は先月日本にいませんでした。",
+      "model_answers": [
+        "Kenta was not in Japan last month."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0006",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちは昨日疲れていませんでした。",
+      "model_answers": [
+        "We were not tired yesterday."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0007",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは直也ですか。はい、そうです。",
+      "model_answers": [
+        "Are you Naoya? Yes, I am."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0008",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは昨日東京にいましたか。いいえ、いませんでした。",
+      "model_answers": [
+        "Were you in Tokyo yesterday? No, I was not."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0009",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これは何ですか。それはイヌです。",
+      "model_answers": [
+        "What is this? It is a dog."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0010",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はテニスが大好きです。",
+      "model_answers": [
+        "I like tennis very much."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0011",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女はバスケットボールをとても上手にします。",
+      "model_answers": [
+        "She plays basketball very well."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0012",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼はすてきなギターを持っています。",
+      "model_answers": [
+        "He has a nice guitar."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0013",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はペンを持っていません。",
+      "model_answers": [
+        "I do not have a pen."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0014",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "雄太は英語を話しません。",
+      "model_answers": [
+        "Yuta does not speak English."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0015",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私の弟はその部屋をそうじしません。",
+      "model_answers": [
+        "My brother does not clean the room."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0016",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはサッカーが好きですか。はい、好きです。",
+      "model_answers": [
+        "Do you like soccer? Yes, I do."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0017",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "麻衣はピアノをひきますか。いいえ、ひきません。",
+      "model_answers": [
+        "Does Mai play the piano? No, she does not."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0018",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは何がほしいですか。かばんがほしいです。",
+      "model_answers": [
+        "What do you want? I want a bag."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0019",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は昨日学校へ歩いていきました。",
+      "model_answers": [
+        "I walked to school yesterday."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0020",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は昨夜このコンピューターを使いました。",
+      "model_answers": [
+        "She used this computer last night."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0021",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼は今朝6時に起きました。",
+      "model_answers": [
+        "He got up at six this morning."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0022",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は青木先生を訪ねませんでした。",
+      "model_answers": [
+        "I did not visit Ms. Aoki."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0023",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼は今日テレビを見ませんでした。",
+      "model_answers": [
+        "He did not watch TV today."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0024",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは公園に行きましたか。はい、行きました。",
+      "model_answers": [
+        "Did you go to the park? Yes, I did."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0025",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼は昨日数学を勉強しましたか。いいえ、しませんでした。",
+      "model_answers": [
+        "Did he study math yesterday? No, he did not."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0026",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは何を作りましたか。私はいすを作りました。",
+      "model_answers": [
+        "What did you make? I made a chair."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0027",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は今、料理しています。",
+      "model_answers": [
+        "I am cooking now."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0028",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "健は公園で走っています。",
+      "model_answers": [
+        "Ken is running in the park."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0029",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちはそのとき音楽を聞いていました。",
+      "model_answers": [
+        "We were listening to music then."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0030",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は今、サッカーをしていません。",
+      "model_answers": [
+        "I am not playing soccer now."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0031",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "理恵は1時に昼食を食べていませんでした。",
+      "model_answers": [
+        "Rie was not having lunch at one."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0032",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼らはそのとき勉強していませんでした。",
+      "model_answers": [
+        "They were not studying then."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0033",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "早紀は泳いでいますか。はい、泳いでいます。",
+      "model_answers": [
+        "Is Saki swimming? Yes, she is."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0034",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼らはテレビを見ていましたか。いいえ、見ていませんでした。",
+      "model_answers": [
+        "Were they watching TV? No, they were not."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0035",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "浩二は何をしていましたか。本を読んでいました。",
+      "model_answers": [
+        "What was Koji doing? He was reading a book."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0036",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はペンを1本とえんぴつを2本持っています。",
+      "model_answers": [
+        "I have a pen and two pencils."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0037",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼はこれらの箱を運びました。",
+      "model_answers": [
+        "He carried these boxes."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0038",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "その子どもたちはたくさんの魚を捕まえました。",
+      "model_answers": [
+        "The children caught many fish."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0039",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は毎朝牛乳を飲みます。",
+      "model_answers": [
+        "I drink some milk every morning."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0040",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼にはたくさんのお金が必要です。",
+      "model_answers": [
+        "He needs much money."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0041",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私に紙を1枚くださいませんか。",
+      "model_answers": [
+        "Could you give me a piece of paper?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0042",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女はネコを飼っています。そのネコは黒いです。",
+      "model_answers": [
+        "She has a cat. The cat is black."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0043",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はかばんの中にオレンジを持っています。",
+      "model_answers": [
+        "I have an orange in my bag."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0044",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "空の月をごらんなさい。",
+      "model_answers": [
+        "Look at the moon in the sky."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0045",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はトムです。私はサッカーが好きです。",
+      "model_answers": [
+        "I am Tom. I like soccer."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0046",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私のいちばん好きな教科は英語です。",
+      "model_answers": [
+        "My favorite subject is English."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0047",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私を助けてください。",
+      "model_answers": [
+        "Please help me."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0048",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これはだれのギターですか。私のものです。",
+      "model_answers": [
+        "Whose guitar is this? It is mine."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0049",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これはあなたのかばんです。あれは私のかばんです。",
+      "model_answers": [
+        "This is your bag. That is my bag."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0050",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これらは彼のペンです。あれらは彼女のペンです。",
+      "model_answers": [
+        "These are his pens. Those are her pens."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0051",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "今日は晴れです。",
+      "model_answers": [
+        "It is sunny today."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0052",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は白いイヌと黒いイヌを飼っています。",
+      "model_answers": [
+        "I have a white dog and a black one."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0053",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あれは大きい公園です。",
+      "model_answers": [
+        "That is a big park."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0054",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "英語はおもしろいです。",
+      "model_answers": [
+        "English is interesting."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0055",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は何かすてきなものをもらいました。",
+      "model_answers": [
+        "She got something nice."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0056",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼にはたくさんの友達がいます。",
+      "model_answers": [
+        "He has many friends."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0057",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "花にはたくさんの水が必要です。",
+      "model_answers": [
+        "The flowers need much water."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0058",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はかばんの中に本を数冊持っています。",
+      "model_answers": [
+        "I have a few books in my bag."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0059",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "亜美は速く走ることができます。",
+      "model_answers": [
+        "Ami can run fast."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0060",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "田中先生はとても忙しいです。",
+      "model_answers": [
+        "Mr. Tanaka is very busy."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0061",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "純はときどき南公園へ行きます。",
+      "model_answers": [
+        "Jun sometimes goes to Minami Park."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0062",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は2015年に奈良を訪れました。",
+      "model_answers": [
+        "I visited Nara in 2015."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0063",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちは水曜日にサッカーを練習します。",
+      "model_answers": [
+        "We practice soccer on Wednesdays."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0064",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "健は毎朝6時に起きます。",
+      "model_answers": [
+        "Ken gets up at six every morning."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0065",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は夕食の前に英語を勉強します。",
+      "model_answers": [
+        "I study English before dinner."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0066",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼らはロンドンに住んでいます。",
+      "model_answers": [
+        "They live in London."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0067",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は窓から空を見ました。",
+      "model_answers": [
+        "She looked at the sky through the window."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0068",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はバスで学校へ行きます。",
+      "model_answers": [
+        "I go to school by bus."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0069",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたたちはここにペンで書かなければなりません。",
+      "model_answers": [
+        "You must write here with a pen."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0070",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼は夕食後に音楽を聞きました。",
+      "model_answers": [
+        "He listened to music after dinner."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0071",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これは何ですか。それは箱です。",
+      "model_answers": [
+        "What is this? It is a box."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0072",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはどこに住んでいますか。大阪に住んでいます。",
+      "model_answers": [
+        "Where do you live? I live in Osaka."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0073",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちはいつ泳ぐことができますか。夏です。",
+      "model_answers": [
+        "When can we swim? In summer."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0074",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "今何時ですか。8時です。",
+      "model_answers": [
+        "What time is it now? It is eight."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0075",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これはだれの自転車ですか。私の父のものです。",
+      "model_answers": [
+        "Whose bike is this? It is my father's."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0076",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはペンを何本持っていますか。2本です。",
+      "model_answers": [
+        "How many pens do you have? I have two."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0077",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "だれがピアノをひきますか。ケイトがひきます。",
+      "model_answers": [
+        "Who plays the piano? Kate does."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0078",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "箱には何が入っていますか。私のラケットです。",
+      "model_answers": [
+        "What is in the box? My racket is."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0079",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "このコンピューターを使いなさい。",
+      "model_answers": [
+        "Use this computer."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0080",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "気をつけなさい。",
+      "model_answers": [
+        "Be careful."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0081",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "どうぞギターをひいてください。",
+      "model_answers": [
+        "Please play the guitar."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0082",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "部屋で走ってはいけません。",
+      "model_answers": [
+        "Don't run in the room."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0083",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "遅れてはいけません。",
+      "model_answers": [
+        "Don't be late."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0084",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "決してあきらめてはいけません。",
+      "model_answers": [
+        "Never give up."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0085",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "ここで昼食を食べましょう。",
+      "model_answers": [
+        "Let's have lunch here."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0086",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "公園でサッカーをしましょうか。",
+      "model_answers": [
+        "Shall we play soccer in the park?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0087",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は来週北海道を訪れるつもりです。",
+      "model_answers": [
+        "I am going to visit Hokkaido next week."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0088",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は明日テニスをするつもりはありません。",
+      "model_answers": [
+        "I am not going to play tennis tomorrow."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0089",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は明日走るつもりですか。はい、走るつもりです。",
+      "model_answers": [
+        "Is she going to run tomorrow? Yes, she is."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0090",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は昼食のあとでテニスをするでしょう。",
+      "model_answers": [
+        "I will play tennis after lunch."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0091",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼はアメリカに来ないでしょう。",
+      "model_answers": [
+        "He will not come to America."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0092",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "明日は晴れるでしょうか。はい、晴れるでしょう。",
+      "model_answers": [
+        "Will it be sunny tomorrow? Yes, it will."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0093",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は泳ぐことができます。",
+      "model_answers": [
+        "I can swim."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0094",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はすぐに戻らなければなりません。",
+      "model_answers": [
+        "I must come back soon."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0095",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはこのコンピューターを使ってもよいです。",
+      "model_answers": [
+        "You may use this computer."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0096",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "トムはコンピューターを使うことができません。",
+      "model_answers": [
+        "Tom cannot use a computer."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0097",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は速く走ることができますか。はい、できます。",
+      "model_answers": [
+        "Can she run fast? Yes, she can."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0098",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたに質問してもよいですか。いいですよ。",
+      "model_answers": [
+        "May I ask you a question? All right."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0099",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちは今日昼食を作らなければなりません。",
+      "model_answers": [
+        "We have to make lunch today."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0100",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは今日働く必要はありません。",
+      "model_answers": [
+        "You don't have to work today."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0101",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは今、テレビを見てはなりません。",
+      "model_answers": [
+        "You must not watch TV now."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0102",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは今日数学を勉強しなければなりませんか。",
+      "model_answers": [
+        "Do you have to study math today?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0103",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは幸せそうに見えます。",
+      "model_answers": [
+        "You look happy."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0104",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼はとても有名になりました。",
+      "model_answers": [
+        "He became very famous."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0105",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私の兄は音楽家になりました。",
+      "model_answers": [
+        "My brother became a musician."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0106",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "今、寒くなりつつあります。",
+      "model_answers": [
+        "It is getting cold now."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0107",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はあなたに写真をあげるつもりです。",
+      "model_answers": [
+        "I will give you the pictures."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0108",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "どうぞ私にあなたのパスポートを見せてください。",
+      "model_answers": [
+        "Show me your passport, please."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0109",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女のお父さんは彼女に英語を教えました。",
+      "model_answers": [
+        "Her father taught her English."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0110",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は日本語を勉強するために日本に来ました。",
+      "model_answers": [
+        "I came to Japan to study Japanese."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0111",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼は朝食を作るために早く起きました。",
+      "model_answers": [
+        "He got up early to make breakfast."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0112",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはなぜ公園に行きましたか。テニスをするためです。",
+      "model_answers": [
+        "Why did you go to the park? To play tennis."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0113",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は京都を訪れたいです。",
+      "model_answers": [
+        "I want to visit Kyoto."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0114",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は本を読むことが好きです。",
+      "model_answers": [
+        "She likes to read books."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0115",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私の夢は先生になることです。",
+      "model_answers": [
+        "My dream is to be a teacher."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0116",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私にはすべきことがたくさんあります。",
+      "model_answers": [
+        "I have a lot of things to do."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0117",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは読む本を持っていますか。",
+      "model_answers": [
+        "Do you have a book to read?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0118",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "山田さんは何か飲むものが必要です。",
+      "model_answers": [
+        "Mr. Yamada needs something to drink."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0119",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私の家の近くに病院があります。",
+      "model_answers": [
+        "There is a hospital near my house."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0120",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "その部屋には10人の少年がいます。",
+      "model_answers": [
+        "There are ten boys in the room."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0121",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "ベッドの上にはネコはいません。",
+      "model_answers": [
+        "There is not a cat on the bed."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0122",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "テーブルの上にかばんはありますか。はい、あります。",
+      "model_answers": [
+        "Is there a bag on the table? Yes, there is."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0123",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "由美は速く走ります、そしてリサも速く走ります。",
+      "model_answers": [
+        "Yumi runs fast and Lisa runs fast, too."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0124",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはペンかえんぴつのどちらを使いますか。",
+      "model_answers": [
+        "Which do you use, a pen or a pencil?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0125",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼は疲れていますが、幸せです。",
+      "model_answers": [
+        "He is tired, but he is happy."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0126",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は疲れているので、寝たいです。",
+      "model_answers": [
+        "I am tired, so I want to go to bed."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0127",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は物語を書くことが好きです。",
+      "model_answers": [
+        "I like writing stories."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0128",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "グリーン先生と話すことは私にとって楽しみです。",
+      "model_answers": [
+        "Talking with Mr. Green is fun for me."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0129",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私の趣味は本を読むことです。",
+      "model_answers": [
+        "My hobby is reading books."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0130",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は音楽を聞いて楽しみました。",
+      "model_answers": [
+        "She enjoyed listening to music."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0131",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はテレビが見たいです。",
+      "model_answers": [
+        "I want to watch TV."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0132",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は自分の部屋をそうじすることをやめました。",
+      "model_answers": [
+        "I stopped cleaning my room."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0133",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "この本を読んだあとで、私は宿題をするつもりです。",
+      "model_answers": [
+        "I will do my homework after reading this book."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0134",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "ボブは夕食を食べずに寝ました。",
+      "model_answers": [
+        "Bob went to bed without eating dinner."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0135",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私を助けてくれてありがとう。",
+      "model_answers": [
+        "Thank you for helping me."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0136",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私が帰宅したとき、マイクは勉強していました。",
+      "model_answers": [
+        "Mike was studying when I came home."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0137",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "もし今ひまなら、どうぞ私を手伝ってください。",
+      "model_answers": [
+        "If you are free now, please help me."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0138",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "テニスをする前に、宿題を終わらせなさい。",
+      "model_answers": [
+        "Finish your homework before you play tennis."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0139",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は忙しいので、テニスをすることができません。",
+      "model_answers": [
+        "I cannot play tennis because I am busy."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0140",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "なぜ遅刻したのですか。遅く起きたからです。",
+      "model_answers": [
+        "Why are you late? Because I got up late."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0141",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は、彼はかっこいいと思います。",
+      "model_answers": [
+        "I think (that) he is cool."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0142",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は、その質問がやさしいと思いません。",
+      "model_answers": [
+        "I don't think (that) the question is easy."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0143",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは、数学は難しいと思いますか。",
+      "model_answers": [
+        "Do you think (that) math is difficult?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0144",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "このイヌはあのイヌよりも小さいです。",
+      "model_answers": [
+        "This dog is smaller than that one."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0145",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私の自転車はあなたのものよりも大きいです。",
+      "model_answers": [
+        "My bike is bigger than yours."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0146",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は妹よりも早く起きました。",
+      "model_answers": [
+        "I got up earlier than my sister."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0147",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "ボブは家族でいちばん背が低いです。",
+      "model_answers": [
+        "Bob is the shortest in his family."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0148",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は5人の中でいちばん速く泳ぎます。",
+      "model_answers": [
+        "She swims the fastest of the five."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0149",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これは私の国でいちばん大きい湖です。",
+      "model_answers": [
+        "This is the largest lake in my country."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0150",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "この本はあの本よりもおもしろいです。",
+      "model_answers": [
+        "This book is more interesting than that one."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0151",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "サッカーはこの国でいちばん人気があります。",
+      "model_answers": [
+        "Soccer is the most popular in this country."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0152",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "この映画はあの映画よりよいです。",
+      "model_answers": [
+        "This movie is better than that one."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0153",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はすべての季節の中で春がいちばん好きです。",
+      "model_answers": [
+        "I like spring the best of all seasons."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0154",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は健よりも多くのりんごを買いました。",
+      "model_answers": [
+        "I bought more apples than Ken."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0155",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちの学校は彼らの学校と同じくらい古いです。",
+      "model_answers": [
+        "Our school is as old as their school."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0156",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "健は絵美と同じくらい上手に英語を話します。",
+      "model_answers": [
+        "Ken speaks English as well as Emi."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0157",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "この本はあの本ほど難しくありません。",
+      "model_answers": [
+        "This book is not as difficult as that one."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0158",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "この山とあの山ではどちらが高いですか。",
+      "model_answers": [
+        "Which is higher, this mountain or that one?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0159",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは春と秋ではどちらのほうが好きですか。",
+      "model_answers": [
+        "Which do you like better, spring or fall?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0160",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたの家族でいちばん背が高いのはだれですか。",
+      "model_answers": [
+        "Who is the tallest in your family?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0161",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはどの季節がいちばん好きですか。",
+      "model_answers": [
+        "Which season do you like the best?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0162",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "英語は多くの国で勉強されています。",
+      "model_answers": [
+        "English is studied in many countries."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0163",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "その手紙は5月27日に書かれました。",
+      "model_answers": [
+        "The letter was written on May 27."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0164",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "この自転車はビルに使われています。",
+      "model_answers": [
+        "This bike is used by Bill."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0165",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "その店は10時にあけられません。",
+      "model_answers": [
+        "The store is not opened at ten."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0166",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "この部屋は今日そうじされませんでした。",
+      "model_answers": [
+        "This room was not cleaned today."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0167",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "このイヌはみんなに愛されていますか。はい、愛されています。",
+      "model_answers": [
+        "Is this dog loved by everyone? Yes, it is."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0168",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "その車は日本で作られましたか。いいえ、作られませんでした。",
+      "model_answers": [
+        "Was the car made in Japan? No, it was not."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0169",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "その手紙はいつ書かれましたか。5日前です。",
+      "model_answers": [
+        "When was the letter written? Five days ago."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0170",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は10年間ずっと東京に住んでいます。",
+      "model_answers": [
+        "I have lived in Tokyo for ten years."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0171",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は6歳のときからイヌを欲しがっています。",
+      "model_answers": [
+        "She has wanted a dog since she was six."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0172",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼らは昨日からずっと忙しいです。",
+      "model_answers": [
+        "They have been busy since yesterday."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0173",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は1か月間日本で働いていません。",
+      "model_answers": [
+        "I have not worked in Japan for a month."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0174",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは10日間ここに滞在していますか。はい、滞在しています。",
+      "model_answers": [
+        "Have you stayed here for ten days? Yes, I have."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0175",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはどのくらい愛衣を知っていますか。去年からです。",
+      "model_answers": [
+        "How long have you known Ai? Since last year."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0176",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は1時間ずっとこの本を読み続けています。",
+      "model_answers": [
+        "I have been reading this book for an hour."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0177",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは朝からずっとテレビを見続けているのですか。いいえ、見続けていません。",
+      "model_answers": [
+        "Have you been watching TV since this morning? No, I have not."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0178",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はその映画を一度見たことがあります。",
+      "model_answers": [
+        "I have seen the movie once."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0179",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "ケビンは一度もすしを食べたことがありません。",
+      "model_answers": [
+        "Kevin has never eaten sushi."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0180",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたは今までに沖縄を訪れたことがありますか。はい、あります。",
+      "model_answers": [
+        "Have you ever visited Okinawa? Yes, I have."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0181",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は以前にロンドンへ行ったことがあります。",
+      "model_answers": [
+        "I have been to London before."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0182",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はちょうど宿題を終えたところです。",
+      "model_answers": [
+        "I have just finished my homework."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0183",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はすでにその部屋をそうじしてしまいました。",
+      "model_answers": [
+        "I have already cleaned the room."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0184",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼はまだその手紙を書いていません。",
+      "model_answers": [
+        "He has not written the letter yet."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0185",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "亜紀はもう昼食を食べてしまいましたか。いいえ、食べていません。",
+      "model_answers": [
+        "Has Aki had lunch yet? No, she hasn't."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0186",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちは彼女をアキと呼んでいます。",
+      "model_answers": [
+        "We call her Aki."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0187",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "その歌がサキを有名にしました。",
+      "model_answers": [
+        "The song made Saki famous."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0188",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "早く起きることはよいことです。",
+      "model_answers": [
+        "It is good to get up early."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0189",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼にとって英語を話すことはやさしいです。",
+      "model_answers": [
+        "It is easy for him to speak English."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0190",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちにとってお年寄りを手助けすることは大切です。",
+      "model_answers": [
+        "It is important for us to help old people."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0191",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はあなたに会えてうれしいです。",
+      "model_answers": [
+        "I am glad to see you."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0192",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女はそのことを聞いて幸せでした。",
+      "model_answers": [
+        "She was happy to hear that."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0193",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちはそのニュースを知って悲しいです。",
+      "model_answers": [
+        "We are sad to know the news."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0194",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はこのカメラをどう使うか知っています。",
+      "model_answers": [
+        "I know how to use this camera."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0195",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "次に何をしたらよいのか知っていますか。",
+      "model_answers": [
+        "Do you know what to do next?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0196",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は彼に公園への行き方を教えました。",
+      "model_answers": [
+        "I told him how to get to the park."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0197",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はあなたにその仕事をしてほしいです。",
+      "model_answers": [
+        "I want you to do the work."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0198",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼にこの本を読むように言ってくださいませんか。",
+      "model_answers": [
+        "Could you tell him to read this book?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0199",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は由美に買い物に行くように頼みました。",
+      "model_answers": [
+        "I asked Yumi to go shopping."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0200",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は母がその部屋を掃除するのを手伝いました。",
+      "model_answers": [
+        "I helped my mother clean the room."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0201",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "どうぞ私に話させてください。",
+      "model_answers": [
+        "Please let me speak."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0202",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "この本はジョンを泣かせました。",
+      "model_answers": [
+        "This book made John cry."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0203",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はこれが何であるかわかりません。",
+      "model_answers": [
+        "I don't know what this is."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0204",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私はブラウンさんがどこに住んでいるか知っています。",
+      "model_answers": [
+        "I know where Ms. Brown lives."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0205",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはだれが最も速く走るか知っていますか。",
+      "model_answers": [
+        "Do you know who runs the fastest?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0206",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "ジェーンはとても親切ですね。",
+      "model_answers": [
+        "Jane is very kind, isn't she?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0207",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはとても熱心に働きますね。",
+      "model_answers": [
+        "You work very hard, don't you?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0208",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "健とボブは買い物に行きませんでしたね。",
+      "model_answers": [
+        "Ken and Bob didn't go shopping, did they?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0209",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "あなたはペンを持っていないのですか。いいえ、持っています。",
+      "model_answers": [
+        "Don't you have a pen? Yes, I do."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0210",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼は学生ではないのですか。はい、そうではありません。",
+      "model_answers": [
+        "Isn't he a student? No, he isn't."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0211",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は向こうで走っている男の子を知っています。",
+      "model_answers": [
+        "I know the boy running over there."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0212",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "本を読んでいる男の人を知っていますか。",
+      "model_answers": [
+        "Do you know the man reading a book?"
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0213",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これはケビンによって割られた窓です。",
+      "model_answers": [
+        "This is a window broken by Kevin."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0214",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女は日本で作られた車を持っています。",
+      "model_answers": [
+        "She has a car made in Japan."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0215",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "テニスをしている女の子は由紀です。",
+      "model_answers": [
+        "The girl playing tennis is Yuki."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0216",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "1950年に建てられたその建物は有名です。",
+      "model_answers": [
+        "The building built in 1950 is famous."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0217",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "美紀はネコが好きな女の子です。",
+      "model_answers": [
+        "Miki is a girl who likes cats."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0218",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これはカナダで作られたいすです。",
+      "model_answers": [
+        "This is a chair which was made in Canada."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0219",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は子どもによい本を持っています。",
+      "model_answers": [
+        "I have a book that is good for children."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0220",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "これは絵里が昨年書いた物語です。",
+      "model_answers": [
+        "This is the story which Eri wrote last year."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0221",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は母が昨日買ったかばんが好きです。",
+      "model_answers": [
+        "I like the bag that my mother bought yesterday."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0222",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私たちが公園で助けた男の人はスミスさんでした。",
+      "model_answers": [
+        "The man that we helped in the park was Mr. Smith."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0223",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私は昨夜健が会った女性を知っています。",
+      "model_answers": [
+        "I know the woman Ken met last night."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0224",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "彼女が訪れたいと思っている場所はアメリカです。",
+      "model_answers": [
+        "The place she wants to visit is America."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0225",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "もし私が鳥だったら、空を飛ぶことができるのに。",
+      "model_answers": [
+        "If I were a bird, I could fly in the sky."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0226",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "もしあなたが私だったら、どうしますか。私は一生懸命勉強するでしょう。",
+      "model_answers": [
+        "If you were me, what would you do? I would study hard now."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0227",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "もし私が英語を上手に話せたら、海外に行けるのに。",
+      "model_answers": [
+        "If I spoke English well, I could go abroad."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0228",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "もしあなたが100万円持っていたら、どうしますか。私は世界中を旅するでしょう。",
+      "model_answers": [
+        "If you had one million yen, what would you do? I would travel around the world."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0229",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私がお金持ちだったらなあ。",
+      "model_answers": [
+        "I wish I were rich."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0230",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "私に兄がいたらなあ。",
+      "model_answers": [
+        "I wish I had a brother."
+      ],
+      "tags": []
+    },
+    {
+      "id": "e0231",
+      "source": "3年間の基本文231",
+      "difficulty": "easy",
+      "japanese": "雨が降っていなかったらなあ。",
+      "model_answers": [
+        "I wish it were not rainy."
+      ],
+      "tags": []
+    }
+  ]
+}

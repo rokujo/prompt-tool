@@ -1,0 +1,1809 @@
+{
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "h001",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "慣れない環境での生活は、人をより柔軟な思考へと導くことがある。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Life in an unfamiliar environment can lead people to think more flexibly.",
+        "Living in an unfamiliar setting sometimes brings people to a more flexible way of thinking."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "無生物主語"
+      ]
+    },
+    {
+      "id": "h002",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼女は窓の外に広がる景色をぼんやりと眺めながら、幼い頃に過ごした故郷のことを思った。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "She looked at the scenery outside the window without really thinking, and her mind turned to the hometown where she had spent her childhood.",
+        "Looking out of the window at the landscape beyond, she found herself thinking of the town where she had grown up."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "分詞構文",
+        "付帯状況"
+      ]
+    },
+    {
+      "id": "h003",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "もし当時、もう少し慎重に言葉を選んでいたなら、二人の関係がここまでこじれることはなかっただろう。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "If I had chosen my words a little more carefully at that time, our relationship would not have become this complicated.",
+        "Had I been a little more careful with my words back then, things between us would never have ended up this way."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "仮定法過去完了"
+      ]
+    },
+    {
+      "id": "h004",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "技術の進歩が人々の暮らしを豊かにしてきたことは確かだが、それが必ずしも人々の幸福につながるとは言えない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "It is true that advances in technology have made people's lives richer, but this does not necessarily lead to their happiness.",
+        "While technological progress has certainly improved the quality of people's lives, it cannot always be said to make people truly happy."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "部分否定"
+      ]
+    },
+    {
+      "id": "h005",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "私たちが本当に恐れているのは、失敗そのものではなく、失敗した後に周囲からどう見られるかということではないだろうか。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "It is not failure itself but how others will see us afterward that we are truly afraid of, isn't it?",
+        "What we are really afraid of is not failure itself, but how people around us will look at us after we have failed."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "強調構文"
+      ]
+    },
+    {
+      "id": "h006",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "あの時、誰かに相談していれば、こんなに時間を無駄にせずに済んだのかもしれない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "If I had talked to someone at that time, I might not have wasted so much time.",
+        "If I had consulted someone back then, I might have been able to avoid taking such a roundabout path."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "仮定法過去完了"
+      ]
+    },
+    {
+      "id": "h007",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "もし人間が睡眠を必要としないなら、私たちの社会は今とはまるで別の形をしているだろう。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "If humans did not need sleep, our society would be shaped in a completely different way from what it is now.",
+        "If human beings had no need for sleep, our society would have taken on an entirely different form."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "仮定法過去"
+      ]
+    },
+    {
+      "id": "h008",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "若い頃にもっと本を読んでいたなら、今ごろ自分の考えをもっとうまく言葉にできていただろうに。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "If I had read more books when I was young, I would be able to put my thoughts into words much better now.",
+        "If I had read more in my youth, I would now find it much easier to express what I think."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "混合仮定法"
+      ]
+    },
+    {
+      "id": "h009",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "もう少し早く気づいていさえすれば、取り返しのつかない事態は避けられたはずだ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Had I noticed it a little earlier, I could have avoided a situation that could not be undone.",
+        "Had we realized it just a little sooner, we could have prevented things from reaching a point of no return."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "仮定法過去完了",
+        "倒置仮定法"
+      ]
+    },
+    {
+      "id": "h010",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "自分の立場で考えてみれば、相手の気持ちがもう少しわかるのではないだろうか。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Were you to think from my position, you might understand how I feel a little better.",
+        "Were you to put yourself in my shoes, you would perhaps have a better understanding of how the other person feels."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "仮定法過去",
+        "倒置仮定法"
+      ]
+    },
+    {
+      "id": "h011",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "生まれつき音楽の才能があればと思うことがあるが、努力で補える部分も少なくない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "I sometimes wish I had a natural talent for music, but there is much that can be made up for with effort.",
+        "There are times when I wish I were born with a gift for music, though hard work can cover a great deal of what nature did not provide."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "wish",
+        "仮定法過去"
+      ]
+    },
+    {
+      "id": "h012",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "あの経験をもっと素直に受け止めていればよかったと、今になって思う。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "I now wish I had accepted that experience more openly.",
+        "Looking back, I wish I had taken that experience to heart more honestly at the time."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "wish",
+        "仮定法過去完了"
+      ]
+    },
+    {
+      "id": "h013",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼は初めて会った人とでも、まるで旧来の友人に話しかけるかのように気さくに話す。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "He speaks in a friendly way even with people he has just met, as if he were talking to an old friend.",
+        "Even with someone he is meeting for the first time, he talks in such an easy manner as if the person were a long-time friend."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "as if",
+        "仮定法"
+      ]
+    },
+    {
+      "id": "h014",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "インターネットの普及によって、私たちは世界中の人々と瞬時につながることができるようになった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The spread of the internet has enabled us to connect with people all over the world instantly.",
+        "The widespread use of the internet has made it possible for us to get in touch with anyone in the world in an instant."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "無生物主語"
+      ]
+    },
+    {
+      "id": "h015",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "急な発熱のせいで、楽しみにしていたコンサートに行けなかった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "A sudden fever prevented me from going to the concert I had been looking forward to.",
+        "A sudden high temperature kept me from attending the concert I had been so excited about."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "無生物主語"
+      ]
+    },
+    {
+      "id": "h016",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "故郷を離れて初めて、自分がいかに多くのものに支えられて生きてきたかがわかった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Leaving my hometown for the first time made me realize how many people and things had supported me in my life.",
+        "It was only after I left my hometown that I came to understand how much I had depended on those around me."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "無生物主語"
+      ]
+    },
+    {
+      "id": "h017",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼女の表情を見れば、その知らせがどれほど辛いものだったかがわかる。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Her expression tells us how painful the news must have been for her.",
+        "One look at her face tells you just how hard the news must have hit her."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "無生物主語"
+      ]
+    },
+    {
+      "id": "h018",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "小さな誤解が積み重なって、二人の間に修復しがたい溝を生んでしまうことがある。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Small misunderstandings can build up and create a gap between two people that is hard to fill.",
+        "An accumulation of minor misunderstandings can sometimes lead to a deep gulf between people that is difficult to close."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "無生物主語"
+      ]
+    },
+    {
+      "id": "h019",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "試験が近づくにつれて、彼はだんだん夜もゆっくり眠れなくなっていった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "As the exam drew closer, anxiety robbed him of his sleep little by little.",
+        "As the exam approached, he gradually found himself unable to get a good night's sleep."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "無生物主語"
+      ]
+    },
+    {
+      "id": "h020",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "幼い頃に読んだ一冊の本に、その後の人生を方向づけられたという人は少なくない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "There are many people whose lives were shaped by a single book they read in childhood.",
+        "Quite a few people find that a book they read as a child determined the direction their life would take."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "受動態",
+        "感情動詞"
+      ]
+    },
+    {
+      "id": "h021",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼は幼い頃から音楽に親しんでおり、その影響は今も作品の随所に見て取れる。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "He has been familiar with music since childhood, and its influence can still be seen throughout his work.",
+        "Having been exposed to music from an early age, he still shows its influence in every part of his work."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "受動態",
+        "前置詞"
+      ]
+    },
+    {
+      "id": "h022",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "子どもたちは学校で、失敗を恐れずに挑戦することの大切さを教わるべきだろう。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Children should be taught at school the importance of taking on challenges without being afraid of failure.",
+        "Children ought to be taught in school how important it is to try new things without fear of failure."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "受動態",
+        "二重目的語"
+      ]
+    },
+    {
+      "id": "h023",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "その古い建物は長年放置されていたが、地域の人々の手によって丁寧に修復された。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The old building had been left alone for many years, but it was carefully repaired by the people of the local community.",
+        "Although the old building had been neglected for years, it was lovingly brought back to its former state by local residents."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "受動態",
+        "句動詞"
+      ]
+    },
+    {
+      "id": "h024",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼は謝罪の言葉を口にしながらも、その目はまったく反省の色を見せていなかった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "He said the words of apology, but his eyes showed no sign of regret at all.",
+        "Saying the words of apology, he showed no sign of remorse in his eyes whatsoever."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "分詞構文",
+        "付帯状況"
+      ]
+    },
+    {
+      "id": "h025",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "窓を閉め切った部屋に閉じ込められ、彼女は息苦しさを覚えた。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Locked in a room with every window shut, she felt as if she could not breathe.",
+        "Shut in a room with all the windows closed, she began to feel suffocated."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "分詞構文",
+        "過去分詞"
+      ]
+    },
+    {
+      "id": "h026",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "子どもの頃、星空を眺めるたびに、宇宙の広さに言いようのない不思議さを感じたものだ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Looking up at the night sky as a child, I would always be struck by a sense of wonder at how big the universe was.",
+        "As a child, whenever I looked up at the starry sky, I used to feel a strange sense of wonder at the vastness of the universe that I could not put into words."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "分詞構文",
+        "時"
+      ]
+    },
+    {
+      "id": "h027",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼の言っていることは理屈の上ではわかるが、素直に納得できないのも正直なところだ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Accepting that what he says makes sense logically, I honestly find it hard to agree from the bottom of my heart.",
+        "Though acknowledging the logic of his argument, I cannot honestly say that I am fully convinced."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "分詞構文",
+        "譲歩"
+      ]
+    },
+    {
+      "id": "h028",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "天気さえよければ、山頂からは遠く海まで見渡せるはずだ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The weather permitting, you should be able to see as far as the sea from the top of the mountain.",
+        "If the weather is good, the view from the summit ought to reach all the way to the ocean."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "分詞構文",
+        "独立分詞構文"
+      ]
+    },
+    {
+      "id": "h029",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "その研究者は生涯を自然環境の保護に捧げ、後世に多くの功績を残した。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The researcher devoted his life to protecting the natural environment, leaving many achievements for future generations.",
+        "He dedicated his entire life to the conservation of nature, leaving behind a legacy that would be remembered for generations to come."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "分詞構文",
+        "結果"
+      ]
+    },
+    {
+      "id": "h030",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "親としては、子どもに自分の頭で考える力を身につけてほしいと思うのは当然のことだ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "It is natural for parents to want their children to develop the ability to think for themselves.",
+        "As parents, it is only natural that we should want our children to learn to think with their own heads."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "不定詞",
+        "意味上の主語"
+      ]
+    },
+    {
+      "id": "h031",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼女は何年もかけて書き上げた論文を出版社に送ったが、あっさり断られてしまった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "She sent the paper she had spent years writing to a publisher, only to be turned down without much thought.",
+        "After years of work, she finally submitted her paper to a publisher, only to have it rejected without a second thought."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "不定詞",
+        "結果",
+        "only to"
+      ]
+    },
+    {
+      "id": "h032",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "あの夜の出来事は、簡単に言葉で説明できるようなものではなかった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "What happened that night was too complex to explain easily in words.",
+        "The events of that night were too difficult to put into words in any simple way."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "不定詞",
+        "too...to"
+      ]
+    },
+    {
+      "id": "h033",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼は自分の非を認めるだけの器量を持った人物だと、私は今でも信じている。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "I still believe that he is a big enough person to admit his own faults.",
+        "Even now, I believe he has enough generosity of character to acknowledge when he is wrong."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "不定詞",
+        "enough to"
+      ]
+    },
+    {
+      "id": "h034",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "現代社会に生きる私たちには、膨大な情報の中から本当に必要なものを見極める力が求められている。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "We who live in modern society are required to have the ability to identify what we truly need from among a huge amount of information.",
+        "Those of us living in today's world are expected to develop the skill to sort through vast amounts of information and pick out what really matters."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "不定詞",
+        "形容詞的用法"
+      ]
+    },
+    {
+      "id": "h035",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "正直に言うと、その映画のどこがそんなに面白いのか、私にはよくわからなかった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "To be honest, I could not quite understand what made that movie so interesting.",
+        "To tell the truth, I was never really sure what people found so appealing about that film."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "不定詞",
+        "独立不定詞"
+      ]
+    },
+    {
+      "id": "h036",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼女は三か国語を自在に操ることができ、そのことが海外での仕事を大きく助けている。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "She can use three languages freely, which helps her a great deal in her work abroad.",
+        "She is able to handle three languages with ease, which has been a great advantage in her career overseas."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "関係詞",
+        "非制限用法"
+      ]
+    },
+    {
+      "id": "h037",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼が長年夢見てきた目標に、ようやく手が届きそうなところまで来た。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "He has finally come to a point at which the goal he has dreamed of for so long seems within reach.",
+        "He has at last reached a stage where the dream he has cherished for years looks like it may finally come true."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "関係詞",
+        "前置詞＋関係代名詞"
+      ]
+    },
+    {
+      "id": "h038",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "どんな立場の人間であれ、法の前では平等に扱われるべきだというのが民主主義の根本だ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The idea that whoever a person may be, they should be treated equally before the law is the foundation of democracy.",
+        "It is the basis of democracy that everyone, whatever their position in society, should be treated as equal under the law."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "関係詞",
+        "複合関係詞"
+      ]
+    },
+    {
+      "id": "h039",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "どんなに忙しくても、一日のうちに少しだけ自分のための時間を作ることが大切だと思う。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "No matter how busy you are, I think it is important to set aside a little time for yourself each day.",
+        "Whatever your schedule may be like, I believe it matters to make at least a small amount of time for yourself every day."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "関係詞",
+        "複合関係詞"
+      ]
+    },
+    {
+      "id": "h040",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "人は自分が育ってきた環境によって、物事の見方や感じ方が大きく形づくられる。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The way people see and feel about things is greatly shaped by the environment in which they grew up.",
+        "People's outlook on life and the way they feel about things are largely formed by the environment they were raised in."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "関係詞",
+        "関係副詞",
+        "the way"
+      ]
+    },
+    {
+      "id": "h041",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "私が子どもの頃に住んでいた町は、今ではすっかり姿が変わってしまった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The town where I lived as a child has changed completely beyond recognition.",
+        "The town in which I grew up has now changed so much that it looks nothing like what it used to be."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "関係詞",
+        "二重限定"
+      ]
+    },
+    {
+      "id": "h042",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "駅に着いたとき、電車はすでに出てしまっていた。おかげで大事な約束に遅れることになった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "When I arrived at the station, the train had already left, which made me late for an important appointment.",
+        "By the time I got to the station, the train had already gone, causing me to miss an important engagement."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "時制",
+        "大過去"
+      ]
+    },
+    {
+      "id": "h043",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "来月で、この街に引っ越してきてからちょうど十年になる。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Next month, it will have been exactly ten years since I moved to this city.",
+        "By next month, I will have lived in this city for exactly ten years."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "時制",
+        "未来完了"
+      ]
+    },
+    {
+      "id": "h044",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "都市部の物価は、地方に比べておよそ二倍近くになることも珍しくない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "It is not unusual for the cost of living in cities to be nearly twice as high as in rural areas.",
+        "Prices in urban areas can be almost double those in the countryside, and this is by no means rare."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "比較",
+        "倍数表現"
+      ]
+    },
+    {
+      "id": "h045",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "実際に現地に行ってみると、想像していたよりもはるかに規模が大きかった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "When I actually went there, I found it was far larger in scale than I had imagined.",
+        "Visiting the place in person, I was surprised to find it much bigger than I had expected."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "比較",
+        "差の比較"
+      ]
+    },
+    {
+      "id": "h046",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "外国語は使えば使うほど上達するが、使わなければあっという間に忘れてしまう。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The more you use a foreign language, the better you get at it, but if you stop using it, you will forget it surprisingly quickly.",
+        "The more a foreign language is used, the more one improves, yet it can be forgotten in no time if left unpracticed."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "比較",
+        "the+比較級"
+      ]
+    },
+    {
+      "id": "h047",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "値段が高いからといって、必ずしもそれが安いものより優れているとは言えない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Just because something is expensive does not mean it is necessarily superior to a cheaper one.",
+        "The fact that something costs more does not always mean it is better than a less expensive alternative."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "比較",
+        "ラテン比較級"
+      ]
+    },
+    {
+      "id": "h048",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "語学の習得に近道はなく、地道に続けることが結局は一番の方法だ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "There is no shortcut to learning a language, and keeping at it steadily is in the end the best way.",
+        "When it comes to mastering a language, nothing works as well as simply continuing with steady effort day after day."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "比較",
+        "as...as"
+      ]
+    },
+    {
+      "id": "h049",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼女の才能は疑いようがないが、それ以上に努力を惜しまない姿勢が彼女を支えている。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "There is no doubt about her talent, but what supports her even more is her willingness to work hard without holding back.",
+        "Her talent is beyond question, but it is her attitude of never sparing any effort that supports her even more than that."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "比較",
+        "慣用表現"
+      ]
+    },
+    {
+      "id": "h050",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "子どもの頃、父はよく「努力は必ず報われる」と言っていた。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "When I was a child, my father often told me that hard work would always pay off.",
+        "As a child, I often heard my father say that effort would never go unrewarded."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "時制",
+        "時制の一致"
+      ]
+    },
+    {
+      "id": "h051",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "この仕事が終わったら、ずっと行きたいと思っていた場所に旅行に行くつもりだ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Once this work is finished, I am planning to travel to a place I have long wanted to visit.",
+        "When I have finished this work, I intend to take a trip to somewhere I have always dreamed of going."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "時制",
+        "時・条件の副詞節"
+      ]
+    },
+    {
+      "id": "h052",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼は私に、その計画についてどう思うかと尋ねた。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "He asked me what I thought about the plan.",
+        "He wanted to know what my thoughts were on the plan."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "話法",
+        "間接話法"
+      ]
+    },
+    {
+      "id": "h053",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "医師は彼に、しばらくの間は無理をしないようにと言った。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The doctor told him not to push himself too hard for a while.",
+        "The doctor advised him to take it easy for the time being."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "話法",
+        "伝達動詞"
+      ]
+    },
+    {
+      "id": "h054",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "経験が豊富だからといって、常に正しい判断ができるとは限らない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Just because someone has a lot of experience does not mean they can always make the right decision.",
+        "Having a wealth of experience does not necessarily mean that one can always be relied upon to make the right call."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "否定",
+        "部分否定"
+      ]
+    },
+    {
+      "id": "h055",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "お金があれば幸せになれるという考えは、必ずしも正しいとは言えないだろう。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The idea that money can bring happiness is not necessarily true.",
+        "It cannot always be said that the belief that having money leads to happiness is correct."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "否定",
+        "部分否定"
+      ]
+    },
+    {
+      "id": "h056",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "あの状況では、黙っていることが最善だと思わない人はほとんどいなかっただろう。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "In that situation, there was hardly anyone who did not think that staying silent was the best option.",
+        "Few people in that situation would have failed to recognize that saying nothing was the wisest course of action."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "否定",
+        "二重否定"
+      ]
+    },
+    {
+      "id": "h057",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "人生でこれほど感動したことは、後にも先にもなかったと彼女は言った。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "She said that never in her life had she been so deeply moved, before or since.",
+        "She told us that at no other point in her life had she felt such deep emotion."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "否定",
+        "否定語倒置"
+      ]
+    },
+    {
+      "id": "h058",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "あの曲を聴くたびに、学生時代の懐かしい記憶がよみがえってくる。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "I never hear that song without being reminded of fond memories from my student days.",
+        "Every time I listen to that song, I cannot help but recall the happy memories of my school days."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "否定",
+        "never...without"
+      ]
+    },
+    {
+      "id": "h059",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "その講演会には、主催者が予想していた数の三倍にあたる、三百人もの人が集まった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "No fewer than three hundred people gathered at the lecture, which was three times the number the organizers had expected.",
+        "As many as three hundred people attended the event, three times more than the organizers had anticipated."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "否定",
+        "no more than",
+        "no less than"
+      ]
+    },
+    {
+      "id": "h060",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼が仕事で成功したのは、才能というよりも、諦めない粘り強さのおかげだと思う。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "I think his success at work was due not so much to talent as to his persistence in never giving up.",
+        "What brought him success in his career was less his natural ability than his refusal to give up no matter what."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "否定",
+        "not so much A as B"
+      ]
+    },
+    {
+      "id": "h061",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "この問題を最初に指摘したのは、ほかならぬ現場で働く人たちだった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "It was none other than the people working on the ground who first pointed out this problem.",
+        "It was the workers at the site themselves that were the first to raise this issue."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "強調構文",
+        "It is...that"
+      ]
+    },
+    {
+      "id": "h062",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "困難に直面したときにこそ、その人の本当の強さが試されるものだ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "It is precisely when we face difficulties that our true strength is put to the test.",
+        "It is in times of hardship that a person's real character is truly tested."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "強調構文",
+        "It is...that"
+      ]
+    },
+    {
+      "id": "h063",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "実際に自分が親になってはじめて、子育ての大変さが身にしみてわかった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Not until I actually became a parent myself did I truly understand how hard it is to raise a child.",
+        "It was not until I became a parent that I really came to appreciate just how demanding raising a child could be."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "強調構文",
+        "否定語倒置",
+        "Not until"
+      ]
+    },
+    {
+      "id": "h064",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼女の話はとても説得力があったので、その場にいた全員が考えを改めた。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "So persuasive was her argument that everyone present changed their mind.",
+        "Her argument was so convincing that all the people in the room found themselves thinking differently."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "強調構文",
+        "倒置",
+        "So"
+      ]
+    },
+    {
+      "id": "h065",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "この経験を通してはじめて、他者への思いやりがいかに大切かを実感することができた。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Only through this experience did I come to realize how important it is to show consideration for others.",
+        "It was only by going through this experience that I truly felt how much it matters to care for those around us."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "強調構文",
+        "倒置",
+        "Only"
+      ]
+    },
+    {
+      "id": "h066",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "若い世代ほど環境問題に強い関心を持っているという事実は、将来への希望につながる。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The fact that younger generations tend to have a stronger interest in environmental issues gives us hope for the future.",
+        "It is encouraging that the younger generation shows a greater concern for environmental problems than those who came before them."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "名詞節",
+        "同格",
+        "that節"
+      ]
+    },
+    {
+      "id": "h067",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "努力が必ず結果に結びつくとは限らないという現実を、私たちは受け入れなければならない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "We must accept the reality that hard work does not always lead to results.",
+        "We have to come to terms with the fact that effort does not necessarily translate into outcomes."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "名詞節",
+        "同格"
+      ]
+    },
+    {
+      "id": "h068",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "何が本当の意味での豊かさといえるのかは、人によって大きく異なる。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "What counts as true wealth in the real sense of the word differs greatly from person to person.",
+        "What we consider to be genuine richness in life varies considerably depending on the individual."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "名詞節",
+        "疑問詞節"
+      ]
+    },
+    {
+      "id": "h069",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "その決断が正しかったかどうかは、今となってはわからない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Whether that decision was the right one is something I can no longer tell.",
+        "There is no way of knowing now whether the choice we made at the time was correct."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "名詞節",
+        "whether節"
+      ]
+    },
+    {
+      "id": "h070",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼がなぜあの時そんな行動をとったのか、今でも理解できない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "I still cannot understand why he acted the way he did at that time.",
+        "Even now, I have no idea what led him to behave in such a way back then."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "名詞節",
+        "間接疑問文"
+      ]
+    },
+    {
+      "id": "h071",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼女は、翌日には結果がわかるだろうと私に言った。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "She told me that the results would be known the following day.",
+        "She said to me that she thought we would find out the results the next day."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "話法",
+        "時制の一致",
+        "間接話法"
+      ]
+    },
+    {
+      "id": "h072",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "他者を思いやる気持ちこそが、人と人とをつなぐ最も大切なものにほかならない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Consideration for others is nothing other than the most important thing that connects people with one another.",
+        "It is nothing but the ability to care for others that truly brings people together."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "和語処理"
+      ]
+    },
+    {
+      "id": "h073",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "あれほど美しい夕焼けを見たら、思わず立ち止まらずにはいられない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "When you see such a beautiful sunset, you cannot help stopping in your tracks.",
+        "A sunset that beautiful makes it impossible not to stop and take it all in."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "和語処理"
+      ]
+    },
+    {
+      "id": "h074",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "あれだけの準備をしてきたのだから、今頃は自信に満ちた気持ちで会場に向かっているに違いない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Having prepared so thoroughly, she must be heading to the venue feeling full of confidence right now.",
+        "After all that preparation, there is no doubt that she is making her way to the hall with great confidence at this moment."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "和語処理"
+      ]
+    },
+    {
+      "id": "h075",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "便利とは言え、何でもスマートフォンに頼りすぎるのは考えものだ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Convenient as smartphones are, relying on them too much for everything is something we should think twice about.",
+        "While it is true that smartphones are useful, depending on them for everything is worth reconsidering."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "和語処理"
+      ]
+    },
+    {
+      "id": "h076",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "突然の事故により、彼らは長年温めてきた計画を白紙に戻すことを余儀なくされた。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "A sudden accident forced them to start their long-cherished plan from scratch.",
+        "Due to an unexpected accident, they were compelled to abandon the plan they had been working on for years and begin again from the beginning."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "和語処理"
+      ]
+    },
+    {
+      "id": "h077",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "睡眠不足が続くと、判断力が鈍り、思わぬミスを犯しかねない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "If you continue to lack sleep, your judgment may become impaired and you could end up making unexpected mistakes.",
+        "A prolonged lack of sleep can dull your ability to think clearly, possibly leading to errors you would not normally make."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "和語処理"
+      ]
+    },
+    {
+      "id": "h078",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "周囲の人々の支えなしには、今日の自分はなかったと、彼女は常々感じている。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "She always feels that without the support of the people around her, she would not be where she is today.",
+        "She has always believed that she would never have become who she is today but for the support of those around her."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "和語処理"
+      ]
+    },
+    {
+      "id": "h079",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "年を重ねるにつれて、人はしだいに変化を恐れ、新しいことへの挑戦を避けるようになる傾向がある。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "As people get older, they tend to become more afraid of change and less willing to try new things.",
+        "There is a tendency for people to grow more resistant to change and more reluctant to take on new challenges as they age."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "和語処理"
+      ]
+    },
+    {
+      "id": "h080",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "もし適切な治療が早い段階で行われていれば、その病気が彼の人生をこれほど大きく変えることはなかっただろう。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "If appropriate treatment had been given at an early stage, the illness would not have changed his life so drastically.",
+        "Had the right treatment been provided earlier, the disease would never have had such a profound effect on the course of his life."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "仮定法過去完了",
+        "無生物主語"
+      ]
+    },
+    {
+      "id": "h081",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "長い時間をかけて積み上げてきたものを失ってはじめて、その大切さに気づくことが多い。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "It is often only after losing what we have built up over a long time that we realize how precious it was.",
+        "Losing something we have spent years building up, we often find that it is only then that we truly appreciate its value."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "分詞構文",
+        "強調構文"
+      ]
+    },
+    {
+      "id": "h082",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "何世代にもわたって受け継がれてきた伝統は、簡単に捨てられるべきものではない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Traditions that have been passed down over many generations are not something that should be easily thrown away.",
+        "A tradition which has been handed down through many generations is not the kind of thing that ought to be given up lightly."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "関係詞",
+        "受動態"
+      ]
+    },
+    {
+      "id": "h083",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "人の価値は、持っているものの多さではなく、どれだけ他者のために生きられるかで決まるのではないだろうか。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "A person's worth is determined not by how much they possess, but by how much they are able to live for others.",
+        "Is it not the case that what defines a person's value is less the amount they own than the extent to which they can devote themselves to others?"
+      ],
+      "reference_answers": [],
+      "tags": [
+        "比較",
+        "否定"
+      ]
+    },
+    {
+      "id": "h084",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "彼は何度も立ち直ろうとしたが、そのたびに新たな困難に直面することになった。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "He tried many times to get back on his feet, only to find himself faced with new difficulties each time.",
+        "No matter how often he attempted to recover, he would always end up confronting yet another obstacle."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "不定詞",
+        "時制",
+        "only to"
+      ]
+    },
+    {
+      "id": "h085",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "もし人間に完璧な記憶力があったとしたら、かえって生きることがより苦しくなるかもしれない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "If humans had a perfect memory, life might actually become more painful rather than easier.",
+        "Were people blessed with a perfect memory, living might well prove to be far more difficult than it is now."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "仮定法過去",
+        "比較"
+      ]
+    },
+    {
+      "id": "h086",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "失敗を恐れない人だけが、誰も踏み込んだことのない領域に踏み出すことができる。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Only those who are not afraid of failure can step into areas where no one has ever ventured before.",
+        "It is only the person who does not fear failure that is able to set foot in territory no one else would dare to enter."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "関係詞",
+        "仮定法過去"
+      ]
+    },
+    {
+      "id": "h087",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "長引く不景気が多くの人々から仕事を奪い、社会全体に深刻な閉塞感をもたらした。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The prolonged economic downturn robbed many people of their jobs, bringing a deep sense of hopelessness to society as a whole.",
+        "A long recession took away the livelihoods of many, leaving society with a serious feeling of being stuck with no way forward."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "無生物主語",
+        "分詞構文"
+      ]
+    },
+    {
+      "id": "h088",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "私たちが真剣に考えなければならないのは、便利さと引き換えに何を失いつつあるのかということだ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "What we need to think seriously about is what we are losing in exchange for convenience.",
+        "It is what we are giving up in return for comfort and ease that we must think about most seriously."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "強調構文",
+        "名詞節",
+        "間接疑問文"
+      ]
+    },
+    {
+      "id": "h089",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "どんな状況に置かれても、自分らしさを失わずにいられる人こそが、本当の意味で強い人だと思う。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "I think it is the person who can remain true to themselves in any situation, without losing sight of who they are, that is truly strong in the real sense of the word.",
+        "Those who are able to stay true to themselves no matter what situation they find themselves in are, I believe, the ones who are genuinely strong."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "関係詞",
+        "否定"
+      ]
+    },
+    {
+      "id": "h090",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "人は生まれながらにして平等であるべきだと、古くから言われてきた。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "It has long been said that all people should be equal from birth.",
+        "People have long believed that every human being ought to be treated as equal from the moment they are born."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "受動態",
+        "It is said that"
+      ]
+    },
+    {
+      "id": "h091",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "その科学者は、常識を覆すような発見をしたことで広く知られている。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "The scientist is widely known for making a discovery that overturned common sense.",
+        "That scientist is well known for having made a discovery that turned accepted ideas on their head."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "受動態",
+        "前置詞"
+      ]
+    },
+    {
+      "id": "h092",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "一つの言語を本当に使いこなせるようになるには、長い年月と絶え間ない努力が必要だ。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "It takes many years and constant effort to truly master a language.",
+        "A great deal of time and continuous effort is needed before one can really make full use of a language."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "It takes"
+      ]
+    },
+    {
+      "id": "h093",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "子どもの安全に関しては、いくら注意しても足りないというのが親の本音だろう。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "When it comes to the safety of children, parents can never be too careful.",
+        "No matter how cautious parents are about their children's safety, it is never quite enough."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "慣用表現",
+        "cannot...too"
+      ]
+    },
+    {
+      "id": "h094",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "もっと早い段階でその知らせが彼女のもとに届いていれば、と今さらながら思わずにはいられない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "I cannot help wishing that the news had reached her at an earlier stage.",
+        "Even now, I find myself wishing that something had brought the news to her sooner."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "wish",
+        "仮定法過去完了",
+        "無生物主語"
+      ]
+    },
+    {
+      "id": "h095",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "私たちが最も大切にすべきなのは、効率よりもむしろ、一人ひとりの人間としての尊厳ではないだろうか。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Is it not human dignity for each individual that we should value most, rather than efficiency?",
+        "It is not efficiency but the dignity of each and every person that we ought to value above all else."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "強調構文",
+        "比較"
+      ]
+    },
+    {
+      "id": "h096",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "誰もが知っているようでいて、実はほとんど理解されていないことが、この世界には数多く存在する。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "There are many things in this world that everyone seems to know, yet which are in fact understood by very few.",
+        "In this world, there is no shortage of things that appear to be common knowledge but are actually understood by hardly anyone."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "分詞構文",
+        "関係詞",
+        "否定"
+      ]
+    },
+    {
+      "id": "h097",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "あの時、もう少し慎重に行動していたなら、結果はまったく違っていたかもしれない。そのことを、今さら悔やんでも遅い。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Had we acted a little more carefully at that time, the outcome might have been entirely different. It is now too late to regret it, however.",
+        "If we had been slightly more cautious back then, things could have turned out very differently. But it is no use crying over what cannot be undone."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "仮定法過去完了",
+        "強調構文",
+        "比較"
+      ]
+    },
+    {
+      "id": "h098",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "言葉は思考を形にする道具であると同時に、思考そのものを縛る檻になることもある。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Language is not only a tool for giving shape to our thoughts, but can at the same time become a cage that limits thinking itself.",
+        "While words serve as a means of expressing what we think, they can also act as a kind of prison that restricts the very process of thought."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "関係詞",
+        "否定",
+        "慣用表現"
+      ]
+    },
+    {
+      "id": "h099",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "人が何かを深く理解するためには、知識を得ることよりも、一度知ったことを疑ってみる姿勢の方が大切かもしれない。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "To truly understand something, it may be more important to question what one has already learned than to simply gain more knowledge.",
+        "When it comes to reaching a deep understanding of something, the attitude of doubting what we think we know may matter more than the accumulation of knowledge itself."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "名詞節",
+        "比較",
+        "慣用表現"
+      ]
+    },
+    {
+      "id": "h100",
+      "source": "AI生成",
+      "difficulty": "hard",
+      "type": "full",
+      "japanese": "自分とは異なる価値観を持つ人々と関わることなしには、自分自身の考えの限界に気づくことは難しい。",
+      "context": null,
+      "underline": null,
+      "model_answers": [
+        "Without engaging with people who hold values different from our own, it is difficult to become aware of the limits of our own thinking.",
+        "It is only through contact with those whose values differ from ours that we can truly come to recognize the boundaries of our own way of thinking."
+      ],
+      "reference_answers": [],
+      "tags": [
+        "仮定法",
+        "関係詞",
+        "慣用表現"
+      ]
+    }
+  ]
+}
