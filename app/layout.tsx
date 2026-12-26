@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "上松ゆっくり塾｜AI添削プロンプト作成",
   description:
-    "和文英訳・自由英作文・世界史/日本史論述・生物記述を、自分のChatGPT / Claude / Geminiで厳しめに採点・コーチさせるための指示文作成ツール。",
+    "和文英訳・自由英作文・世界史/日本史論述を、自分のChatGPT / Claude / Geminiで本番基準かつ丁寧に添削させるための指示文作成ツール。",
   openGraph: {
     title: "上松ゆっくり塾｜AI添削プロンプト作成",
     description:

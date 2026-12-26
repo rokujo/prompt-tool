@@ -3,8 +3,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import {
-  buildBiologyCoachPrompt,
-  buildBiologyGradePrompt,
   buildFreeWritingPrompt,
   buildHistoryPrompt,
   buildTranslationPrompt,
@@ -14,7 +12,6 @@ import {
   evaluateWordCount,
 } from "@/lib/prompts";
 import type {
-  ConfidenceLevel,
   HistoryProblem,
   SubjectTab,
   WritingDifficulty,
@@ -25,7 +22,6 @@ const TABS: { id: SubjectTab; label: string }[] = [
   { id: "writing", label: "和文英訳" },
   { id: "free", label: "自由英作文" },
   { id: "history", label: "世界史・日本史" },
-  { id: "biology", label: "生物" },
 ];
 
 const VALID_TABS = new Set<string>(TABS.map((t) => t.id));
@@ -34,14 +30,6 @@ const AI_LAUNCHERS = [
   { name: "ChatGPT", url: "https://chatgpt.com/" },
   { name: "Claude", url: "https://claude.ai/" },
   { name: "Gemini", url: "https://gemini.google.com/" },
-];
-
-const BIO_TYPES = ["実験考察", "論述", "グラフ読み取り", "用語説明"];
-const CONFIDENCES: { value: ConfidenceLevel; label: string }[] = [
-  { value: "", label: "未記入" },
-  { value: "◎自信あり", label: "◎ 自信あり" },
-  { value: "△微妙", label: "△ 微妙" },
-  { value: "×勘", label: "× 勘" },
 ];
 
 export default function PromptToolClient() {
@@ -91,16 +79,6 @@ export default function PromptToolClient() {
   const [hCustomMaxScore, setHCustomMaxScore] = useState(20);
   const [hCustomKeywords, setHCustomKeywords] = useState("");
   const [hAnswer, setHAnswer] = useState("");
-
-  // Biology state
-  const [bMode, setBMode] = useState<"grade" | "coach">("grade");
-  const [bType, setBType] = useState("実験考察");
-  const [bMaxScore, setBMaxScore] = useState(20);
-  const [bTargetChars, setBTargetChars] = useState(0);
-  const [bQuestion, setBQuestion] = useState("");
-  const [bReference, setBReference] = useState("");
-  const [bAnswer, setBAnswer] = useState("");
-  const [bConfidence, setBConfidence] = useState<ConfidenceLevel>("");
 
   // Sync URL query on tab switch
   const switchTab = (next: SubjectTab) => {
@@ -257,12 +235,6 @@ export default function PromptToolClient() {
     [histTargetChars, histActualChars]
   );
 
-  const bioActualChars = useMemo(() => countJapaneseChars(bAnswer), [bAnswer]);
-  const bioEval = useMemo(
-    () => evaluateCharCount(bTargetChars, bioActualChars),
-    [bTargetChars, bioActualChars]
-  );
-
   // Build final prompt + readiness check
   const { promptText, missingReason } = useMemo(() => {
     if (tab === "writing") {
@@ -367,34 +339,7 @@ export default function PromptToolClient() {
       }
     }
 
-    // Biology
-    if (!bQuestion.trim()) {
-      return { promptText: "", missingReason: "問題文を入力してください。" };
-    }
-    if (bMode === "coach") {
-      return {
-        promptText: buildBiologyCoachPrompt({
-          question: bQuestion,
-          hintMemo: bReference,
-        }),
-        missingReason: "",
-      };
-    }
-    if (!bAnswer.trim()) {
-      return { promptText: "", missingReason: "あなたの解答を入力してください。" };
-    }
-    return {
-      promptText: buildBiologyGradePrompt({
-        questionType: bType,
-        maxScore: bMaxScore,
-        question: bQuestion,
-        reference: bReference,
-        targetChars: bTargetChars,
-        studentAnswer: bAnswer,
-        confidence: bConfidence,
-      }),
-      missingReason: "",
-    };
+    return { promptText: "", missingReason: "" };
   }, [
     tab,
     wMode,
@@ -417,14 +362,6 @@ export default function PromptToolClient() {
     hCustomMaxScore,
     hCustomKeywords,
     hAnswer,
-    bMode,
-    bType,
-    bMaxScore,
-    bTargetChars,
-    bQuestion,
-    bReference,
-    bAnswer,
-    bConfidence,
   ]);
 
   const handleCopy = async () => {
@@ -499,12 +436,12 @@ export default function PromptToolClient() {
       <main id="top" className="max-w-[920px] mx-auto px-4 pt-6 pb-16">
         <section className="pb-4">
           <h1 className="font-serif text-2xl sm:text-[30px] font-bold leading-snug mb-2">
-            自分のAIに、
+            自分のAIを、
             <br className="sm:hidden" />
-            厳しめで添削させる。
+            頼れる添削の先生に。
           </h1>
           <p className="text-sm text-ink-sub leading-relaxed max-w-[680px]">
-            問題とあなたの解答から、採点基準・減点ルール入りの指示文を作ります。コピーして手元の ChatGPT・Claude・Gemini に貼ってください。初回は答えを伏せる設計なので、自力で書き直す練習ができます。
+            問題とあなたの解答から、本番基準の採点と丁寧なフィードバックを引き出す指示文を作ります。コピーして手元の ChatGPT・Claude・Gemini に貼ってください。初回は答えを伏せる設計なので、自力で書き直す練習ができます。
           </p>
         </section>
 
@@ -596,7 +533,7 @@ export default function PromptToolClient() {
                       className="w-full min-h-[44px] px-3 border border-ink-sub rounded-[2px] bg-white text-sm"
                     >
                       <option value="easy">基礎（easy 231問）</option>
-                      <option value="medium">標準（medium 240問）</option>
+                      <option value="medium">標準（medium 258問）</option>
                       <option value="hard">応用（hard 100問）</option>
                     </select>
                   </div>
@@ -1045,157 +982,6 @@ export default function PromptToolClient() {
           </section>
         )}
 
-        {/* ===== TAB 4: 生物 ===== */}
-        {tab === "biology" && (
-          <section className="space-y-4">
-            <div className="flex gap-2 border-b border-rule-soft pb-3">
-              <button
-                type="button"
-                aria-pressed={bMode === "grade"}
-                onClick={() => setBMode("grade")}
-                className={`min-h-[44px] px-3.5 text-sm border rounded-[2px] ${
-                  bMode === "grade"
-                    ? "bg-ink text-white border-ink font-bold"
-                    : "border-rule-soft text-ink hover:border-ink"
-                }`}
-              >
-                厳しめ採点モード
-              </button>
-              <button
-                type="button"
-                aria-pressed={bMode === "coach"}
-                onClick={() => setBMode("coach")}
-                className={`min-h-[44px] px-3.5 text-sm border rounded-[2px] ${
-                  bMode === "coach"
-                    ? "bg-ink text-white border-ink font-bold"
-                    : "border-rule-soft text-ink hover:border-ink"
-                }`}
-              >
-                思考コーチモード
-              </button>
-            </div>
-
-            {bMode === "grade" && (
-              <div className="grid sm:grid-cols-3 gap-3">
-                <div>
-                  <label className="block text-xs font-bold text-ink-meta mb-1">
-                    形式
-                  </label>
-                  <select
-                    value={bType}
-                    onChange={(e) => setBType(e.target.value)}
-                    className="w-full min-h-[44px] px-3 border border-ink-sub rounded-[2px] bg-white text-sm"
-                  >
-                    {BIO_TYPES.map((bt) => (
-                      <option key={bt} value={bt}>
-                        {bt}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-xs font-bold text-ink-meta mb-1">
-                    配点
-                  </label>
-                  <input
-                    type="number"
-                    min={1}
-                    max={100}
-                    value={bMaxScore}
-                    onChange={(e) => setBMaxScore(Number(e.target.value) || 20)}
-                    className="w-full min-h-[44px] px-3 border border-ink-sub rounded-[2px] text-sm bg-white"
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs font-bold text-ink-meta mb-1">
-                    指定字数（0＝なし）
-                  </label>
-                  <input
-                    type="number"
-                    min={0}
-                    max={500}
-                    value={bTargetChars}
-                    onChange={(e) => setBTargetChars(Number(e.target.value) || 0)}
-                    className="w-full min-h-[44px] px-3 border border-ink-sub rounded-[2px] text-sm bg-white"
-                  />
-                </div>
-              </div>
-            )}
-
-            <div>
-              <label className="block text-xs font-bold text-ink-meta mb-1">
-                問題文（必須・グラフや実験条件がある場合は必ず添付か記述）
-              </label>
-              <textarea
-                rows={4}
-                value={bQuestion}
-                onChange={(e) => setBQuestion(e.target.value)}
-                placeholder="手元の問題集や過去問の問題文を入力してください（図・グラフはAI側に画像で貼るか、条件を書き添えてください）"
-                className="w-full p-3 border border-ink-sub rounded-[2px] text-sm leading-relaxed"
-              />
-            </div>
-
-            <div>
-              <label className="block text-xs font-bold text-ink-meta mb-1">
-                {bMode === "grade"
-                  ? "解答解説・採点基準（手元にあれば・任意）"
-                  : "内部メモ（答えの要点・任意。初手には出ません）"}
-              </label>
-              <textarea
-                rows={2}
-                value={bReference}
-                onChange={(e) => setBReference(e.target.value)}
-                className="w-full p-3 border border-ink-sub rounded-[2px] text-sm leading-relaxed"
-              />
-            </div>
-
-            {bMode === "grade" && (
-              <>
-                <div>
-                  <div className="flex flex-wrap justify-between items-baseline gap-2 mb-1">
-                    <label className="text-xs font-bold text-ink-meta">
-                      あなたの解答（必須）
-                    </label>
-                    <span className="text-xs text-ink-sub tabular-nums">
-                      現在 <strong>{bioActualChars}字</strong>
-                      {bTargetChars > 0 ? ` ｜ ${bioEval.verdict}` : ""}
-                    </span>
-                  </div>
-                  <textarea
-                    rows={5}
-                    value={bAnswer}
-                    onChange={(e) => setBAnswer(e.target.value)}
-                    className="w-full p-3 border border-ink rounded-[2px] text-[15px] leading-relaxed"
-                  />
-                </div>
-
-                <div>
-                  <span className="block text-xs font-bold text-ink-meta mb-1.5">
-                    自信度（点数には影響せず、解説の優先順位にだけ使います）
-                  </span>
-                  <div className="flex flex-wrap gap-2">
-                    {CONFIDENCES.map((c) => (
-                      <button
-                        key={c.value || "none"}
-                        type="button"
-                        aria-pressed={bConfidence === c.value}
-                        onClick={() => setBConfidence(c.value)}
-                        className={`min-h-[44px] px-3.5 text-sm border rounded-[2px] ${
-                          bConfidence === c.value
-                            ? "border-accent text-accent font-bold"
-                            : "border-rule-soft text-ink-sub hover:border-ink"
-                        }`}
-                      >
-                        {c.label}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              </>
-            )}
-          </section>
-        )}
-
         {/* ===== OUTPUT & COPY PANEL ===== */}
         <section
           aria-label="出力とコピー"
@@ -1236,6 +1022,9 @@ export default function PromptToolClient() {
                 {ai.name} を開く ↗
               </a>
             ))}
+            <p className="w-full text-xs text-ink-meta mt-1">
+              コツ：1問ごとに新しいチャットを開いて貼ると無料枠を節約できます。上限が来たら別のAIに切り替えて使えます。
+            </p>
           </div>
 
           {promptText && (

@@ -1,4 +1,4 @@
-export type SubjectTab = "writing" | "free" | "history" | "biology";
+export type SubjectTab = "writing" | "free" | "history";
 
 export type WritingDifficulty = "easy" | "medium" | "hard";
 

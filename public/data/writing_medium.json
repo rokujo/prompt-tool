@@ -1,4324 +1,3100 @@
 {
-  "version": "3.0",
+  "version": "4.0",
   "questions": [
     {
       "id": "m001",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "最近の調査によると、オンラインで語学を学ぶ高校生の数は急速に増えている。",
-      "context": null,
-      "underline": null,
+      "japanese": "オンラインで英語を学ぶ高校生がどんどん増えている。",
       "model_answers": [
-        "According to a recent survey, the number of high school students studying languages online is increasing rapidly.",
-        "A recent survey shows that more and more high school students are studying languages online."
+        "More and more high school students are studying English online.",
+        "The number of high school students learning English online is rising."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "現在進行形"
+        "時制"
       ]
     },
     {
       "id": "m002",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "昨夜、部屋で試験勉強をしていると、突然パソコンの画面が真っ暗になった。",
-      "context": null,
-      "underline": null,
+      "japanese": "昨夜勉強していると、突然パソコンの画面が消えた。",
       "model_answers": [
-        "While I was studying for the exam in my room last night, my computer screen suddenly went blank.",
-        "I was studying for the test in my room last night when the screen of my laptop suddenly turned black."
+        "While I was studying last night, my computer screen suddenly went blank.",
+        "I was studying last night when my laptop screen suddenly went dark."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "過去進行形"
+        "時制"
       ]
     },
     {
       "id": "m003",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この町には子どものころからずっと住んでいるので、地元の歴史についてはよく知っている。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は子どものころからずっとこの町に住んでいる。",
       "model_answers": [
-        "I have lived in this town since I was a child, so I know a lot about its local history.",
-        "I have been living in this town since childhood, so I am very familiar with its local history."
+        "I have lived in this town since I was a child.",
+        "I have been living in this town since childhood."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "現在完了（継続）"
+        "時制"
       ]
     },
     {
       "id": "m004",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "これまでに何度か京都を訪れたことはあるが、秋の紅葉の季節に行ったことは一度もない。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は何度か京都を訪れたことがあるが、秋はまだない。",
       "model_answers": [
-        "She has visited Kyoto in spring to see the cherry blossoms, but never in autumn, when the leaves change color.",
-        "She has been to Kyoto for the cherry blossoms in spring, though she has never seen the fall foliage there."
+        "I have visited Kyoto several times, but never in autumn.",
+        "I have been to Kyoto a few times, though not in fall."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "現在完了（経験）"
+        "時制"
       ]
     },
     {
       "id": "m005",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "大事なUSBメモリをなくしてしまったので、今日の会議で使う資料を開くことができない。",
-      "context": null,
-      "underline": null,
+      "japanese": "USBメモリをなくしたので、資料を開けない。",
       "model_answers": [
-        "I have lost my important USB flash drive, so I cannot open the materials for today's meeting.",
-        "Because I have misplaced an important USB memory stick, I am unable to open the files for today's meeting."
+        "I have lost my USB drive, so I cannot open the files.",
+        "I have misplaced my flash drive and cannot open the documents."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "現在完了（結果）"
+        "時制"
       ]
     },
     {
       "id": "m006",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私が慌ててホームに駆け込んだとき、最終電車はすでに駅を出発していた。",
-      "context": null,
-      "underline": null,
+      "japanese": "私がホームに着いたとき、最終電車はすでに出ていた。",
       "model_answers": [
-        "When I rushed onto the platform, the last train had already left the station.",
-        "By the time I hurried to the platform, the last train had already departed."
+        "When I reached the platform, the last train had already left.",
+        "By the time I got to the platform, the last train had departed."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "過去完了"
+        "時制"
       ]
     },
     {
       "id": "m007",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "明日の午後、このレポートを書き終えたらすぐに、提出する前に先生にチェックしてもらうつもりだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "レポートを書き終えたらすぐに、先生に提出するつもりだ。",
       "model_answers": [
-        "As soon as I finish writing this report tomorrow afternoon, I will ask my teacher to check it before I submit it.",
-        "Once I finish this report tomorrow afternoon, I am going to have my teacher review it before turning it in."
+        "As soon as I finish this report, I will submit it.",
+        "Once I finish writing this report, I will turn it in."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "時・条件の副詞節"
+        "時制"
       ]
     },
     {
       "id": "m008",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "来年の3月で、私がこのカフェでアルバイトを始めてからちょうど2年になる。",
-      "context": null,
-      "underline": null,
+      "japanese": "来年の3月で、この店で働いてちょうど2年になる。",
       "model_answers": [
-        "By next March, I will have worked part-time at this cafe for exactly two years.",
-        "Next March, I will have been working at this cafe as a part-timer for two full years."
+        "By next March, I will have worked here for two years.",
+        "Next March, I will have been working at this shop for two years."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "未来完了"
+        "時制"
       ]
     },
     {
       "id": "m009",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "同僚の佐藤さんは昨日の会議で、来月までに新しい企画書を必ず完成させると約束した。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼は、来月までにその企画書を終えると約束した。",
       "model_answers": [
-        "Mr. Sato, my colleague, promised at yesterday's meeting that he would definitely finish the new proposal by next month.",
-        "At the meeting yesterday, my coworker Mr. Sato promised that he would make sure to complete the new project plan by next month."
+        "He promised that he would finish the proposal by next month.",
+        "He promised he would complete that project plan by next month."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "時制の一致"
+        "時制"
       ]
     },
     {
       "id": "m010",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私たちは小学校の理科で、水は100度で沸騰し、地球が太陽の周りを回っていることを習った。",
-      "context": null,
-      "underline": null,
+      "japanese": "先生は、地球が太陽の周りを回っていると教えてくれた。",
       "model_answers": [
-        "Our science teacher explained that the Earth moves around the Sun once a year.",
-        "My science teacher taught us that the Earth revolves around the Sun every year."
+        "Our teacher told us that the Earth moves around the Sun.",
+        "My teacher explained that the Earth revolves around the Sun."
       ],
-      "reference_answers": [],
       "tags": [
-        "時制",
-        "現在形（不変の真理）"
+        "時制"
       ]
     },
     {
       "id": "m011",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "会場に入るときは招待状を提示しなければなりませんが、スーツを着ていく必要はありません。",
-      "context": null,
-      "underline": null,
+      "japanese": "会場に入るときは、招待状を見せなければならない。",
       "model_answers": [
-        "You must show your invitation when entering the venue, but you don't have to wear a suit.",
-        "You have to present an invitation to enter the hall, though you need not wear a suit."
+        "You must show your invitation when entering the venue.",
+        "You have to present your invitation to enter the hall."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "must / have to / don't have to"
+        "助動詞"
       ]
     },
     {
       "id": "m012",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "台風が近づいているため、今週末の野外コンサートは中止になるかもしれない。",
-      "context": null,
-      "underline": null,
+      "japanese": "そのパーティーにスーツを着ていく必要はありません。",
       "model_answers": [
-        "Because a typhoon is approaching, the outdoor concert this weekend may be canceled.",
-        "The outdoor concert scheduled for this weekend might be called off due to the approaching typhoon."
+        "You don't have to wear a suit to the party.",
+        "You don't need to dress in a suit for the party."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "may / might"
+        "助動詞"
       ]
     },
     {
       "id": "m013",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "昨日あれほど元気そうに笑っていた彼が、今日急に病気で入院しているはずがない。",
-      "context": null,
-      "underline": null,
+      "japanese": "台風が近づいているので、コンサートは中止かもしれない。",
       "model_answers": [
-        "He was laughing so cheerfully yesterday; he can't possibly be sick in the hospital today.",
-        "He seemed completely fine yesterday, so it is impossible that he is sick in the hospital today."
+        "The concert may be canceled because a typhoon is approaching.",
+        "Due to the approaching typhoon, the concert might be called off."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "can't be"
+        "助動詞"
       ]
     },
     {
       "id": "m014",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "こんなに渋滞するなんて知らなかった。もっと早く出発して、電車を使うべきだった。",
-      "context": null,
-      "underline": null,
+      "japanese": "昨日あんなに元気だった彼が、病気のはずがない。",
       "model_answers": [
-        "I didn't know the traffic would be this heavy; I should have left earlier and taken the train.",
-        "I had no idea there would be such a bad traffic jam. I ought to have departed sooner and gone by train."
+        "He looked so healthy yesterday; he can't be sick today.",
+        "He seemed completely fine yesterday, so he cannot be ill."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "should have p.p."
+        "助動詞"
       ]
     },
     {
       "id": "m015",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "あのとき慌てずに落ち着いて考えていれば、もっと簡単な方法で問題を解けたはずだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "こんなに混んでいるので、電車で来るべきだった。",
       "model_answers": [
-        "If I had stayed calm and thought carefully at that time, I could have solved the problem in a simpler way.",
-        "If I had remained calm instead of panicking then, I could have found an easier way to solve the problem."
+        "The traffic is so heavy; I should have taken the train.",
+        "Because of the heavy traffic, I ought to have come by train."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "could have p.p."
+        "助動詞"
       ]
     },
     {
       "id": "m016",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "道路がこれほど濡れていて水たまりだらけということは、夜中にかなり強い雨が降ったに違いない。",
-      "context": null,
-      "underline": null,
+      "japanese": "落ち着いていれば、その問題を簡単に解けたはずだ。",
       "model_answers": [
-        "Judging from how wet the roads are and all the puddles, it must have rained very heavily during the night.",
-        "Because the roads are so wet and covered in puddles, there must have been very heavy rain last night."
+        "If I had stayed calm, I could have solved that problem easily.",
+        "Staying calm would have let me solve that problem easily."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "must have p.p."
+        "助動詞"
       ]
     },
     {
       "id": "m017",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "風邪が長引いて熱も下がらないようだから、無理をせずに早めに病院で診てもらったほうがいい。",
-      "context": null,
-      "underline": null,
+      "japanese": "道路がひどく濡れている。夜中に強い雨が降ったに違いない。",
       "model_answers": [
-        "Since your cold is dragging on and your fever won't go down, you had better see a doctor soon instead of pushing yourself.",
-        "As your cold seems to be lingering and your fever stays high, you ought to get checked by a doctor as soon as possible."
+        "The road is soaked; it must have rained heavily overnight.",
+        "The street is very wet, so it must have poured last night."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "had better / ought to"
+        "助動詞"
       ]
     },
     {
       "id": "m018",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "高校生のころはよく放課後に友達と駅前のカフェへ寄って、試験勉強をしながら何時間も話し込んだものだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "熱が下がらないので、早めに病院で診てもらったほうがいい。",
       "model_answers": [
-        "When I was a high school student, I would often stop by a cafe near the station with my friends after school and talk for hours while studying for exams.",
-        "In high school, I used to drop by a cafe in front of the station with my friends after class and spend hours chatting as we studied for tests."
+        "Since your fever stays high, you had better see a doctor soon.",
+        "You ought to visit a doctor soon since your fever won't drop."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "used to / would"
+        "助動詞"
       ]
     },
     {
       "id": "m019",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "結局、会議が来週に延期されたので、昨日あんなに急いで資料を印刷する必要はなかったのだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "以前は放課後に友達とカフェでよく話したものだ。",
       "model_answers": [
-        "The meeting was canceled, so I needn't have printed out the materials in such a rush yesterday.",
-        "Since the meeting was called off, I need not have rushed to print the handouts yesterday."
+        "I would often talk with friends at a cafe after school.",
+        "I used to chat with my friends at a cafe after school."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "need not have p.p."
+        "助動詞"
       ]
     },
     {
       "id": "m020",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女はこれまでずっと厳しい練習を積んできたのだから、優勝を確信するのももっともだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "会議が延期されたので、資料を印刷する必要はなかった。",
       "model_answers": [
-        "She has trained hard all along, so she may well be confident of winning the championship.",
-        "Having practiced so rigorously, she has good reason to expect to win the tournament."
+        "The meeting was postponed, so I needn't have printed the handouts.",
+        "Since the meeting was delayed, I need not have printed the papers."
       ],
-      "reference_answers": [],
       "tags": [
-        "助動詞",
-        "may well"
+        "助動詞"
       ]
     },
     {
       "id": "m021",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "面接の結果、すべての採用者には来月中に会社から正式な採用通知書が送られます。",
-      "context": null,
-      "underline": null,
+      "japanese": "毎日厳しく練習したので、彼女が優勝を信じるのももっともだ。",
       "model_answers": [
-        "Following the interviews, all successful applicants will be sent an official offer letter sometime next month.",
-        "After the interviews, an official offer letter will be sent to every successful candidate next month."
+        "After training so hard, she may well expect to win.",
+        "She practiced very hard, so she has good reason to expect victory."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "第4文型の受動態"
+        "助動詞"
       ]
     },
     {
       "id": "m022",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼は大学時代、どんなときも冷静に仲間をまとめていたため、周囲から「信頼できるリーダー」と呼ばれていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "すべての合格者には、来月中に採用通知書が送られます。",
       "model_answers": [
-        "During his college days, he was called a reliable leader by those around him because he always brought his teammates together calmly.",
-        "In university, he was considered a trustworthy leader by everyone around him since he always stayed calm and united his friends."
+        "All successful applicants will be sent an offer letter next month.",
+        "An offer letter will be sent to every accepted applicant next month."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "第5文型の受動態"
+        "受動態"
       ]
     },
     {
       "id": "m023",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私の住む地域では、高齢者が安全に歩けるように、今まさに駅前の道路が改修されている。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼は大学時代、仲間から頼れるリーダーと呼ばれていた。",
       "model_answers": [
-        "In my neighborhood, the road in front of the station is currently being repaired so that elderly people can walk safely.",
-        "The street near the station is being renovated right now to make it safer for senior citizens to walk along."
+        "He was called a reliable leader by his teammates in college.",
+        "In college, he was considered a trustworthy leader by his peers."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "進行形の受動態"
+        "受動態"
       ]
     },
     {
       "id": "m024",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この伝統的なお祭りは300年以上もの間、地域の住民たちによって大切に受け継がれてきた。",
-      "context": null,
-      "underline": null,
+      "japanese": "今まさに、駅前の古い道路が改修されている。",
       "model_answers": [
-        "This traditional festival has been carefully passed down by local residents for more than 300 years.",
-        "For over three centuries, this traditional festival has been cherished and handed down by the people of the community."
+        "The old road near the station is being repaired right now.",
+        "The street in front of the station is currently being renovated."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "完了形の受動態"
+        "受動態"
       ]
     },
     {
       "id": "m025",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "個人情報は厳重に管理されており、本人の同意なしに第三者へ提供されてはならない。",
-      "context": null,
-      "underline": null,
+      "japanese": "この伝統的な祭りは300年以上、地元で受け継がれてきた。",
       "model_answers": [
-        "Personal information is strictly managed and must not be shared with third parties without the person's consent.",
-        "Private data is kept under strict control and should never be disclosed to any third party without permission from the individual."
+        "This traditional festival has been passed down locally for over 300 years.",
+        "Locals have preserved this traditional festival for more than three centuries."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "助動詞を含む受動態"
+        "受動態"
       ]
     },
     {
       "id": "m026",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "両親が海外出張の間、幼い妹は隣の家に住む優しい祖母に世話をしてもらった。",
-      "context": null,
-      "underline": null,
+      "japanese": "個人情報は同意なしに第三者へ提供されてはならない。",
       "model_answers": [
-        "While my parents were away on a business trip abroad, my younger sister was taken care of by our kind grandmother who lives next door.",
-        "During my parents' overseas business trip, my little sister was looked after by my gentle grandmother living next door."
+        "Personal information must not be shared with others without consent.",
+        "Private data should never be disclosed to third parties without permission."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "群動詞の受動態"
+        "受動態"
       ]
     },
     {
       "id": "m027",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この古い温泉街は、美しい石畳の景観で海外の観光客にも広く知られている。",
-      "context": null,
-      "underline": null,
+      "japanese": "旅行中、私の妹は祖母に世話をしてもらった。",
       "model_answers": [
-        "That old port town is widely known, even to foreign tourists, for its beautiful cobblestone streets.",
-        "The historic harbor town is famous among visitors from abroad for its scenic cobblestone lanes."
+        "During the trip, my sister was taken care of by our grandmother.",
+        "While we traveled, my sister was looked after by her grandmother."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "by以外の前置詞（be known to / for）"
+        "受動態"
       ]
     },
     {
       "id": "m028",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この新しいエコバッグは回収されたペットボトルから作られており、軽くてとても丈夫だ。",
-      "context": null,
-      "underline": null,
+      "japanese": "この温泉街は美しい景色で外国人にも知られている。",
       "model_answers": [
-        "The new park benches are made of recycled plastic bottles.",
-        "These benches in the park were made from recycled plastic bottles collected across the city."
+        "This hot spring town is known to foreigners for its lovely scenery.",
+        "Even foreign visitors know this hot spring town for its scenic views."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "by以外の前置詞（be made from）"
+        "受動態"
       ]
     },
     {
       "id": "m029",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "満員電車の中でうっかり財布を盗まれてしまい、その日のうちに銀行へ行ってカードを止めなければならなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "このエコバッグは再生ペットボトルから作られている。",
       "model_answers": [
-        "I was careless and had my wallet stolen on a crowded train, so I immediately went to the bank to freeze my card.",
-        "Because my wallet was stolen on a packed train, I had to go straight to the bank to cancel my card."
+        "This reusable bag is made from recycled plastic bottles.",
+        "Recycled plastic bottles are used to produce this eco-friendly bag."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "have / get O p.p."
+        "受動態"
       ]
     },
     {
       "id": "m030",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "質の高い睡眠を毎日7時間ほど取ることは、記憶力を高めるのに非常に効果的だと言われている。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は満員電車の中でうっかり財布を盗まれてしまった。",
       "model_answers": [
-        "It is said that getting about seven hours of quality sleep every day is very effective for improving memory.",
-        "Getting around seven hours of good sleep each day is said to be highly effective in boosting one's memory."
+        "I carelessly had my wallet stolen on a crowded train.",
+        "I got my wallet stolen on a packed train by accident."
       ],
-      "reference_answers": [],
       "tags": [
-        "受動態",
-        "It is said that / S is said to"
+        "受動態"
       ]
     },
     {
       "id": "m031",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "忙しい平日に、彼がわざわざ駅まで私たちを迎えに来てくれるとは、本当に親切だった。",
-      "context": null,
-      "underline": null,
+      "japanese": "質の高い睡眠は記憶力を高めるのに効果的だと言われている。",
       "model_answers": [
-        "It was very kind of him to take the trouble to come and pick us up at the station on a busy weekday.",
-        "It was so thoughtful of him to come all the way to the station to pick us up on a busy weekday."
+        "It is said that quality sleep helps improve your memory.",
+        "Quality sleep is said to be effective for boosting memory."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "意味上の主語（of）"
+        "受動態"
       ]
     },
     {
       "id": "m032",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "来月のスピーチ大会に向けて、今は毎日練習する時間と落ち着いて集中できる静かな場所が必要だ。",
-      "context": null,
-      "underline": null,
+      "japanese": "駅まで迎えに来てくれるとは、彼はとても親切だった。",
       "model_answers": [
-        "For next month's speech contest, I now need time to practice every day and a quiet place to focus calmly.",
-        "To prepare for the speech contest next month, I need enough time for daily practice and a quiet place where I can concentrate."
+        "It was very kind of him to pick me up at the station.",
+        "He was very thoughtful to come meet me at the station."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "形容詞的・副詞的用法"
+        "不定詞"
       ]
     },
     {
       "id": "m033",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その説明書は専門用語が多すぎて、初めて使う人が一人で理解するのは難しかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "今は落ち着いて勉強できる静かな場所が必要だ。",
       "model_answers": [
-        "The manual contained too many technical terms for a first-time user to understand alone.",
-        "There were so many technical terms in the instruction manual that a beginner could not understand it on their own."
+        "I need a quiet place to study calmly right now.",
+        "Right now, I need somewhere quiet to focus on studying."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "too ... to"
+        "不定詞"
       ]
     },
     {
       "id": "m034",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼は以前この町に数年間住んでいたようで、地元の細い路地まで驚くほどよく知っている。",
-      "context": null,
-      "underline": null,
+      "japanese": "スピーチ大会に向けて、私は毎日練習している。",
       "model_answers": [
-        "He seems to have lived in this town for several years before, because he knows even the narrow local alleys surprisingly well.",
-        "It appears that he lived in this town for a few years in the past, since he is amazingly familiar with even the back streets."
+        "I practice every day to prepare for the speech contest.",
+        "In order to get ready for the speech contest, I practice daily."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "完了不定詞（seem to have p.p.）"
+        "不定詞"
       ]
     },
     {
       "id": "m035",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "最近の大雪の影響で、多くの列車が運休となり、大勢の通勤客が駅で何時間も待つことを余儀なくされた。",
-      "context": null,
-      "underline": null,
+      "japanese": "その説明書は難しすぎて、初心者には理解できなかった。",
       "model_answers": [
-        "Due to the recent heavy snow, many trains were canceled, which forced a large number of commuters to wait at the stations for hours.",
-        "Recent heavy snowfall caused numerous trains to stop running, forcing many commuters to wait for hours at the stations."
+        "The manual was too difficult for a beginner to understand.",
+        "The instructions were so hard that a beginner could not understand them."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "V + O + to V"
+        "不定詞"
       ]
     },
     {
       "id": "m036",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "父はいつも、大切なことを決める前には必ず自分の頭でしっかり考えさせてくれる。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼は以前、この町に数年間住んでいたようだ。",
       "model_answers": [
-        "My father always lets me think carefully for myself before making an important decision.",
-        "My dad always allows me to think carefully on my own before I make an important decision."
+        "He seems to have lived in this town for several years.",
+        "It appears that he lived in this town for a few years."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "使役動詞と原形不定詞"
+        "不定詞"
       ]
     },
     {
       "id": "m037",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "初めてそのプロジェクトを任されたとき、彼はただ自分の実力を正当に評価されたいだけだった。",
-      "context": null,
-      "underline": null,
+      "japanese": "大雪のため、多くの乗客が駅で何時間も待つ羽目になった。",
       "model_answers": [
-        "When he was put in charge of the project for the first time, he simply wanted to be judged fairly on his own ability.",
-        "When first assigned to lead the project, he just hoped to be evaluated fairly for what he could actually do."
+        "Heavy snow forced many passengers to wait at the station for hours.",
+        "The heavy snowfall caused many travelers to wait at the station for hours."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "受動態の不定詞"
+        "不定詞"
       ]
     },
     {
       "id": "m038",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "明日の大切な発表で本番に緊張しすぎないように、今夜は早めにベッドに入ってしっかり休むつもりだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "父はいつも私に自分の頭でしっかり考えさせてくれる。",
       "model_answers": [
-        "I slowed down my speaking speed so as not to make the audience feel confused.",
-        "I spoke more slowly in order not to confuse the listeners."
+        "My father always lets me think carefully for myself.",
+        "My dad always allows me to think through things on my own."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "so as not to / in order not to"
+        "不定詞"
       ]
     },
     {
       "id": "m039",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "初めての海外旅行では、荷造りの段階で何を持っていくべきか、また現地でどうやって移動すればいいか迷うものだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼はただ自分の実力を正当に評価されたいだけだった。",
       "model_answers": [
-        "On your first trip abroad, it is common to wonder what to pack and how to get around once you arrive.",
-        "When traveling overseas for the first time, people often feel unsure about what to bring and how to travel locally."
+        "He simply wanted to be judged fairly on his own ability.",
+        "He just hoped to be evaluated fairly for his skills."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "疑問詞 + to不定詞"
+        "不定詞"
       ]
     },
     {
       "id": "m040",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "正直に言うと、最初は新しい環境になじめるか不安だったが、今では毎日がとても充実している。",
-      "context": null,
-      "underline": null,
+      "japanese": "聴衆が混乱しないように、私はゆっくり話すことにした。",
       "model_answers": [
-        "To tell the truth, I was worried at first about whether I could fit into the new environment, but now every day feels very fulfilling.",
-        "To be honest, I was initially anxious about adjusting to the new environment, yet now I feel really satisfied with every day."
+        "I spoke slowly so as not to confuse the audience.",
+        "In order not to confuse the listeners, I slowed my speech."
       ],
-      "reference_answers": [],
       "tags": [
-        "不定詞",
-        "独立不定詞"
+        "不定詞"
       ]
     },
     {
       "id": "m041",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼は昨日の打ち合わせに遅刻したことを素直に認め、次回からは早めに家を出ることを提案した。",
-      "context": null,
-      "underline": null,
+      "japanese": "初めての海外旅行では、何を持っていくか迷うものだ。",
       "model_answers": [
-        "He honestly admitted arriving late to yesterday's meeting and suggested leaving home earlier next time.",
-        "He openly admitted being late for the meeting yesterday and suggested setting off earlier next time."
+        "On your first trip abroad, you often wonder what to pack.",
+        "People traveling abroad for the first time often wonder what to bring."
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "動名詞のみを目的語にとる動詞"
+        "不定詞"
       ]
     },
     {
       "id": "m042",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "コンビニで飲み物を買ったことは覚えているが、その後で机の上にあったメモを持っていくのを忘れてしまった。",
-      "context": null,
-      "underline": null,
+      "japanese": "正直に言うと、最初は新しい環境になじめるか不安だった。",
       "model_answers": [
-        "I remember putting the note on the desk, but I later forgot to take it with me.",
-        "I clearly recall leaving the note on my desk, yet I forgot to bring it along later."
+        "To tell the truth, I worried about the new environment at first.",
+        "To be honest, I was anxious about fitting into the new environment initially."
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "remember / forget + -ing と to V"
+        "不定詞"
       ]
     },
     {
       "id": "m043",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "明日、弟があなたの発表を見学しに行ってもかまいませんか。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼は昨日の会議に遅刻したことを素直に認めた。",
       "model_answers": [
-        "Would you mind my younger brother coming to watch your presentation tomorrow?",
-        "Do you mind my younger brother's attending your presentation tomorrow?"
+        "He honestly admitted arriving late to yesterday's meeting.",
+        "He openly admitted being late for the meeting yesterday."
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "動名詞の意味上の主語"
+        "動名詞"
       ]
     },
     {
       "id": "m044",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "誰でも、自分の努力を正当に認められず、他人とばかり比べられるのは嫌なものだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼女は次回からもっと早く家を出ることを提案した。",
       "model_answers": [
-        "Nobody likes having their efforts overlooked and being constantly compared with others.",
-        "No one enjoys seeing their hard work ignored while being compared to other people all the time."
+        "She suggested leaving home earlier starting next time.",
+        "She proposed setting off earlier from home next time."
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "受動態の動名詞（being p.p.）"
+        "動名詞"
       ]
     },
     {
       "id": "m045",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼は大事な試合の前に十分な睡眠をとらなかったことを、今でも深く後悔している。",
-      "context": null,
-      "underline": null,
+      "japanese": "メモを机に置いたのは覚えているが、持って行くのを忘れた。",
       "model_answers": [
-        "He still deeply regrets not having gotten enough sleep before the important match.",
-        "Even now, he strongly regrets failing to get sufficient sleep before that big game."
+        "I remember leaving the note on the desk, but forgot to take it.",
+        "I recall placing the memo on the desk, yet forgot to bring it."
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "完了形の動名詞（having p.p.）"
+        "動名詞"
       ]
     },
     {
       "id": "m046",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "週末は家でゲームをする代わりに、家族とキャンプに出かけるのを心から楽しみにしている。",
-      "context": null,
-      "underline": null,
+      "japanese": "明日、弟があなたの発表を見に行ってもかまいませんか。",
       "model_answers": [
-        "Instead of playing video games at home this weekend, I am really looking forward to going camping with my family.",
-        "I am genuinely looking forward to going on a camping trip with my family this weekend rather than staying home to play games."
+        "Would you mind my younger brother watching your presentation tomorrow?",
+        "Do you mind if my little brother attends your talk tomorrow?"
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "前置詞 + -ing（look forward to / instead of）"
+        "動名詞"
       ]
     },
     {
       "id": "m047",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もう過ぎてしまった失敗をいつまでも悔やんでいても仕方がない。気持ちを切り替え、次の試験に向けて準備を始めよう。",
-      "context": null,
-      "underline": null,
+      "japanese": "誰でも、他人とばかり比べられるのは嫌なものだ。",
       "model_answers": [
-        "It is no use regretting past mistakes forever; let's move on and start preparing for the next exam.",
-        "There is no point in regretting mistakes that are already in the past. Let's switch our mindset and start getting ready for the next test."
+        "Nobody likes being constantly compared with other people.",
+        "No one enjoys getting compared to others all the time."
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "It is no use -ing"
+        "動名詞"
       ]
     },
     {
       "id": "m048",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "そのドキュメンタリー映画はあまりにも感動的だったので、見ている途中で思わず涙を流してしまった。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼は試合の前に十分寝なかったことを今でも後悔している。",
       "model_answers": [
-        "The documentary film was so moving that I could not help crying while watching it.",
-        "Because the documentary was deeply touching, I could not help but shed tears halfway through."
+        "He still regrets not having gotten enough sleep before the game.",
+        "He still regrets failing to get sufficient sleep before the match."
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "cannot help -ing"
+        "動名詞"
       ]
     },
     {
       "id": "m049",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この美術館は駅から少し遠いが、世界的に有名な絵画がたくさん展示されているので、足を運ぶ価値が十分にある。",
-      "context": null,
-      "underline": null,
+      "japanese": "週末に家族とキャンプへ行くのをとても楽しみにしている。",
       "model_answers": [
-        "Although this art museum is a little far from the station, it is well worth visiting because many world-famous paintings are on display.",
-        "Even though the museum is somewhat far from the station, it is certainly worth a visit since it exhibits many internationally famous paintings."
+        "I am really looking forward to camping with my family this weekend.",
+        "I can't wait to go camping with my family this weekend."
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "worth -ing"
+        "動名詞"
       ]
     },
     {
       "id": "m050",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "新しい言語を習得するには、毎日少しずつでも単語を覚えたり音読したりすることに時間を費やすことが大切だ。",
-      "context": null,
-      "underline": null,
+      "japanese": "家でゲームをする代わりに、外へ散歩に出かけよう。",
       "model_answers": [
-        "To master a new language, it is important to spend time memorizing vocabulary and reading aloud, even a little bit every day.",
-        "In mastering a new language, spending time learning words and reading aloud every day—even for a short while—is essential."
+        "Instead of playing video games at home, let's take a walk.",
+        "Let's go for a walk rather than stay home playing games."
       ],
-      "reference_answers": [],
       "tags": [
-        "動名詞",
-        "spend time -ing"
+        "動名詞"
       ]
     },
     {
       "id": "m051",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "駅のホームで列車を待っている女性たちは、全員同じ制服を着ていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "もう終わった失敗をいつまでも悔やんでいても仕方がない。",
       "model_answers": [
-        "The women waiting for the train on the platform were all wearing the same uniform.",
-        "All the women who were waiting for the train on the station platform wore the same uniform."
+        "It is no use regretting past mistakes forever.",
+        "There is no point in dwelling on mistakes from the past."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "現在分詞の後置修飾"
+        "動名詞"
       ]
     },
     {
       "id": "m052",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "英語で書かれたその説明書は、中学生にも理解できるほど簡単だった。",
-      "context": null,
-      "underline": null,
+      "japanese": "その映画は感動的で、途中で思わず涙が出てしまった。",
       "model_answers": [
-        "The manual written in English was easy enough for junior high school students to understand.",
-        "The instructions written in English were so simple that even junior high school students could understand them."
+        "The movie was so moving that I could not help crying.",
+        "I couldn't help but shed tears during that touching film."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "過去分詞の後置修飾"
+        "動名詞"
       ]
     },
     {
       "id": "m053",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "祖父は先週中古車を買ったが、すぐに壊れたミラーを交換しなければならなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "少し遠くても、あの美術館は足を運ぶ価値が十分にある。",
       "model_answers": [
-        "My grandfather bought a used car last week, but he soon had to replace a broken mirror.",
-        "Last week, my grandfather purchased a secondhand car, but he needed to replace a broken mirror right away."
+        "Even if it is far, that museum is well worth visiting.",
+        "That art museum is definitely worth a visit despite the distance."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "過去分詞の前置修飾"
+        "動名詞"
       ]
     },
     {
       "id": "m054",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼の発表の結果は驚くべきものだったが、審査員たちはあまり驚いているようには見えなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は毎日少しずつ英単語を覚えることに時間を費やしている。",
       "model_answers": [
-        "The result of his presentation was surprising, but the judges did not seem very surprised.",
-        "Although the outcome of his presentation was surprising, the judges did not look particularly surprised."
+        "I spend time memorizing English words a little every day.",
+        "Every day, I devote a little time to learning English vocabulary."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "感情を表す分詞（surprising/surprised）"
+        "動名詞"
       ]
     },
     {
       "id": "m055",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "選手たちにとってその試合はわくわくする体験で、応援していた生徒たちもとても興奮していた。",
-      "context": null,
-      "underline": null,
+      "japanese": "電車を待っている女性たちは、全員同じ制服を着ていた。",
       "model_answers": [
-        "The match was an exciting experience for the players, and the students cheering for them were very excited.",
-        "For the players, the game was exciting, and the cheering students felt very excited as well."
+        "The women waiting for the train were all wearing matching uniforms.",
+        "All the women who were waiting for the train wore identical uniforms."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "感情を表す分詞（exciting/excited）"
+        "分詞"
       ]
     },
     {
       "id": "m056",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "渋滞に巻き込まれて遅れてしまったので、私は彼を雨の中で30分も待たせてしまった。",
-      "context": null,
-      "underline": null,
+      "japanese": "英語で書かれたその説明書は、とても分かりやすかった。",
       "model_answers": [
-        "Because I got stuck in traffic and arrived late, I kept him waiting in the rain for thirty minutes.",
-        "I was delayed by a traffic jam, so I left him waiting in the rain for half an hour."
+        "The manual written in English was very easy to understand.",
+        "The instructions written in English were simple to follow."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "SVOC（keep/leave + O + -ing）"
+        "分詞"
       ]
     },
     {
       "id": "m057",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その問題の原因は長年解明されないままだったが、最近の調査でついに明らかになった。",
-      "context": null,
-      "underline": null,
+      "japanese": "祖父は車の割れたミラーをすぐに交換しなければならなかった。",
       "model_answers": [
-        "The exact cause of the ancient city's collapse had remained unexplained for centuries.",
-        "For hundreds of years, the true reason behind the decline of the ancient city remained unknown."
+        "My grandfather soon had to replace the broken mirror on his car.",
+        "My grandpa needed to change his car's cracked mirror right away."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "SVC・SVOC（過去分詞の補語）"
+        "分詞"
       ]
     },
     {
       "id": "m058",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その老人は窓際に座って、庭で遊ぶ孫たちを静かに眺めていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "発表の結果は驚くべきものだったが、審査員は驚かなかった。",
       "model_answers": [
-        "The old man sat by the window quietly watching his grandchildren play in the garden.",
-        "Sitting near the window, the old man calmly watched his grandchildren playing in the yard."
+        "The presentation result was surprising, but the judges were not surprised.",
+        "Although the outcome was surprising, the judges did not look surprised."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "sit/stand + -ing"
+        "分詞"
       ]
     },
     {
       "id": "m059",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私はステージの裏で自分の名前が呼ばれるのを聞いたとき、少し緊張した。",
-      "context": null,
-      "underline": null,
+      "japanese": "その試合はわくわくする展開で、観客もとても興奮していた。",
       "model_answers": [
-        "While waiting backstage, I felt a little nervous when I heard my name called.",
-        "I became slightly nervous when I heard someone call my name while I waited backstage."
+        "The game was exciting, and the spectators felt very excited.",
+        "It was an exciting match, and the crowd grew really excited."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "知覚動詞 + O + 過去分詞"
+        "分詞"
       ]
     },
     {
       "id": "m060",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "海外出張に出発する前に、私は割れたスマートフォンの画面を修理してもらわなければならない。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は彼を雨の中で30分も待たせてしまった。",
       "model_answers": [
-        "I have to get my cracked smartphone screen repaired before I leave on my business trip abroad.",
-        "Before leaving for my overseas business trip, I must have the broken screen of my smartphone fixed."
+        "I kept him waiting in the rain for thirty minutes.",
+        "I ended up leaving him waiting in the rain for half an hour."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞",
-        "使役動詞（have/get + O + 過去分詞）"
+        "分詞"
       ]
     },
     {
       "id": "m061",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "駅の改札を出たとき、私は偶然中学時代の恩師に出会った。",
-      "context": null,
-      "underline": null,
+      "japanese": "その問題の原因は何年もの間、解明されないままだった。",
       "model_answers": [
-        "Leaving the ticket gate at the station, I ran into my junior high school teacher by chance.",
-        "When I exited the station ticket gate, I happened to meet my former junior high school teacher."
+        "The cause of the problem remained unexplained for many years.",
+        "For years, the reason behind the problem stayed unknown."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "時を表す分詞構文"
+        "分詞"
       ]
     },
     {
       "id": "m062",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "疲れていてそれ以上歩く気にならなかったので、私たちは近くのカフェで一休みすることにした。",
-      "context": null,
-      "underline": null,
+      "japanese": "その老人は窓際に座って、静かに庭を眺めていた。",
       "model_answers": [
-        "Feeling tired and unwilling to walk any further, we decided to take a break at a nearby cafe.",
-        "Since we were too tired to keep walking, we chose to rest at a cafe nearby."
+        "The old man sat by the window, quietly watching the garden.",
+        "Sitting near the window, the old man silently looked at the yard."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "理由を表す分詞構文"
+        "分詞"
       ]
     },
     {
       "id": "m063",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女はいつもお気に入りの音楽を聴きながら、通学電車の中で英単語を暗記している。",
-      "context": null,
-      "underline": null,
+      "japanese": "ステージ裏で自分の名前が呼ばれるのを聞いて緊張した。",
       "model_answers": [
-        "She always memorizes English vocabulary on the train to school, listening to her favorite music.",
-        "While listening to her favorite music, she always studies English words on her way to school by train."
+        "I felt nervous when I heard my name called backstage.",
+        "Hearing someone call my name backstage made me feel nervous."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "同時動作（while）"
+        "分詞"
       ]
     },
     {
       "id": "m064",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "激しい台風が昨夜その町を襲い、多くの家屋が停電したままになった。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は割れたスマホの画面を修理してもらわなければならない。",
       "model_answers": [
-        "A severe typhoon hit the town last night, leaving many houses without electricity.",
-        "Last night, a powerful typhoon struck the town, and as a result, many homes lost power."
+        "I need to get my cracked phone screen repaired.",
+        "I have to have the broken screen on my phone fixed."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "結果を表す分詞構文"
+        "分詞"
       ]
     },
     {
       "id": "m065",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "どの道を通れば空港へ早く着くか分からなかったので、彼は地図アプリを確認した。",
-      "context": null,
-      "underline": null,
+      "japanese": "駅を出たとき、私は偶然昔の先生に出会った。",
       "model_answers": [
-        "Not knowing which road would get him to the airport faster, he checked a map app.",
-        "Since he did not know the quickest route to the airport, he opened a map application."
+        "Leaving the station, I ran into my former teacher.",
+        "When I exited the station, I met my old teacher by chance."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "否定の分詞構文（Not knowing）"
+        "分詞構文"
       ]
     },
     {
       "id": "m066",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その湖は丘の上から見ると、まるで大きな鏡のように輝いていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "とても疲れていたので、私たちは近くのカフェで休んだ。",
       "model_answers": [
-        "Seen from the top of the hill, the lake shone like a giant mirror.",
-        "When viewed from the hilltop, the lake sparkled as if it were a huge mirror."
+        "Feeling very tired, we rested at a nearby cafe.",
+        "Since we felt exhausted, we took a break at a cafe nearby."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "受動の分詞構文（Seen from）"
+        "分詞構文"
       ]
     },
     {
       "id": "m067",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "レポートを提出し終えてから、私は友達と夕食を食べに大学近くのレストランへ行った。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼女はいつも音楽を聴きながら電車で英単語を覚えている。",
       "model_answers": [
-        "Having submitted my report, I finally felt relieved and drank a cup of warm coffee.",
-        "After I had submitted the report, I felt a sense of relief and enjoyed some hot coffee."
+        "She always studies English words on the train, listening to music.",
+        "While listening to music, she always memorizes English words on the train."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "完了の分詞構文（Having + p.p.）"
+        "分詞構文"
       ]
     },
     {
       "id": "m068",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "空の暗い雲の様子から判断すると、私たちが駅に着く前に雨が降り出しそうだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "激しい台風がその町を襲い、多くの家が停電したままになった。",
       "model_answers": [
-        "Judging from the dark clouds in the sky, it is likely to start raining before we get to the station.",
-        "To judge by the dark clouds overhead, rain will probably begin before we arrive at the station."
+        "A severe typhoon hit the town, leaving many houses without power.",
+        "A strong typhoon struck the town, so many homes lost electricity."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "独立分詞構文（Judging from）"
+        "分詞構文"
       ]
     },
     {
       "id": "m069",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼の年齢を考慮すると、彼がそれほどの速さでフルマラソンを完走したのは驚くべきことだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "空港への道が分からなかったので、彼は地図アプリを確認した。",
       "model_answers": [
-        "Considering his age, it is amazing that he finished a full marathon at such a fast pace.",
-        "Given how old he is, his completing a full marathon that quickly is remarkable."
+        "Not knowing the way to the airport, he checked a map app.",
+        "Because he didn't know the airport route, he checked a map app."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "独立分詞構文（Considering）"
+        "分詞構文"
       ]
     },
     {
       "id": "m070",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女は腕を組んだまま目を閉じて、指揮者の合図を静かに待っていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "丘から見ると、その湖は大きな鏡のように輝いていた。",
       "model_answers": [
-        "With her arms folded and her eyes closed, she waited quietly for the conductor's signal.",
-        "She waited silently for the conductor's cue, with her arms crossed and her eyes shut."
+        "Seen from the hill, the lake shone like a giant mirror.",
+        "When viewed from the hilltop, the lake sparkled like a huge mirror."
       ],
-      "reference_answers": [],
       "tags": [
-        "分詞構文",
-        "付帯状況（with + O + p.p.）"
+        "分詞構文"
       ]
     },
     {
       "id": "m071",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "昨日私のプレゼンテーションに有益な質問をしてくれた学生は、海外から来た留学生だった。",
-      "context": null,
-      "underline": null,
+      "japanese": "レポートを提出し終えてから、私は友達と夕食を食べに行った。",
       "model_answers": [
-        "The student who asked helpful questions during my presentation yesterday was an exchange student from abroad.",
-        "Yesterday, the student that raised useful questions about my presentation turned out to be an international student."
+        "Having submitted my report, I went to dinner with a friend.",
+        "After I had turned in my report, I ate dinner with a friend."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "主格（who/that）"
+        "分詞構文"
       ]
     },
     {
       "id": "m072",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女が先月始めたボランティア活動は、誰もが予想していた以上に地域の人々に喜ばれている。",
-      "context": null,
-      "underline": null,
+      "japanese": "暗い雲から判断すると、もうすぐ雨が降り出しそうだ。",
       "model_answers": [
-        "The volunteer work she started last month has been welcomed by the local community more than anyone expected.",
-        "The volunteer work she began last month has been welcomed by local residents more than anyone had anticipated."
+        "Judging from the dark clouds, it will rain very soon.",
+        "Going by those dark clouds, rain is likely to start soon."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "目的格の省略"
+        "分詞構文"
       ]
     },
     {
       "id": "m073",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私たちは、屋上から街全体を見渡せる古いホテルに一泊することにした。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼の年齢を考えると、フルマラソン完走は実に立派だ。",
       "model_answers": [
-        "We decided to stay one night at an old hotel whose rooftop overlooks the entire city.",
-        "We chose to spend a night in an old hotel with a rooftop that commands a view of the whole city."
+        "Considering his age, completing a full marathon is truly remarkable.",
+        "Given how old he is, his finishing a full marathon is impressive."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "所有格（whose）"
+        "分詞構文"
       ]
     },
     {
       "id": "m074",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼が卒業後に働きたいと願っている会社は、環境問題の解決に力を入れている。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼女は腕を組んだまま、指揮者の合図を静かに待っていた。",
       "model_answers": [
-        "The company for which he hopes to work after graduation focuses on solving environmental problems.",
-        "The company he wants to work for after graduating puts great effort into tackling environmental issues."
+        "With her arms folded, she waited quietly for the conductor's cue.",
+        "She waited silently for the conductor's signal with her arms crossed."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "前置詞 + which"
+        "分詞構文"
       ]
     },
     {
       "id": "m075",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "面接で最も大切なのは、自分がこれまで学んだことを自分の言葉で正直に伝えることだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "良い質問をしてくれた学生は、留学生だった。",
       "model_answers": [
-        "What matters most in an interview is to express what you have learned honestly in your own words.",
-        "The most important thing in an interview is explaining honestly in your own words the things you have learned so far."
+        "The student who asked a good question was an exchange student.",
+        "The student that asked a helpful question was an international student."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "what（先行詞を含む関係代名詞）"
+        "関係代名詞"
       ]
     },
     {
       "id": "m076",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私の姉は京都の大学で建築を学んでいるが、来年からドイツへ留学する予定だ。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼女が始めたボランティア活動は、地域の人々に喜ばれている。",
       "model_answers": [
-        "My older sister, who studies architecture at a university in Kyoto, is planning to study abroad in Germany next year.",
-        "My older sister is studying architecture at a university in Kyoto, and she plans to go to Germany to study next year."
+        "The volunteer work she started is welcomed by local residents.",
+        "The volunteer activity that she began delights people in the community."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "非制限用法（, who）"
+        "関係代名詞"
       ]
     },
     {
       "id": "m077",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "父は毎朝欠かさず30分間ジョギングを続けており、そのおかげで以前よりずっと健康的になった。",
-      "context": null,
-      "underline": null,
+      "japanese": "私たちは屋上から街が見える古いホテルに泊まった。",
       "model_answers": [
-        "My father jogs for thirty minutes every morning without fail, which has made him much healthier than before.",
-        "My father keeps jogging for half an hour every morning, and as a result, he has become far healthier than he used to be."
+        "We stayed at an old hotel whose rooftop overlooks the city.",
+        "We stayed in an old hotel with a rooftop overlooking the city."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "非制限用法（前文全体を受ける , which）"
+        "関係代名詞"
       ]
     },
     {
       "id": "m078",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "これは、私が大学生活で最も役に立つと思う資格の一つだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼が働きたい会社は、環境保護に力を入れている。",
       "model_answers": [
-        "This is one of the qualifications that I think will be most useful in university life.",
-        "This is one of the certificates I believe will be the most helpful during college."
+        "The company for which he wants to work prioritizes environmental protection.",
+        "The company he hopes to work for focuses on protecting the environment."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "連鎖関係代名詞"
+        "関係代名詞"
       ]
     },
     {
       "id": "m079",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "そのワークショップには約30人の学生が参加したが、そのほとんどが地域外から来ていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "面接で最も大切なのは、正直に話すことだ。",
       "model_answers": [
-        "About thirty students participated in the workshop, most of whom came from outside the area.",
-        "Around thirty students took part in the workshop, and the majority of them were from outside the region."
+        "What matters most in an interview is speaking honestly.",
+        "The most important thing in an interview is to be honest."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "数量表現 + of whom"
+        "関係代名詞"
       ]
     },
     {
       "id": "m080",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "美術館には有名な絵画が数多く展示されていたが、そのうちいくつかは撮影が許可されていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "学んだことを自分の言葉で伝えてください。",
       "model_answers": [
-        "The art museum exhibited many famous paintings, some of which could be photographed.",
-        "Many well-known paintings were displayed at the museum, and photography was permitted for several of them."
+        "Please express what you have learned in your own words.",
+        "Please explain the things you learned using your own words."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係代名詞",
-        "数量表現 + of which"
+        "関係代名詞"
       ]
     },
     {
       "id": "m081",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "ここは、私が高校時代に毎週末友達と勉強していた静かな市立図書館だ。",
-      "context": null,
-      "underline": null,
+      "japanese": "姉は京都に住んでいるが、来年ドイツへ留学する予定だ。",
       "model_answers": [
-        "This is the quiet city library where I used to study with my friends every weekend in high school.",
-        "This is the quiet municipal library at which I studied with my friends every weekend when I was in high school."
+        "My sister, who lives in Kyoto, plans to study in Germany next year.",
+        "My sister lives in Kyoto, and she will study abroad in Germany next year."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "関係副詞 where"
+        "関係代名詞"
       ]
     },
     {
       "id": "m082",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "初めて自分の給料で両親に夕食をごちそうした日のことを、私は決して忘れない。",
-      "context": null,
-      "underline": null,
+      "japanese": "父は毎朝ジョギングをしており、そのおかげでとても健康だ。",
       "model_answers": [
-        "I will never forget the day when I treated my parents to dinner with my first paycheck.",
-        "I will never forget the day on which I paid for my parents' dinner using my own salary for the first time."
+        "My father jogs every morning, which keeps him very healthy.",
+        "My dad goes jogging each morning, and that keeps him healthy."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "関係副詞 when"
+        "関係代名詞"
       ]
     },
     {
       "id": "m083",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私たちがその問題を解決した方法は、他のチームメンバーにとっても大いに参考になった。",
-      "context": null,
-      "underline": null,
+      "japanese": "これは大学で最も役に立つと思う授業だ。",
       "model_answers": [
-        "The way we solved that difficult problem was very useful to the rest of the team.",
-        "The rest of the team learned a lot from how we approached that challenging problem."
+        "This is a class that I think will be most useful.",
+        "This is a course I believe will be the most helpful."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "関係副詞 how / the way"
+        "関係代名詞"
       ]
     },
     {
       "id": "m084",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私たちは来月金沢へ旅行する予定だが、そこでは伝統工芸や新鮮な海鮮料理を楽しむことができる。",
-      "context": null,
-      "underline": null,
+      "japanese": "30人の学生がそのイベントに参加し、大半が市外から来た。",
       "model_answers": [
-        "We plan to travel to Kanazawa next month, where we can enjoy traditional crafts and fresh seafood.",
-        "Next month, we are going on a trip to Kanazawa, and there we will be able to enjoy traditional crafts and fresh seafood."
+        "Thirty students joined the event, most of whom came from out of town.",
+        "Thirty students attended the event, and most were from outside the city."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "非制限用法（, where）"
+        "関係代名詞"
       ]
     },
     {
       "id": "m085",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "なぜ彼があれほど急いで予定を変更したのか、私にはまだ本当の理由が分からない。",
-      "context": null,
-      "underline": null,
+      "japanese": "美術館には有名な絵が多くあり、いくつかは撮影できた。",
       "model_answers": [
-        "I still do not know why he changed his schedule in such a hurry.",
-        "I am still not sure of the real reason why he altered his plans so suddenly."
+        "The museum displayed many famous paintings, some of which could be photographed.",
+        "The museum showed many well-known paintings, and visitors could photograph several of them."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "関係副詞 why（先行詞の省略）"
+        "関係代名詞"
       ]
     },
     {
       "id": "m086",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この規則に違反する人は誰でも、例外なく厳しい処分を受けることになる。",
-      "context": null,
-      "underline": null,
+      "japanese": "ここは私が高校時代に勉強していた図書館だ。",
       "model_answers": [
-        "Whoever violates this rule will face severe punishment without exception.",
-        "Anyone who breaks this rule will be strictly punished with no exceptions."
+        "This is the library where I studied in high school.",
+        "This is the library at which I used to study in high school."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "whoever（名詞節）"
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m087",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "これから何が起ころうとも、私たちは最後まで協力してこの計画をやり遂げるつもりだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "初めて両親に夕食をごちそうした日を私は忘れない。",
       "model_answers": [
-        "Whatever happens from now on, we intend to cooperate and complete this project to the end.",
-        "No matter what happens from here, we plan to work together and see this project through."
+        "I will never forget the day when I treated my parents to dinner.",
+        "I won't forget the day on which I bought my parents dinner."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "whatever（譲歩）"
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m088",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "どんなに仕事が忙しくても、彼女は毎日家族と夕食を取る時間を作るようにしている。",
-      "context": null,
-      "underline": null,
+      "japanese": "私たちがその問題を解決した方法は、チーム全体に役立った。",
       "model_answers": [
-        "However busy she is with work, she tries to make time to have dinner with her family every day.",
-        "No matter how busy her job gets, she makes a point of eating dinner with her family every day."
+        "The way we solved the problem helped the entire team.",
+        "The whole team benefited from how we solved that problem."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "however + 形容詞/副詞"
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m089",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "将来どこに住むことになっても、私は故郷で過ごした子ども時代の思い出を大切にしたい。",
-      "context": null,
-      "underline": null,
+      "japanese": "私たちは金沢へ旅行する予定で、そこでは新鮮な海鮮が楽しめる。",
       "model_answers": [
-        "Wherever I end up living in the future, I want to cherish the memories of my childhood in my hometown.",
-        "No matter where I live in the future, I would like to treasure my childhood memories from my hometown."
+        "We plan to visit Kanazawa, where we can enjoy fresh seafood.",
+        "We are traveling to Kanazawa, and there we can eat fresh seafood."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "wherever"
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m090",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "午前と午後のどちらのコースを選んでも、参加者は同じ内容の実験を体験できる。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼が予定を変更した理由が私には分からない。",
       "model_answers": [
-        "Whichever course participants choose, morning or afternoon, they can experience the same experiment.",
-        "Whether participants pick the morning or the afternoon course, they will be able to experience the same experiment."
+        "I do not know the reason why he changed his plans.",
+        "I don't understand why he altered his schedule."
       ],
-      "reference_answers": [],
       "tags": [
-        "関係副詞・複合関係詞",
-        "whichever（譲歩）"
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m091",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "新しいパソコンは、以前使っていたものほど起動に時間がかからない。",
-      "context": null,
-      "underline": null,
+      "japanese": "この規則を破る人は誰でも、厳しい処分を受ける。",
       "model_answers": [
-        "My new computer does not take as long to start up as the one I used before.",
-        "My new computer takes less time to start up than the one I used previously."
+        "Whoever breaks this rule will face severe punishment.",
+        "Anyone who violates this rule will be strictly punished."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "原級比較（not as...as）"
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m092",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "今年の夏は、異常気象の影響で例年よりはるかに暑くなると予測されている。",
-      "context": null,
-      "underline": null,
+      "japanese": "何が起ころうとも、私たちはこの計画を最後までやり遂げる。",
       "model_answers": [
-        "This summer is predicted to be far hotter than usual due to extreme weather.",
-        "Because of abnormal weather patterns, this summer is expected to be much hotter than average."
+        "Whatever happens, we will carry out this plan to the end.",
+        "No matter what happens, we will see this project through."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "比較級の強調（far/much）"
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m093",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "新しい駅のホームは、以前のホームのおよそ2倍の広さがある。",
-      "context": null,
-      "underline": null,
+      "japanese": "どんなに忙しくても、彼女は毎日家族と夕食をとる。",
       "model_answers": [
-        "The new station platform is about twice as large as the old one.",
-        "The size of the new platform at the station is roughly double that of the previous one."
+        "However busy she is, she eats dinner with her family daily.",
+        "No matter how busy she gets, she has dinner with her family every day."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "倍数表現（twice as...as）"
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m094",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私は以前よりずっと少ない時間で同じ量の作業を終わらせることができ、ミスも少なくなった。",
-      "context": null,
-      "underline": null,
+      "japanese": "どこに住んでも、私は故郷の思い出を大切にしたい。",
       "model_answers": [
-        "I can finish the same amount of work in much less time than before, and I make fewer mistakes.",
-        "Compared with before, it takes me far less time to complete the same amount of work, with fewer errors."
+        "Wherever I live, I want to cherish memories of my hometown.",
+        "No matter where I end up living, I'll treasure my hometown memories."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "数量の比較（less/fewer）"
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m095",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "ある分野について深く学べば学ぶほど、自分の知らないことがいかに多いかに気づく。",
-      "context": null,
-      "underline": null,
+      "japanese": "どちらのコースを選んでも、同じ実験を体験できる。",
       "model_answers": [
-        "The more deeply you study a field, the more you realize how much you do not know.",
-        "As you learn more deeply about a subject, you increasingly notice how little you actually know."
+        "Whichever course you choose, you can try the same experiment.",
+        "No matter which course you pick, the experiment is the same."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "the + 比較級..., the + 比較級..."
+        "関係副詞・複合関係詞"
       ]
     },
     {
       "id": "m096",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その歴史の論文は、私が思っていたほど難解ではなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "新しいパソコンは、古いものほど起動に時間がかからない。",
       "model_answers": [
-        "That history essay was less difficult than I had expected.",
-        "That history paper was not as hard to understand as I had thought."
+        "My new laptop doesn't take as long to start as the old one.",
+        "The new computer starts up faster than the old one did."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "劣等比較（less...than）"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m097",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼が会議で反対したのは、計画の内容そのものというより、むしろ十分な議論が行われていないためだった。",
-      "context": null,
-      "underline": null,
+      "japanese": "今年の夏は、例年よりはるかに暑くなると予想されている。",
       "model_answers": [
-        "He opposed the plan at the meeting not so much because of its content as because there had not been enough discussion.",
-        "His objection at the meeting was due less to the content of the plan than to the lack of sufficient discussion."
+        "This summer is expected to be much hotter than usual.",
+        "This summer is forecast to be far hotter than average."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "not so much A as B"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m098",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その映画は怖いというよりは、むしろ考えさせられる作品だった。",
-      "context": null,
-      "underline": null,
+      "japanese": "新しい駅のホームは、以前のホームの約2倍の広さがある。",
       "model_answers": [
-        "The movie was more thought-provoking than scary.",
-        "Rather than being scary, the film made the audience think deeply."
+        "The new station platform is about twice as large as the old one.",
+        "The new platform is roughly double the size of the previous one."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "more A than B（性質の比較）"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m099",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この地方の冬の平均気温は、東京のそれよりも5度ほど低い。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は以前よりずっと少ない時間で仕事を終えられる。",
       "model_answers": [
-        "The average winter temperature in this region is about five degrees lower than that of Tokyo.",
-        "In winter, the average temperature in this area is roughly five degrees lower than Tokyo's."
+        "I can finish my work in much less time than before.",
+        "It takes me far less time to complete my work now."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "比較対象の統一（that of）"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m100",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "現代の自動車の安全基準は、30年前の自動車の基準よりもはるかに厳しい。",
-      "context": null,
-      "underline": null,
+      "japanese": "練習のおかげで、彼女は以前よりミスが少なくなった。",
       "model_answers": [
-        "The safety standards of modern cars are much stricter than those of cars thirty years ago.",
-        "Modern automobiles have far stricter safety standards than cars from thirty years ago did."
+        "Thanks to practice, she makes fewer mistakes than before.",
+        "Because of practice, she doesn't make as many mistakes as before."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（基本・倍数・強調）",
-        "比較対象の統一（those of）"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m101",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "仕事で成功するためには、知識に劣らずコミュニケーション能力が重要だ。",
-      "context": null,
-      "underline": null,
+      "japanese": "深く学べば学ぶほど、知らないことが多いと気づく。",
       "model_answers": [
-        "For success at work, communication skills are no less important than knowledge.",
-        "Communication skills are just as important as knowledge if you want to succeed at work."
+        "The more you learn, the more you notice how little you know.",
+        "As you study more deeply, you realize more about what you don't know."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "no less...than"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m102",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その会議に参加した学生は、せいぜい15人だった。",
-      "context": null,
-      "underline": null,
+      "japanese": "その歴史の論文は、私が思っていたほど難しくなかった。",
       "model_answers": [
-        "Not more than fifteen students attended the meeting.",
-        "At most fifteen students took part in the meeting."
+        "That history paper was less difficult than I had expected.",
+        "That history essay was not as hard as I thought."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "not more than / at most"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m103",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼は健康上の理由で、もう以前のように長時間働くことはできない。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼は内容そのものというより、準備不足のせいで反対した。",
       "model_answers": [
-        "For health reasons, he can no longer work long hours as he used to.",
-        "Because of his health, he cannot work long hours like before any longer."
+        "He objected not so much to the idea as to the poor preparation.",
+        "His objection was less about the idea than the lack of preparation."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "no longer / any longer"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m104",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "昨日のチャリティーコンサートには、500人もの人々が集まった。",
-      "context": null,
-      "underline": null,
+      "japanese": "その映画は怖いというより、むしろ考えさせられる内容だった。",
       "model_answers": [
-        "As many as five hundred people gathered at yesterday's charity concert.",
-        "No fewer than five hundred people attended yesterday's charity concert."
+        "That movie was more thought-provoking than genuinely scary.",
+        "Rather than being scary, the film made you think."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "as many as"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m105",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "これは、私がこれまで読んだ中で最も感動的な小説だ。",
-      "context": null,
-      "underline": null,
+      "japanese": "ここでの冬の気温は、東京のそれより5度低い。",
       "model_answers": [
-        "This is the most moving novel I have ever read.",
-        "I have never read a more touching novel than this one."
+        "The winter temperature here is five degrees lower than that of Tokyo.",
+        "In winter, temperatures here are five degrees lower than Tokyo's."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "最上級 (ever + p.p.)"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m106",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "受験生にとって、毎日コツコツ努力することほど大切なものはない。",
-      "context": null,
-      "underline": null,
+      "japanese": "今の車の安全基準は、昔の車の基準より厳しい。",
       "model_answers": [
-        "Nothing is more important for students preparing for entrance exams than making steady efforts every day.",
-        "For students taking entrance exams, there is nothing as important as making a steady effort every day."
+        "Today's car safety standards are stricter than those of past cars.",
+        "Modern cars have stricter safety standards than older cars did."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "nothing is more...than"
+        "比較（基本・倍数・強調）"
       ]
     },
     {
       "id": "m107",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "京都は、日本で最も人気のある観光地の一つである。",
-      "context": null,
-      "underline": null,
+      "japanese": "成功には、知識に劣らず対話力が重要だ。",
       "model_answers": [
-        "Kyoto is one of the most popular tourist destinations in Japan.",
-        "Kyoto is among the most popular sightseeing spots in Japan."
+        "Communication skills are no less important than knowledge for success.",
+        "To succeed, communication skills are just as important as knowledge."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "one of the 最上級"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m108",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私が試した3つのアプリの中で、これが群を抜いて使いやすい。",
-      "context": null,
-      "underline": null,
+      "japanese": "その会議に参加した学生は、せいぜい15人だった。",
       "model_answers": [
-        "Of the three apps I tried, this one is by far the easiest to use.",
-        "This app is easily the most user-friendly among the three that I tested."
+        "Not more than fifteen students attended the meeting.",
+        "At most fifteen students took part in the meeting."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "by far + 最上級"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m109",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私は混んだ電車で通勤するより、自転車で通う方が好きだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼は健康上の理由で、もう長時間働けない。",
       "model_answers": [
-        "I prefer cycling to work to taking a crowded train every morning.",
-        "I would rather ride my bicycle to work than take a packed train each morning."
+        "For health reasons, he can no longer work long hours.",
+        "Because of his health, he cannot work long hours anymore."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "prefer A to B / would rather"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m110",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "このスマートフォンは、価格が同じくらいの他のモデルより電池の持ちが優れている。",
-      "context": null,
-      "underline": null,
+      "japanese": "昨日のコンサートには、500人もの人が集まった。",
       "model_answers": [
-        "This smartphone is superior to other models of a similar price in battery life.",
-        "The battery life of this smartphone is better than that of other similarly priced models."
+        "As many as five hundred people attended yesterday's concert.",
+        "No fewer than five hundred people showed up at yesterday's concert."
       ],
-      "reference_answers": [],
       "tags": [
-        "比較（慣用・最上級）",
-        "superior to"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m111",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もし私があなたの立場なら、そんな危険な仕事は引き受けないだろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "これは私がこれまで読んだ中で最も感動的な小説だ。",
       "model_answers": [
-        "If I were in your position, I would not accept such a dangerous job.",
-        "If I were you, I wouldn't take on a risky job like that."
+        "This is the most moving novel I have ever read.",
+        "I have never read a more touching novel than this one."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "仮定法過去"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m112",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もしもっと早く家を出発していたら、私たちは始発電車に間に合っていただろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "毎日コツコツ努力することほど大切なものはない。",
       "model_answers": [
-        "If we had left home earlier, we would have caught the first train.",
-        "We could have made the first train if we had started out from home sooner."
+        "Nothing is more important than making steady efforts every day.",
+        "There is nothing as valuable as working steadily every day."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "仮定法過去完了"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m113",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もし昨日あの忠告を聞いていたら、今ごろこんなに困っていないのに。",
-      "context": null,
-      "underline": null,
+      "japanese": "京都は日本で最も人気のある観光地の一つだ。",
       "model_answers": [
-        "If I had listened to that advice yesterday, I would not be in such trouble now.",
-        "Had I followed that advice yesterday, I wouldn't be facing this problem right now."
+        "Kyoto is one of the most popular tourist spots in Japan.",
+        "Kyoto is among the most visited sightseeing places in Japan."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "混合仮定法（過去→現在）"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m114",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私も兄のように英語がペラペラ話せたらいいのになあ。",
-      "context": null,
-      "underline": null,
+      "japanese": "その3つのアプリの中で、これが群を抜いて使いやすい。",
       "model_answers": [
-        "I wish I could speak English fluently like my older brother.",
-        "I really wish I were able to speak English as fluently as my older brother."
+        "Of the three apps, this one is by far the easiest to use.",
+        "Among those three apps, this one is easily the most user-friendly."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "I wish + 仮定法過去"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m115",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "高校時代にもっとたくさんの本を読んでおけばよかったなあ。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は満員電車より、自転車で通勤する方が好きだ。",
       "model_answers": [
-        "I wish I had read more books when I was in high school.",
-        "I regret not reading more books during my high school days."
+        "I prefer biking to work to taking a crowded train.",
+        "I would rather ride my bike to work than take a packed train."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "I wish + 仮定法過去完了"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m116",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女はまるでそのことについて何でも知っているかのように振る舞う。",
-      "context": null,
-      "underline": null,
+      "japanese": "このスマホは他のモデルより電池の持ちが優れている。",
       "model_answers": [
-        "She acts as if she knew everything about it.",
-        "She behaves as though she were familiar with all aspects of the matter."
+        "This phone is superior to other models in battery life.",
+        "This smartphone's battery life is better than that of other models."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "as if + 仮定法過去"
+        "比較（慣用・最上級）"
       ]
     },
     {
       "id": "m117",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼はまるで幽霊でも見たかのように青ざめた顔をしていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "もし私があなたの立場なら、その提案は断るだろう。",
       "model_answers": [
-        "He looked pale, as if he had seen a ghost.",
-        "He had a pale face, just as though he had actually seen a ghost."
+        "If I were in your position, I would turn down that offer.",
+        "Were I in your place, I wouldn't accept that proposal."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "as if + 仮定法過去完了"
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m118",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "万が一、明日大雨が降ったら、その野外イベントは延期されるだろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "もっと早く家を出ていたら、始発電車に間に合っていただろう。",
       "model_answers": [
-        "If it should rain heavily tomorrow, the outdoor event would be postponed.",
-        "If it happens to rain heavily tomorrow, the outdoor event will be put off."
+        "If we had left home earlier, we would have caught the first train.",
+        "Had we left home earlier, we would have made the first train."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "if S should V（万一）"
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m119",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "自分のパソコンさえ持っていればなあ！",
-      "context": null,
-      "underline": null,
+      "japanese": "昨日彼の忠告を聞いていれば、今困っていないのに。",
       "model_answers": [
-        "If only I had my own computer!",
-        "I wish I had a computer of my own!"
+        "If I had followed his advice yesterday, I wouldn't be in trouble now.",
+        "Had I taken his advice yesterday, I would be doing fine right now."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "If only..."
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m120",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もしバスに乗り遅れて、面接に遅刻したらどうしよう。",
-      "context": null,
-      "underline": null,
+      "japanese": "兄のように英語を流暢に話せたらいいのに。",
       "model_answers": [
-        "What if I miss the bus and arrive late for the interview?",
-        "What would happen if I missed the bus and got to the interview late?"
+        "I wish I could speak English fluently like my brother.",
+        "I wish I were able to speak English as fluently as my brother."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（基本）",
-        "What if..."
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m121",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "インターネットがなければ、私たちの日常生活はこれほど便利ではないだろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "高校時代にもっと本を読んでおけばよかった。",
       "model_answers": [
-        "If it were not for the internet, our daily lives would not be so convenient.",
-        "Without the internet, our everyday life would be much less convenient."
+        "I wish I had read more books in high school.",
+        "I regret not reading more books during high school."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "If it were not for / Without"
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m122",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "あなたの助けがなかったら、私たちは時間内にその計画を終えることができなかっただろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼女はまるでその計画を全部知っているかのように話す。",
       "model_answers": [
-        "If it had not been for your help, we could not have finished the project on time.",
-        "But for your assistance, we would have been unable to complete the plan in time."
+        "She talks as if she knew everything about the plan.",
+        "She speaks as though she were familiar with the whole plan."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "If it had not been for / But for"
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m123",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "メモを取っておいてよかった。さもなければ、大事な細部を忘れていただろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼はまるで悪い知らせを聞いたかのように青ざめていた。",
       "model_answers": [
-        "I'm glad I took notes; otherwise, I would have forgotten the important details.",
-        "It's a good thing I wrote things down, or I would have forgotten the key points."
+        "He looked pale, as if he had heard bad news.",
+        "His face was pale, as though he had just heard bad news."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "otherwise（暗示的仮定法）"
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m124",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私たちがプラスチックごみを減らすために行動を起こすべき時がとっくに来ている。",
-      "context": null,
-      "underline": null,
+      "japanese": "万が一明日大雨が降ったら、イベントは延期されるだろう。",
       "model_answers": [
-        "It is high time you stopped putting off your homework and started studying for finals.",
-        "You really should have stopped delaying your homework by now and begun preparing for the final exams."
+        "If it should rain heavily tomorrow, the event would be postponed.",
+        "If it happens to rain hard tomorrow, the event will be delayed."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "It is high time + 過去形"
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m125",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もう少し注意深く確認していれば、その計算ミスに気づいただろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "自分専用の静かな部屋さえあればなあ！",
       "model_answers": [
-        "Had I checked more carefully, I would have noticed the calculation mistake.",
-        "If I had reviewed it more carefully, I would have caught the calculation error."
+        "If only I had a quiet room of my own!",
+        "I really wish I had my own quiet room!"
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "仮定法の倒置 (Had S p.p.)"
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m126",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "本当の友達なら、あなたが困っている時に見捨てたりはしないだろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "もし面接に遅刻したらどうしよう。",
       "model_answers": [
-        "A true friend would never abandon you when you are in trouble.",
-        "Anyone who is really your friend would not turn their back on you in times of need."
+        "What if I show up late for the interview?",
+        "What would happen if I arrived late for the interview?"
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "主語に含まれる仮定法"
+        "仮定法（基本）"
       ]
     },
     {
       "id": "m127",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼の英語を聞いたら、あなたは彼がイギリス出身だと思うだろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "インターネットがなければ、生活はこれほど便利ではないだろう。",
       "model_answers": [
-        "To hear him speak English, you would think he is from Britain.",
-        "If you heard him speaking English, you would assume he comes from the UK."
+        "Without the internet, life would not be so convenient.",
+        "If it were not for the internet, life would be much less convenient."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "不定詞の仮定用法"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m128",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もしも明日、試験が突然延期されたとしたら、あなたはどうしますか。",
-      "context": null,
-      "underline": null,
+      "japanese": "あなたの助けがなければ、私たちは時間内に終えられなかっただろう。",
       "model_answers": [
-        "Suppose the exam were suddenly postponed tomorrow. What would you do?",
-        "If the test were put off all of a sudden tomorrow, how would you react?"
+        "But for your help, we could not have finished on time.",
+        "Had it not been for your help, we couldn't have finished on time."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "Suppose"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m129",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "十分な睡眠をとらなければ、集中力を保つことは難しいだろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "メモを取ってよかった。さもなければ全部忘れていただろう。",
       "model_answers": [
-        "Without getting enough sleep, you would find it difficult to stay focused.",
-        "If you didn't get enough sleep, it would be hard to keep concentrating."
+        "I'm glad I took notes; otherwise, I would have forgotten everything.",
+        "Luckily I wrote it down, or I would have forgotten all of it."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "without -ing"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m130",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もっと早く家を出ていれば、その出来事を自分の目で見られたかもしれないのに。",
-      "context": null,
-      "underline": null,
+      "japanese": "プラスチックごみを減らす行動を起こすべき時はとっくに来ている。",
       "model_answers": [
-        "If I had left home earlier, I might have seen that event with my own eyes.",
-        "Had I departed a little sooner, I could have witnessed that moment in person."
+        "It is high time we took action to reduce plastic waste.",
+        "It's about time we started doing something to cut down on plastic waste."
       ],
-      "reference_answers": [],
       "tags": [
-        "仮定法（応用・慣用）",
-        "倒置を含む仮定法過去完了"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m131",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "高価なものが必ずしも高品質であるとは限らない。",
-      "context": null,
-      "underline": null,
+      "japanese": "もう少し注意深く確認していれば、そのミスに気づいただろう。",
       "model_answers": [
-        "Expensive things are not always of high quality.",
-        "Just because something is expensive does not necessarily mean that it is of high quality."
+        "Had I checked more carefully, I would have noticed the mistake.",
+        "If I had looked more closely, I would have caught the error."
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "部分否定 (not always / not necessarily)"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m132",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私は京都を訪れるたびに、必ずその古い神社に立ち寄る。",
-      "context": null,
-      "underline": null,
+      "japanese": "本当の友達なら、あなたが困っている時に見捨てたりしないだろう。",
       "model_answers": [
-        "I never visit Kyoto without stopping by that old shrine.",
-        "Whenever I visit Kyoto, I always drop by that old shrine."
+        "A true friend would never abandon you when you are in trouble.",
+        "A real friend wouldn't turn their back on you in trouble."
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "二重否定 (never...without)"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m133",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "最近の子どもたちは、外で遊ぶことがめったにない。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼の英語を聞いたら、イギリス出身だと思うだろう。",
       "model_answers": [
-        "Children these days rarely play outside.",
-        "Nowadays, children seldom spend time playing outdoors."
+        "To hear him speak English, you would think he is British.",
+        "If you heard his English, you'd assume he comes from Britain."
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "準否定語 (rarely / seldom)"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m134",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その難問に正解できる生徒はいないだろうと思ったが、数人が正解した。",
-      "context": null,
-      "underline": null,
+      "japanese": "もし明日、試験が延期されたとしたら、どうしますか。",
       "model_answers": [
-        "I thought no student could solve that hard problem, but a few actually did.",
-        "Although I expected almost no one to answer it correctly, a few students succeeded."
+        "Suppose the exam were postponed tomorrow; what would you do?",
+        "If the test were pushed back tomorrow, how would you react?"
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "few vs a few"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m135",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "父も母も、その新しい映画については何も知らなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "十分な睡眠がなければ、集中力を保つのは難しいだろう。",
       "model_answers": [
-        "Neither my father nor my mother knew anything about the new movie.",
-        "Neither of my parents knew a thing about that new film."
+        "Without getting enough sleep, it would be hard to stay focused.",
+        "If you didn't sleep enough, you'd struggle to keep your focus."
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "neither...nor / neither of"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m136",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "そのテストは簡単どころか、これまで受けた中で最も難しかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "もっと早く家を出ていれば、その瞬間を見られたかもしれない。",
       "model_answers": [
-        "The test was anything but easy; it was the hardest one I have ever taken.",
-        "Far from being easy, that exam was the most difficult I have ever taken."
+        "Had I left home earlier, I might have seen that moment.",
+        "If I had departed sooner, I could have witnessed it myself."
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "anything but / far from"
+        "仮定法（応用・慣用）"
       ]
     },
     {
       "id": "m137",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "新しいスキルを身につけるのに、遅すぎるということは決してない。",
-      "context": null,
-      "underline": null,
+      "japanese": "高価なものが必ずしも高品質であるとは限らない。",
       "model_answers": [
-        "It is never too late to learn a new skill.",
-        "No matter when you start, it is never too late to master a new skill."
+        "Expensive things are not always of high quality.",
+        "What costs more is not necessarily better in quality."
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "never too...to"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m138",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "ケンは、約束を破るような人では決してない。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は京都を訪れるたびに、必ずその古い神社に立ち寄る。",
       "model_answers": [
-        "Ken is the last person to break a promise.",
-        "Ken is definitely not the type of person to break a promise."
+        "I never visit Kyoto without stopping by that old shrine.",
+        "Whenever I visit Kyoto, I always drop by that old shrine."
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "the last person to V"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m139",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その会社は顧客からの苦情に適切に対応することができなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "最近の子どもたちは、外で遊ぶことがめったにない。",
       "model_answers": [
-        "The company failed to respond properly to complaints from its customers.",
-        "The company was unable to deal appropriately with customer complaints."
+        "Children these days rarely spend time playing outside.",
+        "Nowadays, kids seldom go outdoors to play anymore."
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "fail to V"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m140",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼はその失敗にもかかわらず、自分のやり方を変えようとは決してしなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "合格者はほとんどいなかったが、数人は満点を取った。",
       "model_answers": [
-        "In spite of that failure, he never tried to change his approach.",
-        "Despite failing once, he refused to change the way he did things."
+        "Few people passed, though a few earned perfect scores.",
+        "Almost no one passed, yet several people got full marks."
       ],
-      "reference_answers": [],
       "tags": [
-        "否定・部分否定",
-        "強い否定（never）"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m141",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "来月の遠足が予定通り行われるかどうか、まだ決まっていない。",
-      "context": null,
-      "underline": null,
+      "japanese": "父も母も、その新しい映画については何も知らなかった。",
       "model_answers": [
-        "It has not yet been decided whether next month's school trip will take place as scheduled.",
-        "We still don't know if the field trip next month will be held as planned."
+        "Neither my father nor my mother knew anything about the movie.",
+        "Neither of my parents had heard a thing about that film."
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "whether / if（名詞節）"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m142",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "市役所に一番近いバス停がどこにあるか知っていますか。",
-      "context": null,
-      "underline": null,
+      "japanese": "その試験は簡単どころか、これまでで一番難しかった。",
       "model_answers": [
-        "Do you know where the nearest bus stop to city hall is?",
-        "Could you tell me where I can find the bus stop closest to city hall?"
+        "The exam was anything but easy; it was the hardest yet.",
+        "Far from being easy, the test was my toughest ever."
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "間接疑問の語順"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m143",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "激しい雪にもかかわらず、電車はほぼ定刻通りに走っていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "新しいスキルを身につけるのに、遅すぎるということはない。",
       "model_answers": [
-        "Despite the heavy snow, the trains were running almost on schedule.",
-        "Even though it was snowing heavily, the trains operated nearly on time."
+        "It is never too late to learn a new skill.",
+        "No matter when you start, you can always learn a new skill."
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "despite / even though"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m144",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "兄がスポーツを好む一方で、私は家で読書をする方が好きだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "ケンは、約束を破るような人では決してない。",
       "model_answers": [
-        "While my older brother likes sports, I prefer reading at home.",
-        "My older brother enjoys sports, whereas I would rather read books at home."
+        "Ken is the last person to break a promise.",
+        "Ken would never be the type to break his word."
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "while / whereas（対比）"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m145",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もっと早く申し込まなければ、その講座の席を確保できないだろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "その会社は顧客からの苦情に適切に対応できなかった。",
       "model_answers": [
-        "Unless you apply earlier, you will not be able to get a seat in that course.",
-        "If you don't sign up sooner, you won't be able to reserve a spot in the class."
+        "The company failed to respond properly to customer complaints.",
+        "The firm was unable to handle complaints from customers well."
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "unless / if not"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m146",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "あなたがルールを守る限り、この図書館の本は何冊でも借りることができます。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼はその失敗のあと、一度もやり方を変えようとしなかった。",
       "model_answers": [
-        "As long as you follow the rules, you can borrow as many books from this library as you like.",
-        "Provided that you obey the rules, you are allowed to check out any number of books from this library."
+        "After that failure, he never once tried to change his method.",
+        "Following that setback, he made no attempt to alter his approach."
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "as long as"
+        "否定・部分否定"
       ]
     },
     {
       "id": "m147",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その講演はとても興味深かったので、時間がたつのを完全に忘れていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "来月の遠足が行われるかどうか、まだ決まっていない。",
       "model_answers": [
-        "I was so absorbed in reading that novel that I lost track of time.",
-        "I became so caught up in the book that I completely forgot about the time."
+        "Whether next month's trip will happen is still undecided.",
+        "We still don't know if next month's trip will take place."
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "so...that / such...that"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m148",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "新しい図書館が開くころには、周辺の公園の整備も終わっているだろう。",
-      "context": null,
-      "underline": null,
+      "japanese": "市役所に一番近いバス停がどこにあるか知っていますか。",
       "model_answers": [
-        "By the time the new library opens, work on the nearby park will be finished.",
-        "When the new library finally opens, the surrounding park will already have been renovated."
+        "Do you know where the nearest bus stop to city hall is?",
+        "Could you tell me where the closest stop to city hall is?"
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "by the time"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m149",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もう冬休みが始まったのだから、ずっと読みたかった小説を読むつもりだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "激しい雪にもかかわらず、電車はほぼ定刻通りに走っていた。",
       "model_answers": [
-        "Now that winter vacation has started, I plan to read the novel I have wanted to read for a long time.",
-        "Since the winter break has begun, I'm going to read the novel I've long wanted to read."
+        "Despite the heavy snow, the trains were running almost on time.",
+        "Even though it snowed heavily, the trains ran nearly on schedule."
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "now that / since"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m150",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "このアプリは無料で使えるだけでなく、インターネットがない環境でも動作する。",
-      "context": null,
-      "underline": null,
+      "japanese": "兄がスポーツを好む一方で、私は家で読書するのが好きだ。",
       "model_answers": [
-        "This app is not only free to use, but it also works without an internet connection.",
-        "Not only can you use this app for free, but it also functions offline."
+        "While my brother likes sports, I prefer reading at home.",
+        "My brother enjoys sports, whereas I would rather read at home."
       ],
-      "reference_answers": [],
       "tags": [
-        "接続詞・名詞節",
-        "not only...but also"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m151",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "スマートフォンの普及により、私たちはいつでも世界中のニュースを読むことができるようになった。",
-      "context": null,
-      "underline": null,
+      "japanese": "もっと早く申し込まなければ、席が確保できないだろう。",
       "model_answers": [
-        "The spread of smartphones has enabled us to read news from around the world at any time.",
-        "The widespread use of smartphones has allowed people to read global news whenever they want."
+        "Unless you apply earlier, you won't be able to get a seat.",
+        "If you don't sign up sooner, you'll miss out on a spot."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "enable/allow O to V"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m152",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "昨夜の激しい雨のせいで、今朝の野球の練習はできなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "ルールを守る限り、この図書館の本は自由に借りられる。",
       "model_answers": [
-        "Last night's heavy rain prevented us from practicing baseball this morning.",
-        "The heavy rain last night kept us from having baseball practice this morning."
+        "As long as you follow the rules, you can borrow books freely.",
+        "Provided you obey the rules, you're free to borrow books here."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "prevent/keep O from -ing"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m153",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "突然の停電で、ビルの中の人々はパニックに陥った。",
-      "context": null,
-      "underline": null,
+      "japanese": "その講演はとても興味深かったので、時間がたつのを忘れた。",
       "model_answers": [
-        "The sudden power outage made the people in the building panic.",
-        "A sudden blackout caused everyone inside the building to panic."
+        "The lecture was so interesting that I lost track of time.",
+        "It was such an engaging talk that I forgot about the time."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "make O V"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m154",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "原材料費の高騰により、そのパン屋は価格を引き上げざるを得なくなった。",
-      "context": null,
-      "underline": null,
+      "japanese": "新しい図書館が開くころには、その公園は完成しているだろう。",
       "model_answers": [
-        "The rising cost of ingredients forced the bakery to raise its prices.",
-        "Because raw material costs went up sharply, the bakery had to increase its prices."
+        "By the time the new library opens, the park will be finished.",
+        "The park will already be done when the new library opens."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "force O to V"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m155",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その古い写真を見ると、高校時代に友人と過ごした夏のことを思い出す。",
-      "context": null,
-      "underline": null,
+      "japanese": "もう冬休みが始まったのだから、ゆっくり小説を読むつもりだ。",
       "model_answers": [
-        "That old photo reminds me of the summer I spent with my friends in high school.",
-        "Looking at that old photograph brings back memories of the summer I spent with my friends during high school."
+        "Now that winter break has started, I'll relax and read a novel.",
+        "Since winter vacation has begun, I plan to enjoy reading a novel."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "remind O of"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m156",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その小説を日本語に翻訳するのに、彼は半年かかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "このアプリは無料なだけでなく、オフラインでも使える。",
       "model_answers": [
-        "It took him six months to translate the novel into Japanese.",
-        "Translating the novel into Japanese took him half a year."
+        "This app is not only free, but it also works offline.",
+        "Besides being free, this app functions without an internet connection."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "take (time) to V"
+        "接続詞・名詞節"
       ]
     },
     {
       "id": "m157",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "古い家を修理するのに、私たちは多額の費用と労力を費やした。",
-      "context": null,
-      "underline": null,
+      "japanese": "スマートフォンの普及により、いつでも世界のニュースが読める。",
       "model_answers": [
-        "Repairing the old house cost us a great deal of money and effort.",
-        "We spent a lot of money and effort fixing up the old house."
+        "Smartphones enable us to read world news at any time.",
+        "The spread of smartphones lets people read global news anytime."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "cost O money/effort"
+        "無生物主語"
       ]
     },
     {
       "id": "m158",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "AI技術の発達は、私たちの働き方に大きな変化をもたらした。",
-      "context": null,
-      "underline": null,
+      "japanese": "昨夜の激しい雨のせいで、今朝の練習はできなかった。",
       "model_answers": [
-        "The development of AI technology has brought major changes to the way we work.",
-        "Advances in AI technology have caused significant changes in how we work."
+        "Last night's heavy rain prevented us from practicing this morning.",
+        "The heavy rain last night kept us from holding morning practice."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "bring/cause (result)"
+        "無生物主語"
       ]
     },
     {
       "id": "m159",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "最近の調査結果は、睡眠不足が集中力の低下につながることを示している。",
-      "context": null,
-      "underline": null,
+      "japanese": "突然の停電で、ビルの中の人々はパニックに陥った。",
       "model_answers": [
-        "A recent survey shows that a lack of sleep leads to a drop in concentration.",
-        "The results of recent research suggest that not getting enough sleep reduces our ability to focus."
+        "The sudden power outage made everyone in the building panic.",
+        "A sudden blackout caused the people inside to panic."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "show/suggest that"
+        "無生物主語"
       ]
     },
     {
       "id": "m160",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "早期の避難指示のおかげで、多くの住民が深刻な被害を免れた。",
-      "context": null,
-      "underline": null,
+      "japanese": "材料費の高騰で、そのパン屋は値上げせざるを得なかった。",
       "model_answers": [
-        "The early evacuation order saved many residents from serious damage.",
-        "Thanks to the early evacuation order, many local residents avoided severe damage."
+        "Rising ingredient costs forced the bakery to raise its prices.",
+        "Higher material costs made the bakery increase its prices."
       ],
-      "reference_answers": [],
       "tags": [
-        "無生物主語",
-        "save O from"
+        "無生物主語"
       ]
     },
     {
       "id": "m161",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私たちがこの大会で優勝できたのは、毎日遅くまで練習したからだった。",
-      "context": null,
-      "underline": null,
+      "japanese": "その古い写真を見ると、高校時代の夏を思い出す。",
       "model_answers": [
-        "It was because we practiced late every day that we were able to win this tournament.",
-        "The reason we were able to win this tournament was that we practiced until late every day."
+        "That old photo reminds me of my high school summers.",
+        "Looking at that photograph brings back memories of summer in high school."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "It is...that強調構文（理由）"
+        "無生物主語"
       ]
     },
     {
       "id": "m162",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "留学して初めて、私は自分の国の文化の良さに気づいた。",
-      "context": null,
-      "underline": null,
+      "japanese": "その小説を日本語に訳すのに、彼は半年かかった。",
       "model_answers": [
-        "It was not until I studied abroad that I realized what was good about my own country's culture.",
-        "Not until I went to study abroad did I notice the good qualities of my own culture."
+        "Translating the novel into Japanese took him six months.",
+        "It took him half a year to translate that novel into Japanese."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "not until...that"
+        "無生物主語"
       ]
     },
     {
       "id": "m163",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "普段はあまり料理をしないけれど、先週末は本当に自分でカレーを作ったんだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "古い家を修理するのに、多額の費用と労力がかかった。",
       "model_answers": [
-        "I don't usually cook much, but I did make curry myself last weekend.",
-        "Although I rarely cook, I really made curry on my own last weekend."
+        "Repairing the old house cost us a lot of money and effort.",
+        "We spent huge amounts of money and effort repairing the house."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "強調のdo/did"
+        "無生物主語"
       ]
     },
     {
       "id": "m164",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "まさか自分の名前が合格者リストにあるとは思ってもみなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "AI技術の発達は、私たちの働き方を大きく変えた。",
       "model_answers": [
-        "Little did I imagine that my name would be on the list of successful applicants.",
-        "I never expected to see my name on the list of those who passed."
+        "AI technology has brought major changes to how we work.",
+        "Advances in AI have caused big shifts in our working style."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "否定副詞の倒置"
+        "無生物主語"
       ]
     },
     {
       "id": "m165",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "実際にお年寄りの話を直接聞いてみて初めて、私たちは地域の本当の課題を理解できる。",
-      "context": null,
-      "underline": null,
+      "japanese": "最近の調査は、睡眠不足が集中力を落とすことを示している。",
       "model_answers": [
-        "Only by actually listening to elderly people directly can we understand the real challenges of our community.",
-        "We can only understand the true issues in our local area when we listen to senior citizens in person."
+        "A recent survey shows that poor sleep lowers our concentration.",
+        "Recent studies suggest that not sleeping enough hurts our focus."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "Only＋副詞句の倒置"
+        "無生物主語"
       ]
     },
     {
       "id": "m166",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女は英語を流暢に話すだけでなく、スペイン語も読み書きできる。",
-      "context": null,
-      "underline": null,
+      "japanese": "早い避難指示のおかげで、多くの住民が深刻な被害を免れた。",
       "model_answers": [
-        "Not only does she speak English fluently, but she can also read and write Spanish.",
-        "She speaks fluent English and is able to read and write in Spanish as well."
+        "The early evacuation order saved many residents from serious damage.",
+        "Thanks to the prompt evacuation order, residents avoided severe harm."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "Not only...but alsoの倒置"
+        "無生物主語"
       ]
     },
     {
       "id": "m167",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私はホラー映画があまり好きではないが、弟もそうだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "大会で優勝できたのは、毎日練習したからだった。",
       "model_answers": [
-        "I don't really like horror movies, and neither does my younger brother.",
-        "I'm not very fond of horror films, and my little brother isn't either."
+        "It was because we practiced daily that we won the tournament.",
+        "The reason we won the tournament was that we trained every day."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "So/Neither do I"
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m168",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "そのニュースはあまりにも衝撃的だったので、部屋にいた全員が一瞬言葉が出なかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "留学して初めて、私は自国の文化の良さに気づいた。",
       "model_answers": [
-        "So shocking was the news that everyone in the room was speechless for a moment.",
-        "The news was so shocking that nobody in the room could say a word for a moment."
+        "It was not until I studied abroad that I appreciated my culture.",
+        "Not until I lived overseas did I realize my culture's value."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "So+形容詞+V+S that..."
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m169",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私がこの本から学んだのは、他人の意見に耳を傾けることの大切さだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "普段はあまり料理しないが、昨日は本当にカレーを作った。",
       "model_answers": [
-        "What I learned from this book is the importance of listening to others' opinions.",
-        "This book taught me how important it is to pay attention to what other people say."
+        "I rarely cook, but I really did make curry yesterday.",
+        "Although I seldom cook, I actually made curry yesterday."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "whatによる強調・名詞節"
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m170",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "もし必要であれば、提出する前に私があなたの英文をチェックしましょう。",
-      "context": null,
-      "underline": null,
+      "japanese": "まさか一発で合格するとは夢にも思わなかった。",
       "model_answers": [
-        "If necessary, I will check your English writing before you submit it.",
-        "If it is necessary, I can look over your English essay before you hand it in."
+        "Little did I expect to pass on my first try.",
+        "I never dreamed I would pass the exam on the first attempt."
       ],
-      "reference_answers": [],
       "tags": [
-        "強調・倒置・省略",
-        "省略（if necessary）"
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m171",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この新しい安全装置は、運転手が居眠りをして事故を起こすのを防ぐ。",
-      "context": null,
-      "underline": null,
+      "japanese": "直接話を聞いて初めて、地域の本当の課題が理解できる。",
       "model_answers": [
-        "This safety system prevents drivers from falling asleep at the wheel and causing serious accidents.",
-        "This device stops drivers from nodding off and causing major accidents."
+        "Only by listening directly can we understand real local issues.",
+        "We understand our community's true challenges only when we listen directly."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "prevent/stop A from -ing"
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m172",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その自治体は、被災した住民に必要な水と食料を提供した。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼女は英語を話すだけでなく、スペイン語も書ける。",
       "model_answers": [
-        "The local government provided the affected residents with the water and food they needed.",
-        "The municipality supplied necessary water and food to the residents hit by the disaster."
+        "Not only does she speak English, but she can also write Spanish.",
+        "She speaks English and can write in Spanish as well."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "provide/supply A with B"
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m173",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "長時間のスマートフォン使用は、中高生から十分な睡眠時間を奪っている。",
-      "context": null,
-      "underline": null,
+      "japanese": "私はホラー映画が好きではないが、弟もそうだ。",
       "model_answers": [
-        "Using smartphones for long hours deprives junior and senior high school students of enough sleep.",
-        "Long hours of smartphone use take away adequate sleep time from middle and high school students."
+        "I don't like horror movies, and neither does my brother.",
+        "I'm not a fan of horror films, and my brother isn't either."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "deprive A of B"
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m174",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "旅行会社は、出発時間の変更についてすべての参加者に事前に知らせた。",
-      "context": null,
-      "underline": null,
+      "japanese": "その知らせは衝撃的で、全員が一瞬言葉が出なかった。",
       "model_answers": [
-        "The travel agency informed all participants of the change in departure time in advance.",
-        "The travel company let everyone on the tour know about the changed departure time ahead of time."
+        "So shocking was the news that everyone briefly fell silent.",
+        "The news was so shocking that nobody could speak for a moment."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "inform A of B"
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m175",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "現在、多くの消費者がリサイクルを特別な活動ではなく日常の義務だと考えている。",
-      "context": null,
-      "underline": null,
+      "japanese": "この本から学んだのは、他人の意見を聞く大切さだ。",
       "model_answers": [
-        "Today, many consumers regard recycling as a daily duty rather than a special activity.",
-        "Nowadays, a lot of consumers view recycling not as something special, but as an everyday responsibility."
+        "What I learned from this book is to value others' opinions.",
+        "This book taught me how vital it is to listen to others."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "regard/view A as B"
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m176",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "インターネット上では、正確な情報と誤った情報を見分けるのがますます難しくなっている。",
-      "context": null,
-      "underline": null,
+      "japanese": "必要であれば、提出前に私が英文をチェックします。",
       "model_answers": [
-        "On the internet, it is becoming increasingly difficult to distinguish accurate information from false information.",
-        "It is getting harder and harder to tell true information from misleading information online."
+        "If necessary, I will check your essay before you submit it.",
+        "When needed, I can review your paper prior to submission."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "distinguish/tell A from B"
+        "強調・倒置・省略"
       ]
     },
     {
       "id": "m177",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "多くの日本人は、桜の花を見ると春や新しい始まりを連想する。",
-      "context": null,
-      "underline": null,
+      "japanese": "この安全装置は、運転手の居眠り運転を防ぐ。",
       "model_answers": [
-        "Many Japanese people associate cherry blossoms with spring and new beginnings.",
-        "Seeing cherry blossoms makes a lot of people in Japan think of spring and a fresh start."
+        "This safety system prevents drivers from falling asleep while driving.",
+        "This device stops drivers from nodding off behind the wheel."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "associate A with B"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m178",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "監督はチームの連勝を、選手全員の日々の地道な努力のおかげだと考えている。",
-      "context": null,
-      "underline": null,
+      "japanese": "市は被災した住民に、水と食料を提供した。",
       "model_answers": [
-        "The coach attributes the team's winning streak to all the players' steady daily efforts.",
-        "The coach believes that the team's consecutive wins are due to every player's consistent hard work every day."
+        "The city provided the affected residents with water and food.",
+        "The local government supplied water and food to displaced residents."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "attribute A to B"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m179",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "先生は私たちに、試験の前に過去に間違えた問題を見直すべきだと提案した。",
-      "context": null,
-      "underline": null,
+      "japanese": "スマホの長時間の使用は、学生から睡眠時間を奪う。",
       "model_answers": [
-        "Our teacher suggested to us that we review the questions we had missed before.",
-        "Our teacher suggested that we go over the problems we got wrong in the past."
+        "Heavy smartphone use deprives students of enough sleep.",
+        "Using smartphones for too long robs students of proper rest."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "suggest/propose to 人 that"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m180",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私たちはその問題について長く話し合ったが、彼は肝心の費用については全く触れなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "旅行会社は出発時間の変更を参加者全員に知らせた。",
       "model_answers": [
-        "In his speech, he never mentioned the all-important issue of cost.",
-        "During the talk, he failed to touch on the crucial question of cost at all."
+        "The travel agency informed everyone of the departure time change.",
+        "The tour company notified all participants about the new departure time."
       ],
-      "reference_answers": [],
       "tags": [
-        "重要動詞の語法",
-        "他動詞の注意点（discuss/mention）"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m181",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "金曜日の午後5時までにこの申込書を提出してください。それまで受け付けています。",
-      "context": null,
-      "underline": null,
+      "japanese": "多くの人がリサイクルを日常の義務だと考えている。",
       "model_answers": [
-        "Please submit this application form by 5 p.m. on Friday; applications will be accepted until then.",
-        "You need to hand in this form no later than 5 p.m. on Friday. We will accept it until then."
+        "Many people regard recycling as a daily duty today.",
+        "A lot of consumers view recycling as an everyday responsibility."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "byとuntil"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m182",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "夏休みの間、私は3週間ほど祖母の家に滞在し、滞在中は毎日畑仕事を手伝った。",
-      "context": null,
-      "underline": null,
+      "japanese": "ネット上で正しい情報と誤った情報を見分けるのは難しい。",
       "model_answers": [
-        "During summer vacation, I stayed at my grandmother's house for about three weeks and helped with farm work every day while I was there.",
-        "Over the summer holiday, I spent roughly three weeks at my grandma's place, helping out on the farm every day throughout my stay."
+        "It is hard to distinguish true information from false claims online.",
+        "Telling real information from misleading content online is tough."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "for/during/while"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m183",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "講座は3週間後に始まり、その後の2か月間、毎週金曜日に開かれます。",
-      "context": null,
-      "underline": null,
+      "japanese": "多くの日本人は、桜を見ると春や新しい始まりを連想する。",
       "model_answers": [
-        "The course starts in three weeks, and after that it will be held every Friday for two months.",
-        "After the three-week wait, the class will meet every Friday for two months."
+        "Many Japanese people associate cherry blossoms with spring and new starts.",
+        "Seeing cherry blossoms reminds people in Japan of spring and fresh beginnings."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "in（経過）とafter"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m184",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その秘密は私とあなたの間だけの話で、クラスのみんなに広まるべきではない。",
-      "context": null,
-      "underline": null,
+      "japanese": "監督は連勝を、選手たちの毎日の努力のおかげだと思っている。",
       "model_answers": [
-        "That secret is just between you and me and should not spread among everyone in the class.",
-        "Let's keep that secret just between the two of us so that it doesn't get around to the whole class."
+        "The coach attributes the winning streak to daily hard work.",
+        "The coach credits the players' steady effort for the consecutive wins."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "betweenとamong"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m185",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "次の説明会は10月に開催され、日曜日の朝9時に正門の前で集合する。",
-      "context": null,
-      "underline": null,
+      "japanese": "先生は私たちに、間違えた問題を見直すよう提案した。",
       "model_answers": [
-        "The next briefing session will be held in October, and we will meet in front of the main gate at 9 a.m. on Sunday.",
-        "Our next information session takes place in October, with everyone gathering at the main gate at nine o'clock on Sunday morning."
+        "Our teacher suggested to us that we review the missed questions.",
+        "The teacher proposed that we go over the wrong answers."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "on/in/atの使い分け"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m186",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "台風の影響で新幹線が運休になったため、予定していた出張は延期された。",
-      "context": null,
-      "underline": null,
+      "japanese": "私たちは会議でその問題について長く話し合った。",
       "model_answers": [
-        "The planned business trip was postponed because the Shinkansen service was suspended due to the typhoon.",
-        "Owing to the typhoon, bullet train services were stopped, which forced us to put off our scheduled business trip."
+        "We discussed that issue for a long time at the meeting.",
+        "During the meeting, we talked about that problem at length."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "due to / owing to"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m187",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "天候にかかわらず、その地域ボランティアの清掃活動は予定通り実施される。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼はスピーチで費用について一切触れなかった。",
       "model_answers": [
-        "Regardless of the weather, the local volunteer cleanup activity will be carried out as scheduled.",
-        "No matter what the weather is like, the community volunteer cleanup event will take place as planned."
+        "During his speech, he never mentioned the cost at all.",
+        "He failed to bring up the issue of cost in his speech."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "regardless of"
+        "重要動詞の語法"
       ]
     },
     {
       "id": "m188",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "昨日の天気予報によると、明日は気温の面では今日よりかなり過ごしやすくなりそうだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "金曜日の午後5時までにこの申込書を提出してください。",
       "model_answers": [
-        "According to yesterday's weather forecast, tomorrow is likely to be much more comfortable than today in terms of temperature.",
-        "Based on yesterday's weather report, when it comes to temperature, tomorrow should be a lot more pleasant than today."
+        "Please submit this application form by 5 p.m. on Friday.",
+        "Be sure to hand in this form no later than Friday at five."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "in terms of / according to"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m189",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "通学中の短い空き時間をうまく活用すれば、単語力は大きく伸ばせる。",
-      "context": null,
-      "underline": null,
+      "japanese": "申込書は金曜日の午後5時まで受け付けています。",
       "model_answers": [
-        "If you make good use of short periods of free time during your commute to school, you can greatly improve your vocabulary.",
-        "By taking advantage of brief breaks while commuting to school, you can build up your vocabulary significantly."
+        "We will accept applications until 5 p.m. on Friday.",
+        "Application forms are accepted up until five on Friday afternoon."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "make use of / take advantage of"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m190",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "チームの成功は運に左右されるのではなく、日頃の小さな努力の積み重ねから生まれる。",
-      "context": null,
-      "underline": null,
+      "japanese": "夏休みの間、私は祖母の農場で手伝いをした。",
       "model_answers": [
-        "A team's success does not depend on luck; it results from steady daily effort.",
-        "A team's success is not a matter of chance; it comes from building up small efforts every day."
+        "During summer vacation, I helped on my grandmother's farm.",
+        "Over summer break, I pitched in at my grandma's farm."
       ],
-      "reference_answers": [],
       "tags": [
-        "前置詞・重要表現",
-        "depend on / result from"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m191",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "せっかく晴れているけれど、今週はずっと疲れているので、外出する気になれない。",
-      "context": null,
-      "underline": null,
+      "japanese": "私は3週間のあいだ祖母の家に滞在した。",
       "model_answers": [
-        "Even though the weather is nice and sunny, I don't feel like going out because I have been tired all week.",
-        "Although it is a lovely sunny day, I'm not in the mood to go outside after being exhausted all week."
+        "I stayed at my grandmother's house for three weeks.",
+        "I spent three weeks staying at my grandma's place."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "〜する気になる"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m192",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "最初は車で行くつもりだったが、渋滞のニュースを見て気が変わり、電車を使うことにした。",
-      "context": null,
-      "underline": null,
+      "japanese": "講座は3週間後に始まる予定です。",
       "model_answers": [
-        "The news about the traffic jam made me cancel the dinner plan.",
-        "Hearing the traffic report caused me to call off my dinner plans."
+        "The course is scheduled to start in three weeks.",
+        "The class will begin three weeks from now."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "気が変わる"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m193",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "まだ体調が完全に回復していないのだから、決して無理をしてはいけない。",
-      "context": null,
-      "underline": null,
+      "japanese": "その3週間のあと、クラスは毎週金曜日に開かれます。",
       "model_answers": [
-        "Since you haven't completely recovered yet, you must not push yourself too hard.",
-        "As your health hasn't fully recovered yet, make sure not to overdo it."
+        "After those three weeks, the class meets every Friday.",
+        "Following that three-week period, sessions happen every Friday."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "無理をする"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m194",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "周りの友達が励ましてくれたおかげで、私は最後まであきらめずにやり抜くことができた。",
-      "context": null,
-      "underline": null,
+      "japanese": "この秘密はあなたと私の間だけの話にしておこう。",
       "model_answers": [
-        "Thanks to my friends encouraging me, I was able to see it through to the end without giving up.",
-        "Because my friends around me cheered me up, I managed to keep going and finish without giving up."
+        "Let's keep this secret just between you and me.",
+        "Please don't share this secret outside the two of us."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "〜のおかげで"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m195",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私たちは安全な水道水がいつでも飲めることを当たり前だと思いがちだが、世界にはそうでない地域も多い。",
-      "context": null,
-      "underline": null,
+      "japanese": "その噂はクラスのみんなの間にすぐ広まった。",
       "model_answers": [
-        "It is easy to take safe running water for granted, yet many parts of the world lack access to it.",
-        "Many people see clean tap water as a given, although some regions still lack it."
+        "The rumor quickly spread among everyone in the class.",
+        "Word got around the entire class in no time."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "当たり前だと思う（take for granted）"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m196",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "どんなに小さな親切でも、相手の気持ちを軽くすることがある。",
-      "context": null,
-      "underline": null,
+      "japanese": "次の説明会は10月に開かれる予定です。",
       "model_answers": [
-        "Even a small act of kindness can make someone feel a little better.",
-        "No matter how minor a kind gesture may seem, it can lift someone's spirits."
+        "The next information session will be held in October.",
+        "Our upcoming briefing takes place sometime in October."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "気持ちを軽くする"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m197",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "結論を先に言わないと、相手の誤解を招きやすい。",
-      "context": null,
-      "underline": null,
+      "japanese": "私たちは日曜日の午前9時に正門で集合します。",
       "model_answers": [
-        "If you don't state your conclusion first, it can easily lead to misunderstanding.",
-        "Failing to give your main point first often causes others to misunderstand you."
+        "We will meet at the main gate at 9 a.m. on Sunday.",
+        "We are gathering at the main entrance Sunday morning at nine."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "誤解を招く"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m198",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "野菜を自分で育てて調理するのは手間がかかるが、その分おいしさも格別だ。",
-      "context": null,
-      "underline": null,
+      "japanese": "台風のため、予定していた出張は延期された。",
       "model_answers": [
-        "Growing and cooking vegetables yourself takes a lot of time and effort, but it makes them taste especially good.",
-        "It is a lot of work to grow and cook your own vegetables, yet they taste all the better for it."
+        "Our planned business trip was postponed due to the typhoon.",
+        "Owing to the typhoon, we put off our scheduled business trip."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "手間がかかる"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m199",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "寝る前にスマートフォンを見ないことが、最近やっと私の中で習慣になってきた。",
-      "context": null,
-      "underline": null,
+      "japanese": "天候にかかわらず、清掃活動は予定通り行われる。",
       "model_answers": [
-        "Not looking at my smartphone before going to bed has finally become a habit for me recently.",
-        "I have recently gotten into the habit of avoiding my phone before bedtime."
+        "Regardless of the weather, the cleanup will go as planned.",
+        "No matter the weather, the cleanup event will happen on schedule."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "習慣になっている"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m200",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "何を幸せだと感じるかは人によって違うので、他人と自分を比べすぎる必要はない。",
-      "context": null,
-      "underline": null,
+      "japanese": "昨日の予報によると、明日は今日より暖かくなりそうだ。",
       "model_answers": [
-        "What makes a person feel happy varies from person to person, so there is no need to compare yourself too much with others.",
-        "Happiness means different things to different people, so you don't have to keep comparing yourself with others."
+        "According to yesterday's forecast, tomorrow will be warmer than today.",
+        "Yesterday's weather report says tomorrow should feel warmer than today."
       ],
-      "reference_answers": [],
       "tags": [
-        "和文和訳・和語処理",
-        "人によって違う"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m201",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その植物学者は、見学者たちに貴重な押し花のコレクションを見せてくれた。",
-      "context": null,
-      "underline": null,
+      "japanese": "気温の面では、明日は今日よりずっと過ごしやすいだろう。",
       "model_answers": [
-        "The botanist showed the visitors her rare collection of pressed flowers.",
-        "The botanist displayed her rare collection of pressed flowers to the visitors."
+        "In terms of temperature, tomorrow will feel much more comfortable.",
+        "As far as temperature goes, tomorrow should be far nicer."
       ],
-      "reference_answers": [],
       "tags": [
-        "文型・自他動詞",
-        "SVOO"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m202",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "厚い石の壁が、真夏の暑さの中でもこの地下の貯蔵庫を涼しく保っている。",
-      "context": null,
-      "underline": null,
+      "japanese": "通勤時間をうまく活用すれば、語彙力が伸ばせる。",
       "model_answers": [
-        "Thick stone walls keep this underground cellar cool even during the summer heat.",
-        "Even during the summer heat, thick stone walls help this underground cellar stay cool."
+        "You can build vocabulary by making good use of your commute.",
+        "Taking advantage of your commute can boost your vocabulary."
       ],
-      "reference_answers": [],
       "tags": [
-        "文型・自他動詞",
-        "SVOC（形容詞補語）"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m203",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "部員たちは先週、最も経験豊富な彫刻家をその歴史ある工房の代表に選んだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "チームの成功は単なる運に左右されるものではない。",
       "model_answers": [
-        "Last week, the members elected the most experienced sculptor director of the historic workshop.",
-        "Last week, the members chose the most experienced sculptor as director of the historic workshop."
+        "A team's success does not simply depend on luck.",
+        "Winning as a team is rarely a matter of pure luck."
       ],
-      "reference_answers": [],
       "tags": [
-        "文型・自他動詞",
-        "SVOC（名詞補語）"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m204",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "温かい台所で生地がゆっくりと膨らむ間、パン職人はオーブンの温度を上げた。",
-      "context": null,
-      "underline": null,
+      "japanese": "チームの成功は、日々の地道な努力から生まれる。",
       "model_answers": [
-        "While the dough rose slowly in the warm kitchen, the baker raised the oven temperature.",
-        "The baker turned up the oven temperature as the dough expanded in the warm kitchen."
+        "A team's success results from steady daily effort.",
+        "Lasting success comes from consistent hard work every day."
       ],
-      "reference_answers": [],
       "tags": [
-        "文型・自他動詞",
-        "riseとraise"
+        "前置詞・重要表現"
       ]
     },
     {
       "id": "m205",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女は白い画布をテーブルに置き、猫は陽だまりの中で静かに横たわっていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "今週ずっと疲れているので、外出する気になれない。",
       "model_answers": [
-        "She laid the white canvas on the table while the cat lay in the sunlight.",
-        "She placed the white canvas on the table as the cat rested in the sunshine."
+        "I've been tired all week, so I don't feel like going out.",
+        "I'm not in the mood to go out after being tired all week."
       ],
-      "reference_answers": [],
       "tags": [
-        "文型・自他動詞",
-        "lieとlay"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m206",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "ウィーンで学んだ後、その若き作曲家は同じ楽団のバイオリニストと結婚した。",
-      "context": null,
-      "underline": null,
+      "japanese": "渋滞のニュースを見て気が変わり、電車を使うことにした。",
       "model_answers": [
-        "After studying in Vienna, the young composer married a violinist from the same orchestra.",
-        "After his studies in Vienna, the young composer got married to a fellow orchestra violinist."
+        "Seeing the traffic news, I changed my mind and chose the train.",
+        "The traffic report changed my mind, so I opted for the train."
       ],
-      "reference_answers": [],
       "tags": [
-        "文型・自他動詞",
-        "他動詞marry"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m207",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "探検隊は日没前に狭い渓谷へ入り、ついにその古代の洞窟に到達した。",
-      "context": null,
-      "underline": null,
+      "japanese": "まだ完全に回復していないので、無理をしてはいけない。",
       "model_answers": [
-        "The expedition entered the narrow valley before sunset and finally reached the ancient cave.",
-        "Before sunset, the explorers went into the narrow valley and arrived at the ancient cave."
+        "Since you haven't fully recovered, you must not push yourself too hard.",
+        "Because you aren't fully better yet, be sure not to overdo it."
       ],
-      "reference_answers": [],
       "tags": [
-        "文型・自他動詞",
-        "他動詞enter・reach"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m208",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "多くの大学院生が、現代の鳥類によく似た新しい化石についての講義に出席した。",
-      "context": null,
-      "underline": null,
+      "japanese": "友達が励ましてくれたおかげで、私は最後まで頑張れた。",
       "model_answers": [
-        "Many graduate students attended the lecture on new fossils that closely resemble modern birds.",
-        "Many graduate students went to the lecture about new fossils very similar to modern birds."
+        "Thanks to my friends' encouragement, I kept going until the end.",
+        "Because my friends cheered me on, I made it to the end."
       ],
-      "reference_answers": [],
       "tags": [
-        "文型・自他動詞",
-        "他動詞resemble・attend"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m209",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "現代の研究者にとって、古代の石碑に刻まれた文字を正確に解読するのは難しい。",
-      "context": null,
-      "underline": null,
+      "japanese": "安全な水が飲めるのを当たり前だと思いがちだ。",
       "model_answers": [
-        "It is difficult for modern researchers to accurately decode characters carved on ancient stone monuments.",
-        "Modern researchers have difficulty accurately decoding the characters carved on ancient stone monuments."
+        "We tend to take clean drinking water for granted.",
+        "We often treat safe drinking water as a given."
       ],
-      "reference_answers": [],
       "tags": [
-        "形式主語・形式目的語",
-        "It is adj for 人 to V"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m210",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "図書館の修復のために自分の貴重な地図を寄付するとは、彼女は実に寛大だった。",
-      "context": null,
-      "underline": null,
+      "japanese": "どんなに小さな親切でも、相手の気持ちを軽くすることがある。",
       "model_answers": [
-        "It was very generous of her to donate her rare maps for the library restoration.",
-        "She was very generous to donate her valuable maps toward restoring the library."
+        "Even a small act of kindness can make someone feel better.",
+        "No matter how small a kindness is, it can lift someone's spirits."
       ],
-      "reference_answers": [],
       "tags": [
-        "形式主語・形式目的語",
-        "It is adj of 人 to V"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m211",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "初心者の天体観測者は、暗い夜空の下でも遠い星座を見分けるのを難しいと感じる。",
-      "context": null,
-      "underline": null,
+      "japanese": "結論を先に言わないと、相手の誤解を招きやすい。",
       "model_answers": [
-        "Beginner astronomers find it difficult to identify distant constellations even under a dark night sky.",
-        "Identifying distant constellations even in a dark night sky feels difficult for beginner astronomers."
+        "Not stating your conclusion first can easily lead to misunderstanding.",
+        "Failing to give your main point first often causes people to misunderstand you."
       ],
-      "reference_answers": [],
       "tags": [
-        "形式主語・形式目的語",
-        "find it adj to V"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m212",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その時計職人は、時計を組み立て直す前に必ず小さな歯車に油をさすことにしている。",
-      "context": null,
-      "underline": null,
+      "japanese": "野菜を自分で育てて調理するのは、とても手間がかかる。",
       "model_answers": [
-        "The clockmaker makes it a rule to oil every tiny gear before reassembling a watch.",
-        "The clockmaker always oils each tiny gear before putting any watch back together."
+        "Growing and cooking your own vegetables takes a lot of effort.",
+        "It takes real time and work to grow and cook your own vegetables."
       ],
-      "reference_answers": [],
       "tags": [
-        "形式主語・形式目的語",
-        "make it a rule to V"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m213",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "学芸員たちは、油絵を未来の世代のために守るべく湿度を管理することが不可欠だと考えている。",
-      "context": null,
-      "underline": null,
+      "japanese": "最近、寝る前にスマホを見ないことが習慣になっている。",
       "model_answers": [
-        "Curators consider it essential to control humidity so that oil paintings survive for future generations.",
-        "Curators think controlling humidity is vital for preserving oil paintings for future generations."
+        "I've recently gotten into the habit of avoiding my phone before bed.",
+        "Lately, staying off my phone before sleep has become a habit."
       ],
-      "reference_answers": [],
       "tags": [
-        "形式主語・形式目的語",
-        "consider it adj to V"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m214",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私たちは地球の磁場が私たちを太陽の放射線から守っているのを当たり前だと思っている。",
-      "context": null,
-      "underline": null,
+      "japanese": "何を幸せだと感じるかは、人によって違う。",
       "model_answers": [
-        "We take it for granted that Earth's magnetic field protects us from the Sun's radiation.",
-        "We rarely pause to appreciate that Earth's magnetic field protects us from solar radiation."
+        "What makes someone happy varies from person to person.",
+        "Happiness means different things depending on the person."
       ],
-      "reference_answers": [],
       "tags": [
-        "形式主語・形式目的語",
-        "take it for granted that"
+        "和文和訳・和語処理"
       ]
     },
     {
       "id": "m215",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "一度結果が出てしまった実験の失敗について、今さら悔やみ続けてもまったく無駄だ。",
-      "context": null,
-      "underline": null,
+      "japanese": "植物学者は見学者に貴重な押し花のコレクションを見せた。",
       "model_answers": [
-        "It is no use continuing to regret a past experiment that has already failed.",
-        "Continuing to worry about an experiment that already failed accomplishes nothing at all."
+        "The botanist showed the visitors her rare pressed flower collection.",
+        "The botanist displayed her rare collection of pressed flowers to visitors."
       ],
-      "reference_answers": [],
       "tags": [
-        "形式主語・形式目的語",
-        "It is no use -ing"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m216",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "どんな種類の木材を使うかは問題ではなく、職人は何よりも豊かな音色を重視する。",
-      "context": null,
-      "underline": null,
+      "japanese": "厚い石の壁は、夏でもこの地下貯蔵庫を涼しく保っている。",
       "model_answers": [
-        "It doesn't matter what kind of wood is used; the craftsperson values rich tone most.",
-        "The type of wood makes no difference since the craftsperson prioritizes a rich tone."
+        "Thick stone walls keep this underground cellar cool even in summer.",
+        "Even during summer, thick stone walls help this underground cellar stay cool."
       ],
-      "reference_answers": [],
       "tags": [
-        "形式主語・形式目的語",
-        "It doesn't matter whether/what"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m217",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "教授は、インターネット上で信頼できる情報を探す方法について、私たちに有益な助言をくれた。",
-      "context": null,
-      "underline": null,
+      "japanese": "部員たちは先週、その彫刻家を工房の代表に選んだ。",
       "model_answers": [
-        "The professor gave us useful advice about finding reliable information on the internet.",
-        "Our professor offered helpful guidance on how to locate trustworthy facts online."
+        "Last week, the members elected the sculptor director of the workshop.",
+        "Last week, they chose the sculptor as the workshop's director."
       ],
-      "reference_answers": [],
       "tags": [
-        "名詞・冠詞・数量詞",
-        "不可算名詞information・advice"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m218",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "科学者たちは、この古い山小屋に新しい実験機器と木製の家具をいくつか運び込んだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "パン生地が膨らむ間、職人はオーブンの温度を上げた。",
       "model_answers": [
-        "The scientists brought some new lab equipment and wooden furniture into the old cabin.",
-        "The scientists moved several new lab instruments and wooden furnishings into the old cabin."
+        "While the dough rose, the baker raised the oven temperature.",
+        "As the dough expanded, the baker turned up the oven heat."
       ],
-      "reference_answers": [],
       "tags": [
-        "名詞・冠詞・数量詞",
-        "不可算名詞equipment・furniture"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m219",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "多くの希少な鳥がここで巣を作るが、訪れる人の数は減少し続けている。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼女は白い画布をテーブルの上にそっと置いた。",
       "model_answers": [
-        "A number of rare birds nest here, but the number of visitors is falling.",
-        "Several rare birds build nests here, while the total number of visitors keeps dropping."
+        "She gently laid the white canvas on the table.",
+        "She carefully placed the white canvas onto the table."
       ],
-      "reference_answers": [],
       "tags": [
-        "名詞・冠詞・数量詞",
-        "a number ofとthe number of"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m220",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "多くの研究者が、その古代の写本を復元するために膨大な時間を費やした。",
-      "context": null,
-      "underline": null,
+      "japanese": "猫は暖かい日なたの中で静かに横たわっていた。",
       "model_answers": [
-        "A large number of researchers spent a great deal of time restoring the ancient manuscript.",
-        "Many scholars devoted an enormous amount of time to restoring the ancient manuscript."
+        "The cat lay quietly in a warm patch of sunlight.",
+        "The cat was resting peacefully in the warm sunlight."
       ],
-      "reference_answers": [],
       "tags": [
-        "名詞・冠詞・数量詞",
-        "a great deal ofとa large number of"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m221",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その時代に建てられた無料の図書館は、貧しい人々や高齢者にも学ぶ機会を提供した。",
-      "context": null,
-      "underline": null,
+      "japanese": "その若い作曲家は、同じ楽団のバイオリニストと結婚した。",
       "model_answers": [
-        "Free libraries built in that era offered learning opportunities to the poor and the elderly.",
-        "Libraries without fees during that period gave poor people and older adults chances to learn."
+        "The young composer married a violinist from the same orchestra.",
+        "The young composer got married to a fellow orchestra violinist."
       ],
-      "reference_answers": [],
       "tags": [
-        "名詞・冠詞・数量詞",
-        "the + 形容詞"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m222",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女は川岸で珍しい石を見つけ、その石は火山岩であることが分かった。",
-      "context": null,
-      "underline": null,
+      "japanese": "探検隊は狭い渓谷に入り、古代の洞窟に到達した。",
       "model_answers": [
-        "She found an unusual rock by the river; the rock turned out to be volcanic.",
-        "Beside the river she discovered a rare rock that turned out to be volcanic."
+        "The expedition entered the narrow valley and reached the ancient cave.",
+        "The explorers went into the narrow valley and arrived at the ancient cave."
       ],
-      "reference_answers": [],
       "tags": [
-        "名詞・冠詞・数量詞",
-        "aとtheの使い分け"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m223",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "朝食の後、その生徒は毎日バスで学校へ行き、古代史を熱心に学んでいる。",
-      "context": null,
-      "underline": null,
+      "japanese": "多くの大学院生が、新しい化石についての講義に出席した。",
       "model_answers": [
-        "After breakfast, the student goes to school by bus every day and studies ancient history.",
-        "The student rides a bus to school every day after breakfast to study ancient history."
+        "Many graduate students attended the lecture on the new fossils.",
+        "Many grad students went to the lecture about new fossils."
       ],
-      "reference_answers": [],
       "tags": [
-        "名詞・冠詞・数量詞",
-        "無冠詞"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m224",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "ほとんどの植物は日光を必要とするが、この森の植物の大半は深い日陰でも育つ。",
-      "context": null,
-      "underline": null,
+      "japanese": "新しく見つかった化石は、現代の鳥類によく似ている。",
       "model_answers": [
-        "Most plants need sunlight, yet most of the plants in this forest grow in shade.",
-        "Nearly all plants require sunlight, although the majority of plants in this forest prefer shade."
+        "The newly found fossils closely resemble modern birds.",
+        "The recently discovered fossils look very similar to modern birds."
       ],
-      "reference_answers": [],
       "tags": [
-        "名詞・冠詞・数量詞",
-        "mostとmost of the"
+        "文型・自他動詞"
       ]
     },
     {
       "id": "m225",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "私はお気に入りの絵筆を折ってしまい、それを直せなかったので新しいものを一本買った。",
-      "context": null,
-      "underline": null,
+      "japanese": "現代の研究者にとって、古代の文字を正確に解読するのは難しい。",
       "model_answers": [
-        "I broke my favorite paintbrush, could not fix it, and bought a new one instead.",
-        "After breaking my favorite paintbrush beyond repair, I purchased a new brush as a replacement."
+        "It is hard for modern researchers to accurately decode ancient writing.",
+        "Modern researchers have trouble decoding ancient characters accurately."
       ],
-      "reference_answers": [],
       "tags": [
-        "代名詞",
-        "itとone"
+        "形式主語・形式目的語"
       ]
     },
     {
       "id": "m226",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "砂漠の昼間の気温は、たいてい熱帯雨林の気温よりもはるかに高い。",
-      "context": null,
-      "underline": null,
+      "japanese": "貴重な地図を図書館に寄付するとは、彼女は寛大だった。",
       "model_answers": [
-        "The daytime temperature of a desert is usually much higher than that of a rainforest.",
-        "Deserts typically reach much higher daytime temperatures than rainforests do."
+        "It was generous of her to donate rare maps to the library.",
+        "She was generous to give the library her rare maps."
       ],
-      "reference_answers": [],
       "tags": [
-        "代名詞",
-        "指示代名詞that of"
+        "形式主語・形式目的語"
       ]
     },
     {
       "id": "m227",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その陶芸家は三つの茶碗を作った。一つは赤く、別のもう一つは青く、残りの一つは白かった。",
-      "context": null,
-      "underline": null,
+      "japanese": "天体観測の初心者は、遠い星座を見分けるのを難しいと感じる。",
       "model_answers": [
-        "The potter made three bowls: one was red, another blue, and the other white.",
-        "The potter crafted three bowls, colored red, blue, and white respectively."
+        "Beginner astronomers find it hard to identify distant constellations.",
+        "Identifying faraway constellations feels difficult for beginner astronomers."
       ],
-      "reference_answers": [],
       "tags": [
-        "代名詞",
-        "anotherとthe other"
+        "形式主語・形式目的語"
       ]
     },
     {
       "id": "m228",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この絵を静かで落ち着くと感じる人もいれば、どこか寂しい印象を受ける人もいる。",
-      "context": null,
-      "underline": null,
+      "japanese": "その時計職人は、組み立て前に歯車に油をさすことにしている。",
       "model_answers": [
-        "Some viewers find this painting calm and peaceful, while others feel it is rather lonely.",
-        "While certain people see calmness in this painting, other viewers sense a quiet loneliness."
+        "The watchmaker makes it a rule to oil the gears before assembly.",
+        "The watchmaker always oils the gears before putting a watch together."
       ],
-      "reference_answers": [],
       "tags": [
-        "代名詞",
-        "someとothers"
+        "形式主語・形式目的語"
       ]
     },
     {
       "id": "m229",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "姉は誰にも頼らずに一人で、古い木製のいすを修復しながらとても楽しく過ごした。",
-      "context": null,
-      "underline": null,
+      "japanese": "学芸員たちは、油絵を守るには湿度管理が不可欠だと考えている。",
       "model_answers": [
-        "My sister enjoyed herself repairing the old wooden chair by herself.",
-        "Without anyone's help, my sister had a great time restoring the old wooden chair alone."
+        "Curators consider it essential to control humidity to protect oil paintings.",
+        "Curators view humidity control as vital for protecting oil paintings."
       ],
-      "reference_answers": [],
       "tags": [
-        "代名詞",
-        "再帰代名詞"
+        "形式主語・形式目的語"
       ]
     },
     {
       "id": "m230",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この古い標本室のそれぞれの引き出しには、異なる地域から集められた乾燥植物が入っている。",
-      "context": null,
-      "underline": null,
+      "japanese": "地球の磁場が私たちを守っているのを、当然だと思いがちだ。",
       "model_answers": [
-        "Each drawer in this old storage room holds dried plants collected from different regions.",
-        "Every single drawer in this old storage room contains dried plants from separate regions."
+        "We take it for granted that Earth's magnetic field protects us.",
+        "We rarely appreciate the fact that Earth's magnetic field shields us."
       ],
-      "reference_answers": [],
       "tags": [
-        "代名詞",
-        "each・everyの単数一致"
+        "形式主語・形式目的語"
       ]
     },
     {
       "id": "m231",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼が何か月も熱心に練習したにもかかわらず、その古いバイオリンの音はほとんど聞こえなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "終わってしまった実験の失敗を悔やみ続けても無駄だ。",
       "model_answers": [
-        "Although he practiced hard for months, we could hardly hear the old violin.",
-        "Even after months of intense practice, the sound of the old violin was barely audible."
+        "It is no use continually regretting a failed experiment.",
+        "Continuing to dwell on a failed experiment achieves nothing."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "hardとhardly"
+        "形式主語・形式目的語"
       ]
     },
     {
       "id": "m232",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女は最近よく遅くまで研究室に残り、火星の地表の古い写真を調べている。",
-      "context": null,
-      "underline": null,
+      "japanese": "どの木材を使うかは問題ではなく、大切なのは音色だ。",
       "model_answers": [
-        "She has often stayed late in the lab lately to study old photos of Mars.",
-        "Recently, she has frequently remained in the lab until late examining old Martian photographs."
+        "It doesn't matter which wood is used; tone matters most.",
+        "The type of wood makes no difference; tone comes first."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "lateとlately"
+        "形式主語・形式目的語"
       ]
     },
     {
       "id": "m233",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "遠くの雲の上を高く飛ぶ渡り鳥の知能は、生物学者たちから非常に高く評価されている。",
-      "context": null,
-      "underline": null,
+      "japanese": "教授は、信頼できる情報の探し方について有益な助言をくれた。",
       "model_answers": [
-        "Migratory birds flying high above clouds are highly praised by biologists for their intelligence.",
-        "Biologists greatly respect the intelligence of migratory birds that soar far above the clouds."
+        "The professor gave us useful advice on finding reliable information.",
+        "Our professor offered helpful guidance about locating trustworthy facts."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "highとhighly"
+        "名詞・冠詞・数量詞"
       ]
     },
     {
       "id": "m234",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "この島のほとんどすべての住民が、古い方言と標準語の両方を話すことができる。",
-      "context": null,
-      "underline": null,
+      "japanese": "科学者たちは小屋に新しい実験機器と家具をいくつか運んだ。",
       "model_answers": [
-        "Almost all residents of this island speak both the old dialect and the standard language.",
-        "Nearly every resident of this island speaks both the traditional dialect and the standard language."
+        "The scientists brought some new lab equipment and furniture into the cabin.",
+        "Researchers moved some new laboratory instruments and furniture into the cabin."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "almostとmost"
+        "名詞・冠詞・数量詞"
       ]
     },
     {
       "id": "m235",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "何世紀もの間、乾いた砂の下に埋もれていたにもかかわらず、その古代の種はまだ生きていた。",
-      "context": null,
-      "underline": null,
+      "japanese": "多くの鳥がここで巣を作るが、訪問者の数は減っている。",
       "model_answers": [
-        "Although buried under dry sand for centuries, the ancient seed was still alive.",
-        "Even after staying hidden under dry sand for centuries, the ancient seed survived."
+        "A number of birds nest here, but the number of visitors is falling.",
+        "Many birds build nests here, while visitor numbers keep dropping."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "叙述用法のみの形容詞alive"
+        "名詞・冠詞・数量詞"
       ]
     },
     {
       "id": "m236",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "その年老いた灯台守は、いつも孤独な旅人たちに対してとても親切で友好的だった。",
-      "context": null,
-      "underline": null,
+      "japanese": "多くの研究者が、その古代の写本の復元に取り組んだ。",
       "model_answers": [
-        "The old lighthouse keeper was always very kind and friendly toward lonely travelers.",
-        "That elderly lighthouse keeper consistently treated solitary travelers with great kindness and warmth."
+        "A large number of researchers worked on restoring the ancient manuscript.",
+        "Many scholars took part in restoring that ancient manuscript."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "-lyで終わる形容詞"
+        "名詞・冠詞・数量詞"
       ]
     },
     {
       "id": "m237",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "かつて多くの人々は、地球が太陽の周りを回っているという事実を信じようとしなかった。",
-      "context": null,
-      "underline": null,
+      "japanese": "その写本を復元するのに、膨大な時間と労力がかかった。",
       "model_answers": [
-        "Long ago, many people refused to accept the fact that Earth orbits the Sun.",
-        "In the past, many people doubted that our planet actually moves around the Sun."
+        "Restoring the manuscript required a great deal of time and effort.",
+        "It took an enormous amount of time and effort to restore the manuscript."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "同格のthat（the fact that）"
+        "名詞・冠詞・数量詞"
       ]
     },
     {
       "id": "m238",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "古代の遺跡で新たな壁画が発見されたという知らせは、世界中の歴史家を驚かせた。",
-      "context": null,
-      "underline": null,
+      "japanese": "無料の図書館は、貧しい人々や高齢者に学ぶ機会を与えた。",
       "model_answers": [
-        "The news that a new mural was discovered in ancient ruins surprised historians worldwide.",
-        "Historians across the globe were astonished upon hearing about a newly uncovered ancient mural."
+        "Free libraries gave the poor and the elderly chances to learn.",
+        "Public libraries without fees offered poor and older people learning opportunities."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "同格のthat（the news that）"
+        "名詞・冠詞・数量詞"
       ]
     },
     {
       "id": "m239",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "案内人は見学客たちに、展示されている古い銅像には絶対に触らないよう丁寧に頼んだ。",
-      "context": null,
-      "underline": null,
+      "japanese": "彼女は川辺で珍しい石を見つけ、その石は火山岩だった。",
       "model_answers": [
-        "The guide politely asked the visitors not to touch the old bronze statue on display.",
-        "The guide politely requested that visitors avoid touching the displayed old bronze statue."
+        "She found an unusual rock by the river; the rock was volcanic.",
+        "Beside the river, she discovered a rare volcanic stone."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "間接話法（ask 人 not to V）"
+        "名詞・冠詞・数量詞"
       ]
     },
     {
       "id": "m240",
-      "source": "オリジナル",
-      "difficulty": "medium",
       "type": "full",
-      "japanese": "彼女は、自分がその前の年にその古い日記を屋根裏部屋で見つけていたと語った。",
-      "context": null,
-      "underline": null,
+      "japanese": "朝食の後、その生徒は毎日バスで学校へ行く。",
       "model_answers": [
-        "She said that she had discovered the old diary in the attic the year before.",
-        "She stated that she had located the old diary inside the attic the previous year."
+        "After breakfast, the student goes to school by bus every day.",
+        "Every morning after eating breakfast, the student takes a bus to school."
       ],
-      "reference_answers": [],
       "tags": [
-        "形容詞・副詞・同格that・間接話法",
-        "間接話法（時制の一致）"
+        "名詞・冠詞・数量詞"
+      ]
+    },
+    {
+      "id": "m241",
+      "type": "full",
+      "japanese": "ほとんどの植物は日光を必要とするが、ここの大半は日陰で育つ。",
+      "model_answers": [
+        "Most plants need sunlight, yet most of the ones here grow in shade.",
+        "Nearly all plants require light, while the majority here grow in the shade."
+      ],
+      "tags": [
+        "名詞・冠詞・数量詞"
+      ]
+    },
+    {
+      "id": "m242",
+      "type": "full",
+      "japanese": "絵筆を折ってしまったが直せないので、新しいものを買った。",
+      "model_answers": [
+        "I broke the brush, couldn't fix it, and bought a new one.",
+        "After breaking my brush beyond repair, I purchased a replacement."
+      ],
+      "tags": [
+        "代名詞"
+      ]
+    },
+    {
+      "id": "m243",
+      "type": "full",
+      "japanese": "砂漠の気温は、たいてい熱帯雨林の気温よりはるかに高い。",
+      "model_answers": [
+        "A desert's temperature is usually much higher than that of a rainforest.",
+        "Deserts typically have much higher temperatures than rainforests do."
+      ],
+      "tags": [
+        "代名詞"
+      ]
+    },
+    {
+      "id": "m244",
+      "type": "full",
+      "japanese": "茶碗は三つあり、一つは赤、もう一つは青、残りは白だった。",
+      "model_answers": [
+        "Of the three bowls, one was red, another blue, and the other white.",
+        "There were three bowls: one red, one blue, and a white one."
+      ],
+      "tags": [
+        "代名詞"
+      ]
+    },
+    {
+      "id": "m245",
+      "type": "full",
+      "japanese": "この絵を静かだと思う人もいれば、寂しいと感じる人もいる。",
+      "model_answers": [
+        "Some find this painting peaceful, while others feel it is lonely.",
+        "While certain viewers see calmness in this painting, others sense loneliness."
+      ],
+      "tags": [
+        "代名詞"
+      ]
+    },
+    {
+      "id": "m246",
+      "type": "full",
+      "japanese": "姉は一人でいすを修復しながら、とても楽しく過ごした。",
+      "model_answers": [
+        "My sister enjoyed herself repairing the chair by herself.",
+        "My sister had a great time fixing the chair all alone."
+      ],
+      "tags": [
+        "代名詞"
+      ]
+    },
+    {
+      "id": "m247",
+      "type": "full",
+      "japanese": "この標本室のそれぞれの引き出しには、乾燥植物が入っている。",
+      "model_answers": [
+        "Each drawer in this specimen room holds dried plants.",
+        "There are dried plants in every drawer of this specimen room."
+      ],
+      "tags": [
+        "代名詞"
+      ]
+    },
+    {
+      "id": "m248",
+      "type": "full",
+      "japanese": "彼は熱心に練習したが、バイオリンはほとんど聞こえなかった。",
+      "model_answers": [
+        "He practiced hard, yet we could hardly hear the violin.",
+        "Despite his intense practice, the violin was barely audible."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m249",
+      "type": "full",
+      "japanese": "彼女は最近、よく遅くまで研究室に残っている。",
+      "model_answers": [
+        "She has often stayed late in the lab lately.",
+        "Recently, she has frequently remained at the lab until late."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m250",
+      "type": "full",
+      "japanese": "渡り鳥は遠い雲の上を高く飛んでいた。",
+      "model_answers": [
+        "Migratory birds were flying high above the distant clouds.",
+        "High above the faraway clouds, migratory birds were soaring."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m251",
+      "type": "full",
+      "japanese": "その鳥の知能は、学者から非常に高く評価されている。",
+      "model_answers": [
+        "The bird's intelligence is highly praised by scientists.",
+        "Scholars speak very highly of that bird's intelligence."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m252",
+      "type": "full",
+      "japanese": "この島のほとんどすべての住民が、方言と標準語を話す。",
+      "model_answers": [
+        "Almost all residents of this island speak both the dialect and standard language.",
+        "Nearly every resident on this island speaks the dialect and standard language."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m253",
+      "type": "full",
+      "japanese": "何世紀も砂の下に埋もれていたのに、その種は生きていた。",
+      "model_answers": [
+        "Although buried in sand for centuries, the seed was still alive.",
+        "Even after centuries beneath the sand, the seed survived."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m254",
+      "type": "full",
+      "japanese": "老いた灯台守は、いつも孤独な旅人にとても友好的だった。",
+      "model_answers": [
+        "The old lighthouse keeper was always very friendly to lonely travelers.",
+        "That elderly lighthouse keeper always treated solitary travelers with warmth."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m255",
+      "type": "full",
+      "japanese": "多くの人は、地球が太陽を回るという事実を信じなかった。",
+      "model_answers": [
+        "Many people didn't believe the fact that Earth orbits the Sun.",
+        "Lots of people doubted that Earth actually moves around the Sun."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m256",
+      "type": "full",
+      "japanese": "新たな壁画が見つかったという知らせは、歴史家を驚かせた。",
+      "model_answers": [
+        "The news that a new mural was found surprised historians.",
+        "Historians were shocked to hear about the newly discovered mural."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m257",
+      "type": "full",
+      "japanese": "案内人は見学客に、その銅像に触らないよう丁寧に頼んだ。",
+      "model_answers": [
+        "The guide politely asked the visitors not to touch the bronze statue.",
+        "The guide politely requested that visitors avoid touching the bronze statue."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
+      ]
+    },
+    {
+      "id": "m258",
+      "type": "full",
+      "japanese": "彼女は、前の年にその古い日記を見つけたと語った。",
+      "model_answers": [
+        "She said that she had found the old diary the year before.",
+        "She stated that she had located that old diary the previous year."
+      ],
+      "tags": [
+        "形容詞・副詞・同格that・間接話法"
       ]
     }
   ]
