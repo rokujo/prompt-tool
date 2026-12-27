@@ -40,4 +40,23 @@ export type HistoryProblem = {
   rubric: HistoryRubricItem[];
 };
 
+export type FreeWritingLevel = "easy" | "medium" | "hard";
+
+export type FreeWritingHints = {
+  pro?: string[];
+  con?: string[];
+  angles?: string[];
+};
+
+export type FreeWritingProblem = {
+  id: string;
+  level: FreeWritingLevel;
+  category: string;
+  format: "賛否" | "二択" | "体験・意見" | "理由・解決策";
+  topic_en: string;
+  topic_ja: string;
+  target_words: number;
+  hints: FreeWritingHints;
+};
+
 export type ConfidenceLevel = "" | "◎自信あり" | "△微妙" | "×勘";

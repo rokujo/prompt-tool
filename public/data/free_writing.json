@@ -1,0 +1,513 @@
+[
+  {
+    "id": "f001",
+    "level": "easy",
+    "category": "学校・学習",
+    "format": "二択",
+    "topic_en": "Which do you think is better for high school students, studying alone or studying with friends? Give at least one reason to support your answer.",
+    "topic_ja": "高校生にとって、一人で勉強することと友だちと勉強することではどちらがよいと思いますか。理由を少なくとも1つ挙げて自分の考えを述べなさい。",
+    "target_words": 60,
+    "hints": {
+      "angles": [
+        "【一人で勉強する】自分のペースで進められる／静かな環境で集中しやすい",
+        "【友だちと勉強する】わからない問題を教え合える／やる気を保ちやすい",
+        "教科や目的に合わせて使い分ける視点よりも、まずはどちらが良いか立場を1つ決めると書きやすい"
+      ]
+    }
+  },
+  {
+    "id": "f002",
+    "level": "easy",
+    "category": "日常・生活",
+    "format": "体験・意見",
+    "topic_en": "Why is getting enough sleep important for high school students? Write your opinion with at least one reason or example.",
+    "topic_ja": "高校生にとって十分な睡眠をとることはなぜ大切ですか。理由や具体例を少なくとも1つ挙げて自分の意見を述べなさい。",
+    "target_words": 60,
+    "hints": {
+      "angles": [
+        "集中力や記憶力が高まり、授業の内容が頭に入りやすくなる",
+        "体調や心の安定につながり、部活動や学校生活を楽しめる",
+        "自分の体験（寝不足の日に授業中眠くなったこと等）を1文入れると説得力が出る"
+      ]
+    }
+  },
+  {
+    "id": "f003",
+    "level": "easy",
+    "category": "学校・学習",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that high school students should join a club activity? Give at least one reason to support your opinion.",
+    "topic_ja": "高校生は部活動に参加すべきだという意見に賛成ですか、反対ですか。理由を少なくとも1つ挙げて自分の意見を述べなさい。",
+    "target_words": 60,
+    "hints": {
+      "pro": [
+        "同じ目標を持つ仲間と協力する力や継続する力が身につく",
+        "勉強以外の居場所やストレス発散の機会ができ、学校生活が充実する"
+      ],
+      "con": [
+        "放課後の自由時間や勉強時間が減り、学習との両立が大変になる",
+        "部活動以外にも、地域の活動や趣味など自分に合った過ごし方がある"
+      ]
+    }
+  },
+  {
+    "id": "f004",
+    "level": "easy",
+    "category": "日常・生活",
+    "format": "体験・意見",
+    "topic_en": "What is one good point about making reading a daily habit? Explain your idea with a simple example.",
+    "topic_ja": "読書を毎日の習慣にすることにはどのような良さがありますか。簡単な例を挙げて自分の考えを説明しなさい。",
+    "target_words": 60,
+    "hints": {
+      "angles": [
+        "語彙力や文章を読む力が自然に伸び、学校の勉強や試験にも役立つ",
+        "自分とは違う立場や世界のことを知り、考え方や視野が広がる",
+        "スマホから離れて静かに過ごす時間になり、気持ちが落ち着く"
+      ]
+    }
+  },
+  {
+    "id": "f005",
+    "level": "easy",
+    "category": "AI・テクノロジー",
+    "format": "賛否",
+    "topic_en": "Do you think students should avoid using smartphones before going to bed? State your opinion and give at least one reason.",
+    "topic_ja": "生徒は寝る前にスマートフォンを使うのを控えるべきだと思いますか。自分の立場を示し、理由を少なくとも1つ述べなさい。",
+    "target_words": 60,
+    "hints": {
+      "pro": [
+        "画面の光や動画・SNSの刺激で寝つきが悪くなり、睡眠不足になりやすい",
+        "「あと少し」と見続けてしまい、翌朝の起床や授業中の集中に影響が出る"
+      ],
+      "con": [
+        "寝る前の短い時間に動画や音楽を楽しむことで気分転換やリラックスになる",
+        "明日の時間割の確認や目覚ましの設定など、役立つ使い方もある"
+      ]
+    }
+  },
+  {
+    "id": "f006",
+    "level": "easy",
+    "category": "日常・生活",
+    "format": "体験・意見",
+    "topic_en": "What do you think is the most important thing for keeping a good friendship? Write your answer with a reason.",
+    "topic_ja": "よい友人関係を保つために一番大切なことは何だと思いますか。理由を添えて自分の考えを書きなさい。",
+    "target_words": 50,
+    "hints": {
+      "angles": [
+        "相手の話をしっかり聴き、違いを尊重すること",
+        "うそをつかず、感謝や謝罪の言葉をきちんと伝えること",
+        "困ったときに助け合い、無理をしすぎない適切な距離感を保つこと"
+      ]
+    }
+  },
+  {
+    "id": "f007",
+    "level": "easy",
+    "category": "学校・学習",
+    "format": "二択",
+    "topic_en": "Which do you think is more effective for studying, studying in the morning or studying at night? Give at least one reason.",
+    "topic_ja": "勉強するためには、朝にするのと夜にするのとではどちらが効果的だと思いますか。理由を少なくとも1つ挙げなさい。",
+    "target_words": 60,
+    "hints": {
+      "angles": [
+        "【朝】睡眠後で頭がすっきりしており、暗記や計算に集中しやすい／連絡が少なく静か",
+        "【夜】その日に習った内容をすぐ復習でき、寝ている間に記憶が定着しやすい／時間の融通がきく"
+      ]
+    }
+  },
+  {
+    "id": "f008",
+    "level": "easy",
+    "category": "日常・生活",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that high school students should have the experience of working a part-time job? Give at least one reason to support your answer.",
+    "topic_ja": "高校生はアルバイトを経験すべきだという意見に賛成ですか、反対ですか。理由を少なくとも1つ挙げて自分の答えを支持しなさい。",
+    "target_words": 70,
+    "hints": {
+      "pro": [
+        "お金を稼ぐ大変さや価値を実感し、計画的にお金を使う力が身につく",
+        "年代の違う人やお客様と接することで、責任感やコミュニケーション力が育つ"
+      ],
+      "con": [
+        "疲れがたまり、学校の勉強や部活動・睡眠時間に影響が出やすい",
+        "社会の経験は大学に入ってからでも十分でき、高校時代は学業を優先すべき"
+      ]
+    }
+  },
+  {
+    "id": "f009",
+    "level": "easy",
+    "category": "日常・生活",
+    "format": "体験・意見",
+    "topic_en": "Do you think it is important for high school students to learn housework such as cooking? Explain your opinion with at least one reason.",
+    "topic_ja": "高校生が料理などの家事を身につけることは大切だと思いますか。理由を少なくとも1つ挙げて自分の意見を説明しなさい。",
+    "target_words": 60,
+    "hints": {
+      "angles": [
+        "将来一人暮らしを始めるときに、自分で健康的な食生活や生活管理ができる",
+        "家事の大変さがわかるようになり、毎日支えてくれる家族への感謝が深まる",
+        "料理は時間管理や段取りの練習になり、気分転換にもつながる"
+      ]
+    }
+  },
+  {
+    "id": "f010",
+    "level": "easy",
+    "category": "学校・学習",
+    "format": "二択",
+    "topic_en": "Which do you think is a better way to learn English, using textbooks or watching movies and videos? Give at least one reason to support your choice.",
+    "topic_ja": "英語を学ぶには、教科書を使うのと映画や動画を見るのとではどちらがよい方法だと思いますか。選んだ理由を少なくとも1つ述べなさい。",
+    "target_words": 70,
+    "hints": {
+      "angles": [
+        "【教科書】文法や基本単語を順番どおりに体系的に学べ、定期テストや入試に直結しやすい",
+        "【映画・動画】自然な発音・リズム・日常表現に触れられ、楽しみながら続けやすい"
+      ]
+    }
+  },
+  {
+    "id": "f011",
+    "level": "medium",
+    "category": "AI・テクノロジー",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that high school students should be allowed to use generative AI tools for their studies? Give two reasons to support your opinion.",
+    "topic_ja": "高校生が学習のために生成AIツールを使うことを認めるべきだという意見に賛成ですか、反対ですか。理由を2つ挙げて自分の意見を述べなさい。",
+    "target_words": 90,
+    "hints": {
+      "pro": [
+        "わからない箇所を24時間いつでも質問でき、個別最適化された学習ができる",
+        "英作文の添削や要約練習など、使い方次第で思考力や表現力を伸ばせる"
+      ],
+      "con": [
+        "答えを丸写ししてしまい、自分で調べる力や考える力が弱まるおそれがある",
+        "誤った情報（ハルシネーション）をそのまま信じてしまう危険がある"
+      ]
+    }
+  },
+  {
+    "id": "f012",
+    "level": "medium",
+    "category": "AI・テクノロジー",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that governments should pass laws to restrict the use of social media by children under sixteen? Give two reasons to support your opinion.",
+    "topic_ja": "政府は16歳未満の子どもによるSNSの利用を法律で制限すべきだという意見に賛成ですか、反対ですか。理由を2つ挙げて自分の意見を述べなさい。",
+    "target_words": 100,
+    "hints": {
+      "pro": [
+        "ネットいじめや見知らぬ人とのトラブル、心の負担・依存症などの危険から子どもを守れる",
+        "家庭ごとのルールだけでは限界があり、社会全体の基準があることで親も対応しやすくなる"
+      ],
+      "con": [
+        "法律で一律に禁止するより、適切な使い方を学ぶ情報リテラシー教育の方が大切",
+        "遠方の友人や同じ趣味の仲間とつながる機会、情報を得る権利を奪うおそれがある"
+      ]
+    }
+  },
+  {
+    "id": "f013",
+    "level": "medium",
+    "category": "学校・学習",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that high schools should require students to wear school uniforms? Give two reasons to support your opinion.",
+    "topic_ja": "高校は生徒に制服の着用を義務づけるべきだという意見に賛成ですか、反対ですか。理由を2つ挙げて自分の意見を述べなさい。",
+    "target_words": 80,
+    "hints": {
+      "pro": [
+        "毎朝服を選ぶ手間と時間が省け、家庭ごとの経済的な差も目立ちにくい",
+        "学校の一員としての帰属意識が生まれ、地域の中でも生徒とすぐわかって安全面で役立つ"
+      ],
+      "con": [
+        "服装で自分の個性を表現する自由が制限される",
+        "制服一式の購入費が高く、暑さや寒さに応じた調節がしにくい場合がある"
+      ]
+    }
+  },
+  {
+    "id": "f014",
+    "level": "medium",
+    "category": "学校・学習",
+    "format": "二択",
+    "topic_en": "Which do you think is more effective for learning, in-person classes or online classes? Give two reasons to support your choice.",
+    "topic_ja": "学習効果が高いのは、対面授業とオンライン授業のどちらだと思いますか。理由を2つ挙げて自分の選択を支持しなさい。",
+    "target_words": 90,
+    "hints": {
+      "angles": [
+        "【対面授業】先生や友だちと直接やり取りできて質問しやすい／周りが勉強しているので集中しやすい",
+        "【オンライン授業】通学時間を節約でき、苦手な箇所を録画で何度でも見直せる／場所を選ばず学べる"
+      ]
+    }
+  },
+  {
+    "id": "f015",
+    "level": "medium",
+    "category": "日常・生活",
+    "format": "二択",
+    "topic_en": "Which do you think is better, reading printed books or reading e-books? Give two reasons to support your opinion.",
+    "topic_ja": "紙の本と電子書籍のどちらで読書するほうがよいと思いますか。理由を2つ挙げて自分の意見を述べなさい。",
+    "target_words": 80,
+    "hints": {
+      "angles": [
+        "【紙の本】目が疲れにくく、ページをめくる感覚で内容の位置が記憶に残りやすい／書き込みしやすい",
+        "【電子書籍】何冊でも軽く持ち運べ、収納スペースをとらない／検索機能や文字サイズの変更が便利"
+      ]
+    }
+  },
+  {
+    "id": "f016",
+    "level": "medium",
+    "category": "学校・学習",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that high school students should experience studying abroad or joining international exchange programs? Give two reasons to support your answer.",
+    "topic_ja": "高校生は在学中に海外留学や国際交流プログラムを経験すべきだという意見に賛成ですか、反対ですか。理由を2つ挙げて自分の答えを支持しなさい。",
+    "target_words": 90,
+    "hints": {
+      "pro": [
+        "実際に外国語を使うことで、教室では得られない実践的なコミュニケーション力が身につく",
+        "異なる文化や価値観に触れることで視野が広がり、日本を客観的に見つめ直せる"
+      ],
+      "con": [
+        "費用が高く、すべての家庭にとって参加しやすいわけではない",
+        "今はオンラインでも海外の同世代と交流できるため、必ずしも現地に行く必要はない"
+      ]
+    }
+  },
+  {
+    "id": "f017",
+    "level": "medium",
+    "category": "社会・環境",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that the spread of cashless payments is good for society? Give two reasons to support your opinion.",
+    "topic_ja": "キャッシュレス決済の普及は社会にとって望ましいという意見に賛成ですか、反対ですか。理由を2つ挙げて自分の意見を述べなさい。",
+    "target_words": 90,
+    "hints": {
+      "pro": [
+        "支払いが短時間で済み、利用履歴が残るため家計やお金の管理がしやすい",
+        "現金を数えたり持ち歩いたりする手間が減り、盗難・紛失リスクや外国人客の不便も減らせる"
+      ],
+      "con": [
+        "お金を使っている実感が薄れ、使いすぎてしまうおそれがある",
+        "停電や通信障害が起きたときに使えないほか、高齢者や機器に不慣れな人が困る場合がある"
+      ]
+    }
+  },
+  {
+    "id": "f018",
+    "level": "medium",
+    "category": "学校・学習",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that university entrance exams should evaluate interviews and extracurricular activities as well as written tests? Give two reasons to support your opinion.",
+    "topic_ja": "大学入試では筆記試験だけでなく、面接や課外活動の実績も評価すべきだという意見に賛成ですか、反対ですか。理由を2つ挙げて自分の意見を述べなさい。",
+    "target_words": 100,
+    "hints": {
+      "pro": [
+        "ペーパーテストだけでは測れない主体性・表現力・協力する力など多様な強みを評価できる",
+        "学ぶ意欲や将来の目標が明確な学生が集まり、大学での学びが活性化しやすい"
+      ],
+      "con": [
+        "採点者の主観が入りやすく、筆記試験に比べて公平性を保ちにくい",
+        "活動実績を作るための費用や環境は地域・家庭によって差が生まれやすい"
+      ]
+    }
+  },
+  {
+    "id": "f019",
+    "level": "medium",
+    "category": "日常・生活",
+    "format": "二択",
+    "topic_en": "Which do you think is a better place to live, a big city or the countryside? Give two reasons to support your choice.",
+    "topic_ja": "都会と地方（田舎）では、どちらで暮らすほうがよいと思いますか。理由を2つ挙げて自分の選択を支持しなさい。",
+    "target_words": 80,
+    "hints": {
+      "angles": [
+        "【都会】電車や店・病院・学校が充実していて便利／仕事やイベントなど新しい機会が多い",
+        "【地方】自然が豊かで静かな環境の中で健康的に暮らせる／家賃や生活費が安く、人とのつながりが温かい"
+      ]
+    }
+  },
+  {
+    "id": "f020",
+    "level": "medium",
+    "category": "AI・テクノロジー",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that society should actively promote the use of self-driving cars? Give two reasons to support your opinion.",
+    "topic_ja": "社会は自動運転車の利用を積極的に進めるべきだという意見に賛成ですか、反対ですか。理由を2つ挙げて自分の意見を述べなさい。",
+    "target_words": 100,
+    "hints": {
+      "pro": [
+        "人間の運転ミスや疲労による交通事故を減らし、道路の安全性が高まる",
+        "高齢者や運転できない人の移動手段が広がり、地方の運転手不足の解消にも役立つ"
+      ],
+      "con": [
+        "システム障害や悪天候時の判断ミスが起きた際の安全性と責任の所在がまだ不安",
+        "タクシーや配送など運転に関わる多くの人の仕事が失われるおそれがある"
+      ]
+    }
+  },
+  {
+    "id": "f021",
+    "level": "medium",
+    "category": "社会・環境",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that high school students should participate in local volunteer activities? Give two reasons to support your opinion.",
+    "topic_ja": "高校生は地域のボランティア活動に参加すべきだという意見に賛成ですか、反対ですか。理由を2つ挙げて自分の意見を述べなさい。",
+    "target_words": 90,
+    "hints": {
+      "pro": [
+        "地域の課題や世代の異なる人々の暮らしを知り、社会の一員としての自覚が育つ",
+        "誰かの役に立つ経験を通じて自己肯定感や協調性が高まり、進路を考えるきっかけにもなる"
+      ],
+      "con": [
+        "強制に近い形で求められると、本来は自主的なはずのボランティアの意味が薄れる",
+        "受験勉強や部活動で忙しい時期には、時間的・体力的な負担が大きくなる"
+      ]
+    }
+  },
+  {
+    "id": "f022",
+    "level": "medium",
+    "category": "学校・学習",
+    "format": "賛否",
+    "topic_en": "Do you agree or disagree that high schools should offer more opportunities to learn foreign languages other than English? Give two reasons to support your answer.",
+    "topic_ja": "高校は英語以外の外国語を学ぶ機会をもっと増やすべきだという意見に賛成ですか、反対ですか。理由を2つ挙げて自分の答えを支持しなさい。",
+    "target_words": 80,
+    "hints": {
+      "pro": [
+        "アジアやヨーロッパなど多様な国の文化・考え方への理解が深まり、国際的な選択肢が広がる",
+        "英語と違う言葉の仕組みを知ることで、言語そのものや日本語への興味も高まる"
+      ],
+      "con": [
+        "まずは国際共通語である英語の基礎力・発信力をしっかり身につけることが優先される",
+        "授業時間や指導できる教員に限りがあり、他の教科の負担も増えてしまう"
+      ]
+    }
+  },
+  {
+    "id": "f023",
+    "level": "hard",
+    "category": "社会・環境",
+    "format": "理由・解決策",
+    "topic_en": "Japan's birthrate continues to decline. Explain one major reason for this problem and suggest practical ways to help young people feel more hopeful about raising a family.",
+    "topic_ja": "日本では少子化が進み続けています。この問題の主な理由を1つ説明し、若い世代が将来家族を持つことに希望を持てるようにするための実践的な方法を提案しなさい。",
+    "target_words": 120,
+    "hints": {
+      "angles": [
+        "【理由の切り口】教育費や生活費の負担が大きく、経済的な不安から結婚・出産をためらう人が多い／仕事と育児の両立が難しい",
+        "【解決策の切り口】教育費の無償化や住宅・育児手当などの経済的支援を広げ、将来の見通しを立てやすくする",
+        "【解決策の切り口】保育施設の充実や男女ともに育児休業を取りやすい職場づくりを進める"
+      ]
+    }
+  },
+  {
+    "id": "f024",
+    "level": "hard",
+    "category": "社会・環境",
+    "format": "理由・解決策",
+    "topic_en": "Many rural areas in Japan are facing population decline. Explain one major reason for this trend and suggest a practical solution to revitalize local communities.",
+    "topic_ja": "日本の多くの地方で人口減少が進んでいます。この傾向の主な理由を1つ説明し、地域を活性化させるための実践的な解決策を提案しなさい。",
+    "target_words": 120,
+    "hints": {
+      "angles": [
+        "【理由の切り口】進学や就職の機会が都市部に集中している／交通・医療などの生活インフラが不便になりやすい",
+        "【解決策の切り口】リモートワークの普及を活かした移住支援や子育て支援の充実",
+        "【解決策の切り口】地域の特産品・自然・観光資源をデジタル発信して新しい仕事を生む"
+      ]
+    }
+  },
+  {
+    "id": "f025",
+    "level": "hard",
+    "category": "社会・環境",
+    "format": "理由・解決策",
+    "topic_en": "Plastic waste and food loss have become serious environmental issues. Discuss what both individuals and society as a whole should do to reduce these problems.",
+    "topic_ja": "プラスチックごみや食品ロスが深刻な環境問題になっています。これらの問題を減らすために、個人と社会全体がそれぞれ何をすべきか論じなさい。",
+    "target_words": 110,
+    "hints": {
+      "angles": [
+        "【個人の取り組み】マイバッグ・マイボトルを使う／食べる分だけ買い、賞味期限の近い食品から選ぶ",
+        "【社会の取り組み】企業による過剰包装の見直しや、売れ残り食品の割引・フードバンク寄付の仕組みづくり",
+        "個人と社会のどちらか一方だけでなく、両方から具体例を1つずつ挙げると設問条件を満たせる"
+      ]
+    }
+  },
+  {
+    "id": "f026",
+    "level": "hard",
+    "category": "AI・テクノロジー",
+    "format": "理由・解決策",
+    "topic_en": "Fake news and misinformation spread quickly on social media. Explain why this happens and propose effective measures to prevent people from being misled.",
+    "topic_ja": "SNS上ではフェイクニュースや誤情報が急速に広がります。なぜそのようなことが起きるのかを説明し、人々が誤った情報に惑わされないための効果的な対策を提案しなさい。",
+    "target_words": 120,
+    "hints": {
+      "angles": [
+        "【理由の切り口】感情を刺激する投稿や短い見出しは確認されずに拡散されやすい／似た意見ばかり表示される仕組み（アルゴリズム）",
+        "【対策の切り口】学校教育で「情報源や複数のニュースを確認する習慣（ファクトチェック）」を身につける",
+        "【対策の切り口】SNS運営会社が誤情報への警告表示や通報・削除の仕組みを強化する"
+      ]
+    }
+  },
+  {
+    "id": "f027",
+    "level": "hard",
+    "category": "社会・環境",
+    "format": "理由・解決策",
+    "topic_en": "Long working hours remain a challenge in many workplaces. Explain why reducing overwork is necessary and suggest specific steps to achieve a better work-life balance.",
+    "topic_ja": "多くの職場で長時間労働が依然として課題になっています。残業を減らすことがなぜ必要かを説明し、よりよい仕事と生活のバランスを実現するための具体的な取り組みを提案しなさい。",
+    "target_words": 110,
+    "hints": {
+      "angles": [
+        "【必要な理由】心身の健康被害や過労を防げるだけでなく、集中力や新しい発想・家庭で過ごす時間も守れる",
+        "【解決策の切り口】ITツールやAIで単純作業を効率化し、会議や書類を減らす",
+        "【解決策の切り口】労働時間の長さではなく成果で評価する制度や、柔軟な勤務時間・在宅勤務を取り入れる"
+      ]
+    }
+  },
+  {
+    "id": "f028",
+    "level": "hard",
+    "category": "AI・テクノロジー",
+    "format": "理由・解決策",
+    "topic_en": "As AI and automation advance, some jobs may be replaced by machines. How should education change to develop uniquely human abilities that are difficult for AI to imitate?",
+    "topic_ja": "AIと自動化が進むにつれ、一部の仕事は機械に置き換わるかもしれません。AIがまねしにくい人間にしかできない力を育てるために、教育はどのように変わるべきですか。",
+    "target_words": 120,
+    "hints": {
+      "angles": [
+        "【背景の切り口】知識の暗記や定型作業はAIが得意な分野になりつつある",
+        "【変えるべき点①】正解を覚える学習から、自分で課題を見つけて考え抜く探究型・対話型の授業へ広げる",
+        "【変えるべき点②】多様な他者への共感力・チームでの協働力・倫理的判断や創造力を体験活動を通じて育てる"
+      ]
+    }
+  },
+  {
+    "id": "f029",
+    "level": "hard",
+    "category": "社会・環境",
+    "format": "理由・解決策",
+    "topic_en": "In an aging society, it is becoming harder for different generations to stay connected. Explain one problem this causes and suggest practical ways for younger and older people to support each other.",
+    "topic_ja": "高齢化社会では、異なる世代がつながりを保つことが難しくなっています。それによって生じる課題を1つ説明し、若い世代と高齢者が互いに支え合うための実践的な方法を提案しなさい。",
+    "target_words": 110,
+    "hints": {
+      "angles": [
+        "【課題の切り口】高齢者の孤立や生活の不安が増える／互いの価値観を知る機会が減り、偏見や無関心が生まれやすい",
+        "【支え合いの切り口】地域の図書館や学校行事・公民館で、スマホの使い方講座や昔ながらの知恵を学ぶ交流会を開く",
+        "【支え合いの切り口】高齢者が子どもの見守りや体験学習の講師を担い、双方に「頼られる役割」を作る"
+      ]
+    }
+  },
+  {
+    "id": "f030",
+    "level": "hard",
+    "category": "社会・環境",
+    "format": "理由・解決策",
+    "topic_en": "Overtourism has become a serious issue in many popular destinations. Explain one reason why it occurs and suggest practical ways for local residents and tourists to coexist.",
+    "topic_ja": "多くの人気観光地でオーバーツーリズム（観光公害）が深刻な問題になっています。それが起きる理由を1つ説明し、地域住民と観光客が共存するための実践的な方法を提案しなさい。",
+    "target_words": 100,
+    "hints": {
+      "angles": [
+        "【理由の切り口】SNSでの拡散や格安移動の普及により、特定の場所や季節に観光客が集中しやすい",
+        "【解決策の切り口】事前予約制や入域人数・時間の分散、観光地のマナー案内を多言語でわかりやすく伝える",
+        "【解決策の切り口】有名な場所だけでなく周辺のあまり知られていない地域・文化の魅力を発信して負担を分散する"
+      ]
+    }
+  }
+]

@@ -12,6 +12,8 @@ import {
   evaluateWordCount,
 } from "@/lib/prompts";
 import type {
+  FreeWritingLevel,
+  FreeWritingProblem,
   HistoryProblem,
   SubjectTab,
   WritingDifficulty,
@@ -47,6 +49,9 @@ export default function PromptToolClient() {
   const [easyQs, setEasyQs] = useState<WritingQuestion[] | null>(null);
   const [mediumQs, setMediumQs] = useState<WritingQuestion[] | null>(null);
   const [hardQs, setHardQs] = useState<WritingQuestion[] | null>(null);
+  const [freeProblems, setFreeProblems] = useState<FreeWritingProblem[] | null>(
+    null
+  );
   const [worldHist, setWorldHist] = useState<HistoryProblem[] | null>(null);
   const [japanHist, setJapanHist] = useState<HistoryProblem[] | null>(null);
   const [loadError, setLoadError] = useState("");
@@ -64,6 +69,10 @@ export default function PromptToolClient() {
   const [wAnswer, setWAnswer] = useState("");
 
   // Free writing (自由英作文) state
+  const [fMode, setFMode] = useState<"stock" | "custom">("stock");
+  const [fLevel, setFLevel] = useState<"all" | FreeWritingLevel>("all");
+  const [fCategory, setFCategory] = useState<string>("すべて");
+  const [fSelectedId, setFSelectedId] = useState<string>("");
   const [fTopic, setFTopic] = useState("");
   const [fTargetWords, setFTargetWords] = useState(100);
   const [fAnswer, setFAnswer] = useState("");
@@ -156,6 +165,30 @@ export default function PromptToolClient() {
     };
   }, [tab, hMode, hSubj, worldHist, japanHist]);
 
+  // Fetch Free Writing JSON when needed
+  useEffect(() => {
+    if (tab !== "free" || fMode !== "stock" || freeProblems) return;
+
+    let cancelled = false;
+    setLoadError("");
+    fetch("/data/free_writing.json")
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((data) => {
+        if (cancelled) return;
+        const arr: FreeWritingProblem[] = Array.isArray(data) ? data : [];
+        setFreeProblems(arr);
+      })
+      .catch(() => {
+        if (!cancelled) setLoadError("問題データの読み込みに失敗しました。");
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [tab, fMode, freeProblems]);
+
   // Derived Writing list
   const wList = useMemo(() => {
     if (wDiff === "easy") return easyQs ?? [];
@@ -220,11 +253,36 @@ export default function PromptToolClient() {
     setHSelectedId("");
   }, [hSubj]);
 
+  // Derived Free Writing list
+  const fCategories = useMemo(() => {
+    const s = new Set<string>();
+    for (const p of freeProblems ?? []) {
+      if (p.category) s.add(p.category);
+    }
+    return ["すべて", ...Array.from(s)];
+  }, [freeProblems]);
+
+  const fFiltered = useMemo(() => {
+    const list = freeProblems ?? [];
+    return list.filter((p) => {
+      const okLevel = fLevel === "all" || p.level === fLevel;
+      const okCat = fCategory === "すべて" || p.category === fCategory;
+      return okLevel && okCat;
+    });
+  }, [freeProblems, fLevel, fCategory]);
+
+  const fCurrent = useMemo(() => {
+    if (!fFiltered.length) return null;
+    return fFiltered.find((p) => p.id === fSelectedId) ?? fFiltered[0];
+  }, [fFiltered, fSelectedId]);
+
   // Live metrics
+  const freeTargetWords =
+    fMode === "stock" ? fCurrent?.target_words ?? 0 : fTargetWords;
   const freeActualWords = useMemo(() => countEnglishWords(fAnswer), [fAnswer]);
   const freeEval = useMemo(
-    () => evaluateWordCount(fTargetWords, freeActualWords),
-    [fTargetWords, freeActualWords]
+    () => evaluateWordCount(freeTargetWords, freeActualWords),
+    [freeTargetWords, freeActualWords]
   );
 
   const histTargetChars =
@@ -277,11 +335,24 @@ export default function PromptToolClient() {
     }
 
     if (tab === "free") {
-      if (!fTopic.trim()) {
-        return { promptText: "", missingReason: "お題を入力してください。" };
-      }
       if (!fAnswer.trim()) {
         return { promptText: "", missingReason: "あなたの英文を入力してください。" };
+      }
+      if (fMode === "stock") {
+        if (!fCurrent) {
+          return { promptText: "", missingReason: "問題を選択してください。" };
+        }
+        return {
+          promptText: buildFreeWritingPrompt({
+            topic: `${fCurrent.topic_en}\n（日本語訳：${fCurrent.topic_ja}）`,
+            targetWords: fCurrent.target_words,
+            studentAnswer: fAnswer,
+          }),
+          missingReason: "",
+        };
+      }
+      if (!fTopic.trim()) {
+        return { promptText: "", missingReason: "お題を入力してください。" };
       }
       return {
         promptText: buildFreeWritingPrompt({
@@ -350,6 +421,8 @@ export default function PromptToolClient() {
     wCustomModel,
     wMaxScore,
     wAnswer,
+    fMode,
+    fCurrent,
     fTopic,
     fTargetWords,
     fAnswer,
@@ -399,6 +472,18 @@ export default function PromptToolClient() {
     const chosen = pool[Math.floor(Math.random() * pool.length)];
     setWSelectedId(chosen.id);
     setWAnswer("");
+    setCopied(false);
+  };
+
+  const pickRandomFree = () => {
+    if (!fFiltered.length) return;
+    const pool =
+      fFiltered.length > 1
+        ? fFiltered.filter((p) => p.id !== fCurrent?.id)
+        : fFiltered;
+    const chosen = pool[Math.floor(Math.random() * pool.length)];
+    setFSelectedId(chosen.id);
+    setFAnswer("");
     setCopied(false);
   };
 
@@ -702,34 +787,220 @@ export default function PromptToolClient() {
 
         {/* ===== TAB 2: 自由英作文 ===== */}
         {tab === "free" && (
-          <section className="space-y-4">
-            <div className="grid sm:grid-cols-[1fr_160px] gap-3">
-              <div>
-                <label className="block text-xs font-bold text-ink-meta mb-1">
-                  お題・条件（必須）
-                </label>
-                <textarea
-                  rows={2}
-                  value={fTopic}
-                  onChange={(e) => setFTopic(e.target.value)}
-                  placeholder="例：高校生はスマートフォンを学校に持ち込むべきか。理由を2つ挙げて述べよ。"
-                  className="w-full p-3 border border-ink-sub rounded-[2px] text-sm leading-relaxed"
-                />
-              </div>
-              <div>
-                <label className="block text-xs font-bold text-ink-meta mb-1">
-                  指定語数（0＝指定なし）
-                </label>
-                <input
-                  type="number"
-                  min={0}
-                  max={500}
-                  value={fTargetWords}
-                  onChange={(e) => setFTargetWords(Number(e.target.value) || 0)}
-                  className="w-full min-h-[44px] px-3 border border-ink-sub rounded-[2px] text-sm bg-white"
-                />
+          <section className="space-y-5">
+            <div className="flex flex-wrap gap-2 items-center justify-between border-b border-rule-soft pb-3">
+              <div className="flex gap-2">
+                <button
+                  type="button"
+                  aria-pressed={fMode === "stock"}
+                  onClick={() => setFMode("stock")}
+                  className={`min-h-[44px] px-3.5 text-sm border rounded-[2px] ${
+                    fMode === "stock"
+                      ? "bg-ink text-white border-ink font-bold"
+                      : "border-rule-soft text-ink hover:border-ink"
+                  }`}
+                >
+                  ストックから選ぶ
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={fMode === "custom"}
+                  onClick={() => setFMode("custom")}
+                  className={`min-h-[44px] px-3.5 text-sm border rounded-[2px] ${
+                    fMode === "custom"
+                      ? "bg-ink text-white border-ink font-bold"
+                      : "border-rule-soft text-ink hover:border-ink"
+                  }`}
+                >
+                  自分で入力
+                </button>
               </div>
             </div>
+
+            {fMode === "stock" ? (
+              <div className="space-y-4">
+                <div className="grid sm:grid-cols-3 gap-3">
+                  <div>
+                    <label className="block text-xs font-bold text-ink-meta mb-1">
+                      レベル
+                    </label>
+                    <select
+                      value={fLevel}
+                      onChange={(e) => {
+                        setFLevel(e.target.value as "all" | FreeWritingLevel);
+                        setFSelectedId("");
+                      }}
+                      className="w-full min-h-[44px] px-3 border border-ink-sub rounded-[2px] bg-white text-sm"
+                    >
+                      <option value="all">すべて（30問）</option>
+                      <option value="easy">入門（50〜70語・10問）</option>
+                      <option value="medium">標準（80〜100語・12問）</option>
+                      <option value="hard">応用（100〜120語・8問）</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold text-ink-meta mb-1">
+                      カテゴリ
+                    </label>
+                    <select
+                      value={fCategory}
+                      onChange={(e) => {
+                        setFCategory(e.target.value);
+                        setFSelectedId("");
+                      }}
+                      className="w-full min-h-[44px] px-3 border border-ink-sub rounded-[2px] bg-white text-sm"
+                    >
+                      {fCategories.map((cat) => (
+                        <option key={cat} value={cat}>
+                          {cat}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                  <div className="flex items-end">
+                    <button
+                      type="button"
+                      onClick={pickRandomFree}
+                      disabled={fFiltered.length === 0}
+                      className="w-full min-h-[44px] px-4 border border-ink rounded-[2px] text-sm font-medium hover:bg-[#fafafa] disabled:opacity-50 disabled:cursor-not-allowed"
+                    >
+                      ランダムに1問選ぶ
+                    </button>
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-ink-meta mb-1">
+                    問題を選択（{fFiltered.length}問）
+                  </label>
+                  <select
+                    value={fCurrent?.id ?? ""}
+                    onChange={(e) => {
+                      setFSelectedId(e.target.value);
+                      setFAnswer("");
+                    }}
+                    disabled={fFiltered.length === 0}
+                    className="w-full min-h-[44px] px-3 border border-ink-sub rounded-[2px] bg-white text-sm disabled:opacity-50"
+                  >
+                    {fFiltered.map((p) => (
+                      <option key={p.id} value={p.id}>
+                        [{p.id} / {p.target_words}語] {p.topic_ja.slice(0, 38)}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                {fCurrent ? (
+                  <div className="border border-rule p-4 sm:p-5 bg-white space-y-2.5">
+                    <div className="flex flex-wrap items-center gap-2 text-xs text-ink-meta">
+                      <span className="font-bold text-accent">{fCurrent.id}</span>
+                      <span className="border border-rule-soft px-1.5 py-0.5">
+                        {fCurrent.level === "easy"
+                          ? "入門"
+                          : fCurrent.level === "medium"
+                          ? "標準"
+                          : "応用"}
+                      </span>
+                      <span className="border border-rule-soft px-1.5 py-0.5">
+                        {fCurrent.category}
+                      </span>
+                      <span className="border border-rule-soft px-1.5 py-0.5">
+                        {fCurrent.format}
+                      </span>
+                      <span>目安 {fCurrent.target_words}語</span>
+                    </div>
+                    <p className="font-serif text-[16.5px] leading-relaxed text-ink">
+                      {fCurrent.topic_en}
+                    </p>
+                    <p className="text-sm leading-relaxed text-ink-sub">
+                      {fCurrent.topic_ja}
+                    </p>
+                    {(fCurrent.hints.pro?.length ||
+                      fCurrent.hints.con?.length ||
+                      fCurrent.hints.angles?.length) && (
+                      <details
+                        key={fCurrent.id}
+                        className="pt-2 border-t border-rule-faint"
+                      >
+                        <summary className="cursor-pointer min-h-[44px] inline-flex items-center text-xs font-bold text-ink-sub hover:text-ink underline underline-offset-4">
+                          書く前に詰まったら開くヒント
+                        </summary>
+                        <div className="mt-2 space-y-2 text-xs leading-relaxed text-ink-sub">
+                          {fCurrent.hints.pro && fCurrent.hints.pro.length > 0 && (
+                            <div>
+                              <p className="font-bold text-ink mb-1">
+                                賛成の切り口
+                              </p>
+                              <ul className="list-disc pl-5 space-y-1">
+                                {fCurrent.hints.pro.map((h, i) => (
+                                  <li key={i}>{h}</li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                          {fCurrent.hints.con && fCurrent.hints.con.length > 0 && (
+                            <div>
+                              <p className="font-bold text-ink mb-1">
+                                反対の切り口
+                              </p>
+                              <ul className="list-disc pl-5 space-y-1">
+                                {fCurrent.hints.con.map((h, i) => (
+                                  <li key={i}>{h}</li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                          {fCurrent.hints.angles &&
+                            fCurrent.hints.angles.length > 0 && (
+                              <ul className="list-disc pl-5 space-y-1">
+                                {fCurrent.hints.angles.map((h, i) => (
+                                  <li key={i}>{h}</li>
+                                ))}
+                              </ul>
+                            )}
+                        </div>
+                      </details>
+                    )}
+                  </div>
+                ) : freeProblems === null ? (
+                  <p className="text-sm text-ink-meta py-4">
+                    問題データを読み込み中…
+                  </p>
+                ) : (
+                  <p className="text-sm text-ink-meta py-4 border border-rule-soft p-4 bg-[#fafafa]">
+                    該当する問題がありません。条件を変更してください。
+                  </p>
+                )}
+              </div>
+            ) : (
+              <div className="grid sm:grid-cols-[1fr_160px] gap-3">
+                <div>
+                  <label className="block text-xs font-bold text-ink-meta mb-1">
+                    お題・条件（必須）
+                  </label>
+                  <textarea
+                    rows={2}
+                    value={fTopic}
+                    onChange={(e) => setFTopic(e.target.value)}
+                    placeholder="例：高校生はスマートフォンを学校に持ち込むべきか。理由を2つ挙げて述べよ。"
+                    className="w-full p-3 border border-ink-sub rounded-[2px] text-sm leading-relaxed"
+                  />
+                </div>
+                <div>
+                  <label className="block text-xs font-bold text-ink-meta mb-1">
+                    指定語数（0＝指定なし）
+                  </label>
+                  <input
+                    type="number"
+                    min={0}
+                    max={500}
+                    value={fTargetWords}
+                    onChange={(e) => setFTargetWords(Number(e.target.value) || 0)}
+                    className="w-full min-h-[44px] px-3 border border-ink-sub rounded-[2px] text-sm bg-white"
+                  />
+                </div>
+              </div>
+            )}
 
             <div>
               <div className="flex flex-wrap justify-between items-baseline gap-2 mb-1">
@@ -738,7 +1009,7 @@ export default function PromptToolClient() {
                 </label>
                 <span className="text-xs text-ink-sub tabular-nums">
                   現在 <strong>{freeActualWords}語</strong>
-                  {fTargetWords > 0 ? ` ｜ ${freeEval.verdict}` : ""}
+                  {freeTargetWords > 0 ? ` ｜ ${freeEval.verdict}` : ""}
                 </span>
               </div>
               <textarea
